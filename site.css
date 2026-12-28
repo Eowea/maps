@@ -1,0 +1,418 @@
+/* =========================================================================
+   DESIGN DU SITE DES CARTES (accueil et fiches)
+
+   Reprend le design du site des builds (son site.css) : mêmes couleurs, même en-tête,
+   mêmes cadres. Remplace style.css depuis décembre 2026 ; style.css n'est plus chargé
+   par aucune page, il ne reste que pour pouvoir revenir en arrière.
+
+   --teinte est la couleur de la carte, en degrés : posée par maps.js (BG_CARTES).
+   ========================================================================= */
+
+@font-face {
+  font-family: 'Metronic for Blizzard';
+  src: url('assets/fonts/metronic-for-blizzard.woff2') format('woff2'), url('assets/fonts/metronic-for-blizzard.woff') format('woff');
+  font-weight: 300 500; font-display: swap;
+}
+@font-face {
+  font-family: 'Metronic for Blizzard';
+  src: url('assets/fonts/metronic-for-blizzard-bold.woff2') format('woff2'), url('assets/fonts/metronic-for-blizzard-bold.woff') format('woff');
+  font-weight: 600 900; font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --fond: #080618;
+  --fond-liste: #0f0c2b;
+  --carte: #16133b;
+  --carte-haute: #1f1b4d;
+  --trait: #37316f;
+  --cadre: #4d459a;
+  --bandeau-haut: #2a2563;
+  --texte: #f4f1ff;
+  --doux: #b5b0d6;
+  /* Le doré est réservé à ce qui se clique, se survole ou est choisi. */
+  --or: #f0b429;
+  --or-clair: #ffd873;
+  --sur-or: #1c1400;
+  --teinte: 250;
+  --hexa: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  --chevron: polygon(0 0, 35% 0, 100% 50%, 35% 100%, 0 100%, 60% 50%);
+  --entete: 68px;
+  --z: 1;
+}
+/* Grands écrans (2K, 4K, ultra-larges) : la fiche et le bas de l'accueil s'agrandissent
+   en entier, pour garder à peu près la même place qu'en 1080p. */
+@media (min-width: 2200px) and (min-height: 1060px) { :root { --z: 1.15; } }
+@media (min-width: 2480px) and (min-height: 1160px) { :root { --z: 1.3; } }
+@media (min-width: 2780px) and (min-height: 1340px) { :root { --z: 1.45; } }
+@media (min-width: 3300px) and (min-height: 1600px) { :root { --z: 1.7; } }
+@media (min-width: 3760px) and (min-height: 1850px) { :root { --z: 2; } }
+.fiche > .bloc, .fleche-carte, .accueil { zoom: var(--z); }
+
+*, *::before, *::after { box-sizing: border-box; min-width: 0; margin: 0; padding: 0; }
+body { background: var(--fond); color: var(--texte); font: 16px/1.5 'Metronic for Blizzard', Inter, system-ui, sans-serif; overflow-x: clip; }
+a { color: inherit; text-decoration: none; }
+button, input { font: inherit; color: inherit; }
+button { background: none; border: 0; cursor: pointer; text-align: left; }
+img { max-width: 100%; display: block; }
+ul { list-style: none; }
+h1, h2, h3, h4 { line-height: 1.15; font-weight: 800; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--or-clair); outline-offset: 2px; }
+* { scrollbar-width: thin; scrollbar-color: var(--trait) transparent; }
+
+.hors-ecran { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.bloc { width: 100%; max-width: 1400px; margin-inline: auto; padding-inline: 32px; }
+.carte { background: var(--carte); border: 1px solid var(--cadre); border-radius: 10px; padding: 22px 24px; box-shadow: 0 10px 26px #0005; }
+/* Le bandeau d'un cadre : il va jusqu'aux bords de la carte. */
+.carte-titre { display: flex; align-items: center; margin: -22px -24px 20px; padding: 12px 24px; font-size: 19px; color: #a9cbff; background: linear-gradient(var(--bandeau-haut), var(--carte-haute)); border-bottom: 1px solid var(--cadre); border-radius: 9px 9px 0 0; }
+.carte-titre::before { content: ''; flex: none; width: 8px; height: 18px; margin-right: 12px; background: #8c80dc; clip-path: var(--chevron); }
+.carte-titre span { font-size: 15px; font-weight: 400; color: var(--doux); margin-left: 10px; }
+.empty-state { padding: 20px; color: var(--doux); }
+/* Image introuvable : les initiales de la carte à la place. */
+.fallback { display: grid; place-items: center; background: var(--carte-haute); }
+.fallback::after { content: attr(data-fallback); font-weight: 700; font-size: 14px; color: var(--doux); }
+
+/* ── En-tête ── */
+.entete { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 22px; height: var(--entete); padding: 0 28px; background: linear-gradient(var(--carte-haute), var(--carte)); border-bottom: 1px solid var(--cadre); }
+.site-title { font-size: 25px; color: var(--or-clair); white-space: nowrap; }
+.site-logo-img { max-height: 44px; width: auto; }
+.header-nav { display: flex; gap: 20px; font-weight: 700; }
+.header-nav-link:hover, .header-nav-link.active { color: var(--or-clair); }
+.search-wrap { position: relative; flex: 1; max-width: 460px; margin-inline: auto; }
+.search { width: 100%; height: 44px; padding: 0 44px 0 42px; border-radius: 6px; border: 1px solid var(--trait); background: var(--fond); }
+.search::placeholder { color: var(--doux); opacity: 1; }
+.search::-webkit-search-cancel-button { display: none; }
+.search-icon { position: absolute; left: 14px; top: 13px; width: 18px; height: 18px; color: var(--doux); pointer-events: none; }
+.search-wrap kbd { position: absolute; right: 12px; top: 10px; font: 600 14px 'Metronic for Blizzard', sans-serif; color: var(--doux); border: 1px solid var(--trait); border-radius: 4px; padding: 1px 8px; pointer-events: none; }
+.site-update { display: flex; align-items: center; gap: 6px; font-size: 14px; color: var(--doux); white-space: nowrap; }
+.site-update-date { color: var(--texte); font-weight: 700; }
+.socials { display: flex; gap: 2px; }
+.social-link { width: 34px; height: 34px; display: grid; place-items: center; color: var(--doux); border-radius: 6px; }
+.social-link:hover { color: var(--or-clair); background: var(--carte-haute); }
+.social-link svg { width: 20px; height: 20px; }
+.social-link span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.lang-switcher { display: flex; gap: 2px; }
+.lang-btn { padding: 6px; border-radius: 6px; opacity: .45; }
+.lang-btn svg { display: block; width: 27px; height: 18px; border-radius: 2px; }
+.lang-btn:hover { opacity: 1; background: var(--carte-haute); }
+.lang-btn.active { opacity: 1; }
+
+/* ── Bouton Retour du jeu : trois chevrons, leur lueur double au survol ── */
+.retour { position: relative; flex: none; height: 100%; margin: 0 4px 0 -28px; padding: 0 14px 0 98px; font-size: 25px; font-weight: 700; text-transform: uppercase; color: #8c80dc; text-shadow: 0 2px 3px #0009; }
+.retour::before, .retour::after { content: ''; position: absolute; left: 2px; top: 50%; width: 104px; height: 58px; margin-top: -29px; background: url(assets/jeu/retour.webp) center / contain no-repeat; }
+.retour::after { opacity: 0; mix-blend-mode: plus-lighter; transition: opacity .2s; }
+.retour:is(:hover, :focus-visible) { color: #d3ccff; }
+.retour:is(:hover, :focus-visible)::after { opacity: 1; }
+body:has(.est-accueil) .retour { display: none; }
+
+/* ── Liste des cartes : les résultats d'une recherche, par-dessus la fiche d'une carte ── */
+.sidebar { display: none; position: fixed; z-index: 15; left: 0; top: var(--entete); width: 310px; height: calc(100vh - var(--entete)); flex-direction: column; background: var(--fond-liste); border-right: 1px solid var(--cadre); box-shadow: 12px 0 30px #000a; }
+.liste-provisoire .sidebar { display: flex; }
+.est-accueil .sidebar { display: none; }
+.layout-main { display: flex; flex-direction: column; min-height: calc(100vh - var(--entete)); }
+.liste-titre { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; background: linear-gradient(var(--bandeau-haut), var(--carte-haute)); border-bottom: 1px solid var(--cadre); }
+.liste-titre .carte-titre { margin: 0; padding: 0; border: 0; background: none; }
+#resultsCount { font-size: 14px; color: var(--doux); white-space: nowrap; }
+.liste-cartes { flex: 1; overflow-y: auto; padding: 8px 8px 24px; }
+.ligne-carte { width: 100%; display: flex; align-items: center; gap: 12px; padding: 5px 8px; border: 1px solid transparent; border-radius: 7px; font-weight: 600; line-height: 1.2; }
+.ligne-carte:hover { background: var(--carte-haute); color: var(--or-clair); }
+.ligne-carte.active { border-color: hsl(var(--teinte) 50% 52%); background: linear-gradient(90deg, hsl(var(--teinte) 45% 19%), hsl(var(--teinte) 50% 30%)); font-weight: 800; }
+.ligne-carte .image { flex: none; width: 76px; height: 43px; border: 1px solid var(--trait); border-radius: 5px; overflow: hidden; }
+.ligne-carte img { width: 100%; height: 100%; object-fit: cover; }
+
+/* ── La fiche d'une carte : son illustration d'écran de chargement en tête de page, puis le
+   ciel étoilé du jeu avec une lueur de sa couleur, comme sur la page d'un héros. ── */
+.fiche, .accueil { --carte: #130d3ce0; --carte-haute: #221a5c; --cadre: #41329b; --trait: #372a86; --bandeau-haut: #2b2173; }
+.fiche { position: relative; isolation: isolate; }
+.fiche::before { content: ''; position: fixed; z-index: -2; inset: 0; background:
+  radial-gradient(ellipse 60% 60% at 50% 40%, hsl(var(--teinte) 75% 45% / .22), transparent),
+  linear-gradient(transparent 55%, #05031480),
+  url(assets/jeu/etoiles.webp) 0 0 / 512px,
+  url(assets/jeu/ciel.webp) 50% 60% / max(135vw, 240vh) auto no-repeat #04020f;
+  background-blend-mode: normal, normal, screen, normal; }
+/* Les flèches du survol, chargées d'avance : sans quoi elles clignotent au premier passage. */
+.fiche::after { content: ''; position: absolute; width: 1px; height: 1px; opacity: 0; background: url(assets/jeu/fleche-g-survol.webp), url(assets/jeu/fleche-d-survol.webp); }
+.fiche-art { position: absolute; z-index: -1; inset: 0 0 auto; height: calc(620px * var(--z)); overflow: hidden; mask-image: linear-gradient(#000 25%, transparent); }
+.fiche-art img { width: 100%; height: 100%; object-fit: cover; object-position: 50% var(--y); }
+.fiche-art::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #060417e6 12%, #06041780 42%, transparent 66%); }
+.banniere { height: 238px; padding: 30px 4px 0; }
+/* Logo de l'univers, nom et sous-titre, au-dessus d'un filet lumineux. */
+.tete { position: relative; display: flex; align-items: center; gap: 20px; width: min(700px, 60%); padding-bottom: 16px; }
+.tete::after { content: ''; position: absolute; left: -90px; right: -40px; bottom: 0; height: 2px; background: linear-gradient(90deg, transparent, #b98cff 28%, #6f55d8 60%, transparent); box-shadow: 0 0 10px #8f5cff66; }
+.tete-logo { position: relative; flex: none; width: 100px; height: 100px; }
+.tete-logo::before { content: ''; position: absolute; left: 50%; top: 50%; width: 292px; height: 408px; translate: -50% -50%; background: url(assets/jeu/lueur.webp) center / contain no-repeat; mix-blend-mode: screen; }
+.tete-logo img { position: absolute; left: 50%; top: 50%; width: 218%; max-width: none; translate: -50% -50%; }
+.tete-sous { margin-top: 6px; font-size: 19px; font-weight: 700; color: #a9cbff; text-shadow: 0 0 8px #0a4fb0, 0 1px 3px #05031a; }
+.tete-sous i { display: inline-block; width: 1px; height: 17px; margin: 0 12px -2px; background: #a9cbff; }
+.detail-title { font-size: clamp(36px, 3.4vw, 54px); line-height: 1.05; color: #eaf5ff; text-shadow: 0 0 16px #0a6fdc, 0 0 4px #0a6fdc; white-space: nowrap; }
+.detail-headline { max-width: min(620px, 52%); margin-top: 14px; line-height: 1.4; color: #cfc8f5; text-shadow: 0 1px 6px #05031a, 0 0 3px #05031a; }
+
+/* Carte précédente et suivante, sur les bords de l'écran. */
+.fleche-carte { position: fixed; z-index: 6; top: calc(50% + var(--entete) / 2); width: 84px; height: 171px; translate: 0 -50%; background: center / contain no-repeat; }
+.fleche-carte.gauche { left: 0; background-image: url(assets/jeu/fleche-g.webp); }
+.fleche-carte.droite { right: 0; background-image: url(assets/jeu/fleche-d.webp); }
+.fleche-carte.gauche:is(:hover, :focus-visible) { background-image: url(assets/jeu/fleche-g-survol.webp); }
+.fleche-carte.droite:is(:hover, :focus-visible) { background-image: url(assets/jeu/fleche-d-survol.webp); }
+.fleche-carte > span { position: absolute; inset: auto 0 12px; font-size: 13px; font-weight: 700; line-height: 1.15; text-align: center; color: #a9cbff; opacity: 0; }
+.fleche-carte:is(:hover, :focus-visible) > span { opacity: 1; }
+
+/* ── Le résumé et les points à gauche, la minimap à droite ──
+   Survoler un point allume son marqueur : la minimap reste donc en vue pendant qu'on
+   descend dans la liste. */
+.rangee-carte { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 20px; align-items: start; margin-bottom: 20px; }
+.rangee-carte.sans-minimap { grid-template-columns: minmax(0, 1fr); }
+.pile { display: grid; gap: 20px; }
+.colonne-minimap { position: sticky; top: calc((var(--entete) + 16px) / var(--z)); }
+.colonne-minimap .carte:first-child { padding: 14px; }
+.carte-conseils { margin-bottom: 20px; }
+.bullet-list li { position: relative; padding-left: 24px; }
+.bullet-list li::before { content: ''; position: absolute; left: 0; top: 6px; width: 11px; height: 12px; background: #8c80dc; clip-path: var(--hexa); }
+/* Deux colonnes : sur toute la largeur, une seule donnerait des lignes trop longues à lire. */
+.carte-conseils .bullet-list { columns: 2; column-gap: 40px; }
+.carte-conseils li { break-inside: avoid; margin-bottom: 14px; }
+
+/* ── Points d'intérêt ──
+   Placés en pourcentage de la scène, qui épouse l'image : ils suivent la minimap à toutes
+   les tailles. La couleur du type est partagée par le marqueur, la légende, la liste et
+   l'infobulle. */
+[data-type] { --pt: #8fa9ff; }
+[data-type=objectif] { --pt: #ffd873; }
+[data-type=camp] { --pt: #ff9f43; }
+[data-type=batiment] { --pt: #c39bff; }
+[data-type=tour] { --pt: #6ec6ff; }
+[data-type=fontaine] { --pt: #5fd48a; }
+
+.minimap { position: relative; width: fit-content; margin-inline: auto; }
+.minimap > img { width: auto; max-width: 100%; max-height: calc((100vh - var(--entete)) / var(--z) - 130px); min-height: 0; border-radius: 6px; }
+.minimap.is-zoomable { cursor: zoom-in; }
+/* Pastille pleine de la couleur du type, cernée de sombre, avec son symbole par-dessus. */
+.bg-hotspot, .point-badge { display: grid; place-items: center; width: 26px; height: 26px; border: 2px solid #080618eb; border-radius: 50%; line-height: 0; background: var(--pt); background-clip: padding-box; color: #0d0a28; box-shadow: 0 0 9px color-mix(in srgb, var(--pt) 50%, transparent); }
+.bg-hotspot svg, .point-badge svg { width: 72%; height: 72%; }
+.bg-hotspot { position: absolute; translate: -50% -50%; padding: 0; transition: scale .15s, opacity .15s, visibility .15s, border-color .15s; }
+.bg-hotspot.is-filtered-out { opacity: 0; visibility: hidden; pointer-events: none; }
+.bg-hotspot:is(:hover, :focus-visible) { outline: 0; scale: 1.35; z-index: 3; border-color: #fff; }
+/* Survoler un point de la liste fait battre son marqueur : grossir ne suffisait pas à le repérer. */
+.bg-hotspot.is-echo { scale: 1.4; z-index: 2; border-color: var(--or-clair); animation: echo .9s ease-in-out infinite; }
+@keyframes echo { 50% { scale: 1.85; } }
+
+.legende { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 12px; }
+.legende-type { display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px; border: 1px solid var(--trait); border-radius: 6px; background: #0d0a2ccc; font-size: 14px; font-weight: 700; color: #cfc9f3; }
+.legende-type::before { content: ''; width: 11px; height: 11px; border-radius: 50%; background: var(--pt); }
+.legende-type:hover { border-color: var(--or); color: var(--texte); }
+.legende-type.is-active { background: var(--or); border-color: var(--or); color: var(--sur-or); }
+.legende-type.is-active::before { box-shadow: 0 0 0 2px var(--sur-or); }
+.legende-type.is-dim:not(:hover) { opacity: .6; }
+.aide-minimap { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 22px; margin-top: 10px; font-size: 14px; color: var(--doux); }
+.aide-minimap li { display: inline-flex; align-items: center; gap: 7px; }
+.aide-minimap svg { width: 15px; height: 15px; flex: none; color: #8c80dc; }
+
+/* La liste des points : une famille par type, repliée. L'ouvrir ne laisse qu'elle sur la minimap. */
+.point-list { display: grid; gap: 8px; }
+.point-group { border: 1px solid var(--trait); border-radius: 7px; background: #0d0a28b3; overflow: hidden; }
+.point-group:hover { border-color: var(--or); }
+.point-group[open] { border-color: color-mix(in srgb, var(--pt) 55%, transparent); }
+.point-group summary { list-style: none; display: flex; align-items: center; gap: 12px; padding: 9px 14px; cursor: pointer; font-weight: 700; user-select: none; }
+.point-group summary::-webkit-details-marker { display: none; }
+.point-group summary:hover { color: var(--or-clair); }
+.point-group summary:focus-visible { outline-offset: -2px; }
+.point-group-count { margin-left: auto; font-size: 15px; color: var(--doux); font-variant-numeric: tabular-nums; }
+.point-group summary::after { content: ''; flex: none; width: 8px; height: 14px; background: #8c80dc; clip-path: var(--chevron); transition: rotate .15s; }
+.point-group[open] summary::after { rotate: 90deg; }
+.point-group-body { display: grid; gap: 8px; padding: 2px 10px 10px; }
+.sans-minimap .point-group-body { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.point-item { padding: 10px 14px 12px; border: 1px solid transparent; border-radius: 6px; background: var(--carte-haute); }
+.point-item:is(:hover, .is-echo) { border-color: color-mix(in srgb, var(--pt) 70%, transparent); }
+.point-item-head { display: flex; align-items: baseline; gap: 10px; }
+.point-name { font-size: 16px; line-height: 1.3; }
+.point-item-count { margin-left: auto; font-size: 14px; font-weight: 700; color: var(--doux); }
+.point-item p { margin-top: 4px; font-size: 15px; line-height: 1.45; color: var(--doux); }
+.point-locs { display: flex; flex-wrap: wrap; gap: 5px; margin: 7px 0; }
+.point-loc { display: inline-block; padding: 2px 10px; border: 1px solid color-mix(in srgb, var(--pt) 50%, transparent); border-radius: 5px; font-size: 14px; white-space: nowrap; }
+.point-loc::first-letter { text-transform: uppercase; }
+.point-loc:is(:hover, .is-echo) { background: var(--pt); border-color: var(--pt); color: #0d0a28; }
+
+/* ── Infobulle d'un point ── */
+.floating-tooltip { position: fixed; z-index: 60; width: calc(340px * var(--z)); padding: calc(14px * var(--z)) calc(16px * var(--z)); border: 1px solid var(--cadre); border-radius: 8px; background: var(--fond); box-shadow: 0 10px 30px #000a; pointer-events: none; }
+.floating-tooltip::after { content: ''; position: absolute; left: var(--arrow-left); width: 12px; height: 12px; translate: -50%; rotate: 45deg; background: var(--fond); border: solid var(--cadre); }
+.floating-tooltip[data-placement=top]::after { bottom: -7px; border-width: 0 1px 1px 0; }
+.floating-tooltip[data-placement=bottom]::after { top: -7px; border-width: 1px 0 0 1px; }
+.floating-tooltip-title { font-weight: 800; font-size: calc(17px * var(--z)); margin-bottom: 4px; }
+.floating-tooltip-body { font-size: calc(15px * var(--z)); line-height: 1.45; }
+.hotspot-kind { display: flex; align-items: center; gap: 6px; margin-bottom: 4px; font-size: calc(14px * var(--z)); font-weight: 700; color: var(--pt); }
+.hotspot-kind svg { width: calc(16px * var(--z)); height: calc(16px * var(--z)); }
+/* La capture garde ses proportions ; la bulle qui en porte une gagne un peu de large. */
+.hotspot-shot { margin-top: 12px; border-radius: 6px; overflow: hidden; }
+.hotspot-shot img { width: 100%; height: auto; }
+.hotspot-tip:has(.hotspot-shot) { width: calc(400px * var(--z)); }
+
+/* ── Boutons, fenêtres : agrandissement de la minimap et vue 3D (bêta) ── */
+.btn { background: var(--fond); border: 1px solid var(--cadre); border-radius: 6px; padding: 9px 16px; font-weight: 700; white-space: nowrap; }
+.btn:hover { border-color: var(--or); }
+.bouton-or { background: var(--or); color: var(--sur-or); font-weight: 800; border: 1px solid var(--or); border-radius: 6px; padding: 9px 18px; white-space: nowrap; }
+.bouton-or:hover { background: var(--or-clair); }
+.beta { padding: 1px 7px; border-radius: 4px; background: var(--sur-or); color: var(--or-clair); font-size: 13px; font-weight: 700; }
+.bg-vue3d-btn { position: absolute; z-index: 4; right: 10px; bottom: 10px; display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px; font-size: 15px; box-shadow: 0 4px 14px #000a; }
+.bg-vue3d-btn svg { width: 18px; height: 18px; }
+
+.map-zoom-overlay, .vue3d-overlay { position: fixed; inset: 0; z-index: 50; display: none; place-items: center; padding: 24px; background: #05030ff0; }
+.map-zoom-overlay.active, .vue3d-overlay.active { display: grid; }
+.map-zoom-overlay { cursor: zoom-out; }
+.map-zoom-inner { text-align: center; }
+.map-zoom-titre { margin-bottom: 12px; font-size: calc(24px * var(--z)); }
+.map-zoom-stage { cursor: default; }
+.map-zoom-stage > img { max-width: 96vw; max-height: calc(100vh - 210px); }
+.map-zoom-stage .bg-hotspot { width: calc(32px * var(--z)); height: calc(32px * var(--z)); }
+.close-overlay { position: absolute; top: 18px; right: 24px; z-index: 2; width: 44px; height: 44px; text-align: center; font-size: 30px; line-height: 1; border-radius: 6px; border: 1px solid var(--cadre); background: var(--carte-haute); }
+.close-overlay:hover { color: var(--or-clair); border-color: var(--or); }
+.vue3d-overlay[data-etape=vue] { padding: 0; background: var(--fond); }
+html.vue3d-ouverte, html.vue3d-ouverte body { overflow: hidden; }
+.vue3d-dialogue { width: min(500px, 100%); zoom: var(--z); }
+.vue3d-dialogue .carte-titre .beta { margin-left: auto; color: var(--sur-or); background: var(--or); }
+.vue3d-dialogue p + p { margin-top: 12px; color: var(--doux); }
+.vue3d-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 22px; }
+.vue3d-cadre { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: var(--fond); }
+.vue3d-fermer { top: 10px; right: 12px; width: 40px; height: 40px; }
+
+/* ── Vidéos guide d'une carte ── */
+.combo-carousel { position: relative; max-width: 620px; margin-inline: auto; }
+.combo-slide { display: none; }
+.combo-slide.is-active { display: block; }
+.combo-slide-title { font-weight: 700; margin-bottom: 10px; }
+.combo-stage { position: relative; display: block; aspect-ratio: 16 / 9; border-radius: 6px; overflow: hidden; background: var(--fond); }
+.combo-poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.youtube-play { position: absolute; inset: 0; margin: auto; width: 58px; height: 58px; border-radius: 50%; background: var(--or); }
+.youtube-play::after { content: ''; position: absolute; inset: 0; margin: auto; width: 18px; height: 20px; translate: 3px; background: var(--sur-or); clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.combo-stage:hover .youtube-play { background: var(--or-clair); }
+.combo-nav { position: absolute; top: calc(50% + 2px); z-index: 2; width: 40px; height: 40px; border-radius: 50%; text-align: center; background: var(--carte-haute); border: 1px solid var(--trait); }
+.combo-nav:hover { border-color: var(--or); color: var(--or-clair); }
+.combo-nav.prev { left: -14px; }
+.combo-nav.next { right: -14px; }
+.combo-dots { display: flex; justify-content: center; gap: 8px; margin-top: 12px; }
+.combo-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--trait); cursor: pointer; }
+.combo-dot.is-active { background: var(--or); }
+
+/* ── Écran de sélection (haut de l'accueil) ──
+   L'illustration de la carte survolée remplit l'écran ; les cartes sont en deux rangées
+   décalées, comme les portraits du jeu. Tout se mesure en --l, la largeur d'une vignette. */
+.selection { container-type: inline-size; position: relative; overflow: hidden; height: clamp(560px, 100vh - var(--entete), 60vw); border-bottom: 1px solid var(--cadre); background: #0a0722; }
+.sel-fond { position: absolute; inset: 0; }
+.sel-fond img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; animation: apparait .35s ease-out; }
+@keyframes apparait { from { opacity: 0; } }
+.sel-fond::after { content: ''; position: absolute; inset: 0; background: linear-gradient(#0a0722b3, transparent 18%), linear-gradient(transparent 38%, #0a0722cc 72%, #0a0722), linear-gradient(90deg, #0a0722a6, transparent 48%); }
+.sel-scene { --ecart: 12px; --l: min((100cqw - 96px) / var(--n) - var(--ecart), 340px); position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding-bottom: calc(var(--l) * .1 + 46px); }
+.sel-scene > * { width: calc((var(--l) + var(--ecart)) * var(--n) - var(--ecart)); }
+.sel-outils { position: absolute; top: 20px; display: flex; align-items: center; justify-content: space-between; font-size: 14px; color: #cfc9f3; text-shadow: 0 1px 4px #0a0722; }
+.sel-puce { display: flex; align-items: center; gap: 8px; height: 42px; padding: 0 14px; border: 1px solid var(--cadre); border-radius: 7px; background: #0d0a2ccc; color: #cfc9f3; font-size: 15px; font-weight: 700; white-space: nowrap; text-shadow: none; }
+.sel-puce:hover { border-color: var(--or); color: var(--texte); }
+.sel-puce[aria-pressed=true] { background: var(--or); border-color: var(--or); color: var(--sur-or); }
+.sel-puce svg { width: 18px; height: 18px; }
+.sel-titre { min-height: calc(var(--l) * .72); margin-bottom: calc(var(--l) * .13); pointer-events: none; }
+.sel-titre .tete { width: max-content; max-width: 100%; padding-right: 20px; }
+.sel-titre .detail-title { font-size: clamp(38px, calc(var(--l) * .26), 84px); }
+.sel-titre .tete-sous { font-size: clamp(17px, calc(var(--l) * .085), 27px); }
+.sel-titre .detail-headline { max-width: max(560px, 46%); font-size: clamp(16px, calc(var(--l) * .078), 24px); min-height: 2.8em; }
+.sel-cartes { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--ecart); }
+.sel-carte { position: relative; width: var(--l); aspect-ratio: 16 / 9; overflow: hidden; border: 2px solid #4f55b8; border-radius: 8px; background: #1a1547; box-shadow: 0 4px 14px #0008; transition: border-color .12s, translate .12s; }
+.sel-carte img { width: 100%; height: 100%; object-fit: cover; transition: scale .25s; }
+.sel-carte::after { content: ''; position: absolute; inset: 40% 0 0; background: linear-gradient(transparent, #0a0722f2 82%); }
+.sel-carte strong { position: absolute; z-index: 1; inset: auto 10px 7px; font-size: clamp(15px, calc(var(--l) * .076), 23px); line-height: 1.12; text-align: center; text-shadow: 0 1px 4px #05031a; }
+.sel-carte:is(:hover, .est-montre, :focus-visible) { border-color: var(--or); }
+.sel-carte:is(:hover, :focus-visible) { outline: 0; translate: 0 -4px; box-shadow: 0 6px 20px #f0b42966; }
+.sel-carte:is(:hover, :focus-visible) img { scale: 1.06; }
+.sel-carte:is(:hover, :focus-visible) strong { color: var(--or-clair); }
+.sel-carte.est-eteint { opacity: .3; filter: grayscale(1); }
+.sel-carte.est-eteint:is(:hover, :focus-visible) { opacity: .9; }
+/* Une carte de la rotation classée : la même icône que le bouton qui les filtre. */
+.sel-carte .icone-ranked { position: absolute; z-index: 1; right: 7px; top: 7px; display: grid; place-items: center; width: max(24px, calc(var(--l) * .12)); aspect-ratio: 1; border-radius: 50%; background: #0d0a2ce6; color: #a9cbff; }
+.sel-carte .icone-ranked svg { width: 62%; }
+.sel-puce.sel-suite { position: absolute; right: calc((100cqw - (var(--l) + var(--ecart)) * var(--n) + var(--ecart)) / 2); bottom: 10px; width: auto; height: 34px; }
+.sel-suite::after { content: ''; width: 9px; height: 15px; margin-left: 2px; rotate: 90deg; background: currentColor; clip-path: var(--chevron); }
+
+/* ── Accueil, sous l'écran de sélection : les vidéos, qui tiennent en entier dans la fenêtre
+   une fois descendu. Le même ciel que sur les fiches. ── */
+.est-accueil .layout-main { background:
+  linear-gradient(#0a0722, transparent 260px),
+  url(assets/jeu/etoiles.webp) 0 0 / 512px,
+  url(assets/jeu/ciel.webp) 50% 100% / max(150vw, 1900px) auto #04020f;
+  background-blend-mode: normal, screen, normal; }
+.accueil { --e: 20px; max-width: clamp(1000px, ((100vh - var(--entete)) / var(--z) - 290px) * 2.9, 1560px); padding-top: var(--e); scroll-margin-top: calc(var(--entete) / var(--z)); }
+.videos-accueil { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: var(--e); }
+.videos-accueil > :only-child { grid-column: 1 / -1; }
+.videos-cote { display: flex; flex-direction: column; gap: var(--e); }
+.videos-cote .carte:last-child { flex: 1; }
+/* Le titre reste sous l'image : les miniatures portent déjà leur propre texte. */
+.video-grande { display: block; }
+.vignette { position: relative; display: block; overflow: hidden; aspect-ratio: 16 / 9; border: 1px solid var(--trait); border-radius: 6px; }
+.vignette img { width: 100%; height: 100%; object-fit: cover; transition: scale .25s; }
+.vignette::after { content: ''; position: absolute; right: 10px; bottom: 10px; width: 46px; height: 32px; border-radius: 8px; background: var(--or); }
+.vignette::before { content: ''; position: absolute; z-index: 1; right: 25px; bottom: 18px; width: 15px; height: 16px; background: var(--sur-or); clip-path: polygon(0 0, 100% 50%, 0 100%); }
+/* Trop petites pour porter le bouton sans cacher leur texte : il attend le survol. */
+.video-ligne .vignette::after, .video-ligne .vignette::before { opacity: 0; inset: 0; margin: auto; }
+.video-ligne:hover .vignette::after, .video-ligne:hover .vignette::before { opacity: 1; }
+a:hover > .vignette { border-color: var(--or); }
+a:hover > .vignette img { scale: 1.04; }
+.video-titre { display: block; margin-top: 12px; font-size: 18px; font-weight: 700; line-height: 1.3; }
+.video-ligne + .video-ligne { margin-top: 14px; }
+.video-ligne { display: grid; grid-template-columns: 31% minmax(0, 1fr); gap: 16px; align-items: center; font-size: 15px; font-weight: 600; line-height: 1.3; }
+.video-ligne:hover, .video-grande:hover { color: var(--or-clair); }
+
+/* ── Pied de page et retour en haut ── */
+.site-footer { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 8px 16px; justify-content: center; align-items: center; margin: auto 32px 0; padding: 20px 0 26px; border-top: 1px solid var(--trait); color: var(--doux); }
+#detailViewWrap { padding-bottom: 28px; }
+.footer-link { display: inline-flex; gap: 8px; align-items: center; color: var(--or-clair); font-weight: 700; }
+.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+.footer-link svg { width: 18px; height: 18px; }
+.footer-droits { flex: 0 0 100%; padding: 0 max(60px, 50% - 400px); text-align: center; text-wrap: balance; font-size: 14px; }
+#backToTop { position: fixed; right: 24px; bottom: 24px; z-index: 15; width: 46px; height: 46px; display: grid; place-items: center; border: 1px solid var(--trait); border-radius: 8px; background: var(--carte-haute); opacity: 0; pointer-events: none; transition: opacity .2s; }
+#backToTop.is-visible { opacity: 1; pointer-events: auto; }
+#backToTop:hover { border-color: var(--or); color: var(--or-clair); }
+
+/* Écran de portable : tout se resserre pour laisser la place à la minimap et aux vidéos. */
+@media (max-height: 800px) {
+  .banniere { height: 178px; padding-top: 14px; }
+  .fiche .tete { padding-bottom: 10px; }
+  .fiche .tete-logo { width: 74px; height: 74px; }
+  .fiche .tete-sous { margin-top: 2px; font-size: 16px; }
+  .fiche .detail-title { font-size: 40px; }
+  .fiche .detail-headline { margin-top: 10px; font-size: 15px; }
+  .accueil { --e: 14px; }
+  .accueil .carte { padding-bottom: 16px; }
+  .accueil .carte-titre { margin-bottom: 14px; padding-block: 8px; }
+  .video-ligne { grid-template-columns: 24% minmax(0, 1fr); }
+  .video-ligne + .video-ligne { margin-top: 10px; }
+  .sel-titre { min-height: 0; }
+}
+/* ── Fenêtres étroites sur ordinateur. Les téléphones voient la page en 1280 de large
+      (balise viewport), c'est voulu. ── */
+@media (max-width: 1440px) {
+  .entete:has(+ .layout:not(.est-accueil)) { gap: 14px; padding: 0 20px; }
+  .retour { margin-left: -20px; padding: 0 4px 0 78px; font-size: 21px; }
+  .retour::before, .retour::after { left: -4px; width: 88px; height: 49px; margin-top: -24px; }
+  .entete:has(+ .layout:not(.est-accueil)) .social-link { width: 31px; }
+}
+/* Les flèches passeraient sur les cadres : la fiche leur laisse la place, puis s'en passe. */
+@media (max-width: 1580px) { .fiche > .bloc { max-width: calc(100% - 180px); padding-inline: 8px; } }
+@media (max-width: 1275px) { .fleche-carte { display: none; } .fiche > .bloc { max-width: none; padding-inline: 24px; } }
+@media (max-width: 1240px) {
+  .site-update-label { display: none; }
+  .entete { gap: 16px; padding: 0 20px; }
+}
+@media (max-width: 1040px) {
+  .rangee-carte { grid-template-columns: minmax(0, 1fr); }
+  .colonne-minimap { position: static; order: -1; }
+}
+@media (max-width: 960px) {
+  :root { --entete: 0px; }
+  .entete { position: relative; height: auto; flex-wrap: wrap; padding: 12px 16px; }
+  .search-wrap { order: 9; flex: 1 0 100%; max-width: none; }
+  .retour { height: 44px; }
+  .videos-accueil { grid-template-columns: minmax(0, 1fr); }
+  .carte-conseils .bullet-list { columns: 1; }
+  .tete, .detail-headline, .sel-titre .detail-headline { width: auto; max-width: none; }
+  .detail-title { white-space: normal; }
+  /* Quatre vignettes par rangée ne tiennent plus à côté du titre : l'écran s'allonge. */
+  .selection { height: auto; }
+  .sel-scene { --n: 3 !important; position: relative; padding-top: 90px; }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

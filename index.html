@@ -35,59 +35,41 @@
   <link rel="preload" href="assets/fonts/metronic-for-blizzard-bold.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- C'est ici qu'on relie le design ! -->
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
-  <div class="page">
-<header class="panel topbar">
-  <div class="brand-block">
-    <h1 class="site-title" id="siteTitle">Eowea maps</h1>
-  </div>
-  <nav class="header-nav" id="headerNav" aria-label="Navigation"></nav>
-  <div class="site-update" id="siteUpdate"></div>
-  <nav class="socials" id="socials" aria-label="Réseaux sociaux"></nav>
-  <div class="header-actions">
-    <div class="lang-switcher" id="langSwitcher">
-      <button class="lang-btn" data-lang="fr"><img src="https://flagicons.lipis.dev/flags/4x3/fr.svg" alt="FR"></button>
-      <button class="lang-btn" data-lang="en"><img src="https://flagicons.lipis.dev/flags/4x3/gb.svg" alt="EN"></button>
+  <header class="entete">
+    <!-- Comme dans le jeu : revient à l'écran de sélection. Affiché sur la fiche d'une carte seulement. -->
+    <button class="retour" id="retourBtn" type="button"></button>
+    <a class="logo" id="homeBtn" href="./" aria-label="Accueil" title="Accueil"><h1 class="site-title" id="siteTitle">Eowea maps</h1></a>
+    <nav class="header-nav" id="headerNav" aria-label="Navigation"></nav>
+    <div class="search-wrap">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input class="search" id="searchInput" type="search" placeholder="Rechercher une carte..." autocomplete="off" />
+      <kbd title="Touche / pour chercher">/</kbd>
     </div>
-  </div>
-</header>
-    <section class="panel toolbar">
-      <div class="toolbar-row">
-        <!-- Accueil du site des cartes. Lien absolu vers la racine publiée : il repose la
-             page à zéro, sans carte sélectionnée ni recherche en cours. Les autres liens du
-             header se règlent depuis le panneau admin (Configuration du site → Liens de
-             navigation) — dont le renvoi vers le site des builds. -->
-        <a href="https://eowea.github.io/maps/" class="home-btn" aria-label="Accueil" title="Accueil">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v9a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1v-9"/></svg>
-        </a>
-        <div class="search-wrap">
-          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          <input class="search" id="searchInput" type="search" placeholder="Rechercher une carte..." autocomplete="off" />
-        </div>
-        <div class="counter" id="resultsCount">0 résultats</div>
-      </div>
-    </section>
+    <div class="site-update" id="siteUpdate"></div>
+    <nav class="socials" id="socials" aria-label="Réseaux sociaux"></nav>
+    <div class="lang-switcher" id="langSwitcher">
+      <button class="lang-btn" data-lang="fr" type="button" aria-label="Français" title="Français"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#fff" d="M0 0h60v40H0z"/><path fill="#0055a4" d="M0 0h20v40H0z"/><path fill="#ef4135" d="M40 0h20v40H40z"/></svg></button>
+      <button class="lang-btn" data-lang="en" type="button" aria-label="English" title="English"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="M0 0l60 40M60 0L0 40"/><path stroke="#c8102e" stroke-width="3" d="M0 0l60 40M60 0L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/></svg></button>
+    </div>
+  </header>
 
-    <main class="layout">
-      <aside class="panel sidebar">
-        <h2 class="section-title" id="bgTitle">Cartes</h2>
-        <p class="section-note" id="bgNote">Choisis une carte dans la liste, ou utilise la recherche ci-dessus.</p>
-        <div class="hero-list" id="bgList" role="listbox" aria-label="Liste des cartes"></div>
-      </aside>
-      <!-- Colonne de droite : le contenu et le pied de page descendent ensemble, comme
-           sur le site des builds. Sinon la barre se cale sous la colonne la plus haute. -->
-      <div class="layout-main">
-        <section class="panel content" id="detailViewWrap">
-          <div id="detailView"></div>
-        </section>
-
-        <!-- Rempli par renderBgFooter() : le libellé suit la langue choisie. -->
-        <footer class="panel site-footer" id="siteFooter" hidden></footer>
-      </div>
-    </main>
-  </div>
+  <main class="layout">
+    <!-- Les résultats d'une recherche faite depuis la fiche d'une carte, posés par-dessus. -->
+    <aside class="sidebar">
+      <div class="liste-titre"><h2 class="carte-titre" id="bgTitle">Cartes</h2><span id="resultsCount" aria-live="polite"></span></div>
+      <div class="liste-cartes" id="bgList" aria-label="Liste des cartes"></div>
+    </aside>
+    <div class="layout-main">
+      <section id="detailViewWrap">
+        <div id="detailView"></div>
+      </section>
+      <!-- Rempli par renderBgFooter() : le libellé suit la langue choisie. -->
+      <footer class="site-footer" id="siteFooter" hidden></footer>
+    </div>
+  </main>
 
   <!-- Portail des infobulles : les points de la minimap s'y affichent, comme les sorts
        sur la page Builds. Posé sur le body, il échappe au cadre de l'image, qui les
@@ -139,27 +121,5 @@
       });
     })();
   </script>
-
-<script>
-  document.addEventListener("click", function(e) {
-    if (window.innerWidth <= 768) {
-      const socialLink = e.target.closest("#socials .social-link");
-      if (socialLink) {
-        if (!socialLink.classList.contains("is-open")) {
-          e.preventDefault();
-          document.querySelectorAll("#socials .social-link").forEach(l => l.classList.remove("is-open"));
-          socialLink.classList.add("is-open");
-        }
-      } else {
-        document.querySelectorAll("#socials .social-link").forEach(l => l.classList.remove("is-open"));
-      }
-    }
-  });
-  document.addEventListener("touchstart", function(e) {
-    if (window.innerWidth <= 768 && !e.target.closest("#socials")) {
-      document.querySelectorAll("#socials .social-link").forEach(l => l.classList.remove("is-open"));
-    }
-  }, { passive: true });
-</script>
 </body>
 </html>

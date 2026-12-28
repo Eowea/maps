@@ -4,25 +4,28 @@
 const BG_DICT = {
   siteUpdateLabel: { fr: "Mise à jour", en: "Update" },
   searchPlaceholder: { fr: "Rechercher une carte...", en: "Search for a map..." },
-  resultsCount: { fr: "{n} résultats", en: "{n} results" },
-  resultsCountSingular: { fr: "{n} résultat", en: "{n} result" },
+  resultsCount: { fr: "{n} cartes", en: "{n} maps" },
+  resultsCountSingular: { fr: "{n} carte", en: "{n} map" },
   emptyList: { fr: "Aucune carte trouvée.", en: "No maps found." },
   bgTitle: { fr: "Cartes", en: "Battlegrounds" },
-  bgNote: { fr: "Choisis une carte dans la liste, ou utilise la recherche ci-dessus.", en: "Choose a map from the list, or use the search above." },
   objectives: { fr: "Résumé de la carte", en: "Map Summary" },
   tips: { fr: "Conseils", en: "Tips" },
   guideVideos: { fr: "Vidéos guide", en: "Guide Videos" },
   minimap: { fr: "Minimap", en: "Minimap" },
   noVideosYet: { fr: "Aucune vidéo pour le moment.", en: "No videos yet." },
   noTipsYet: { fr: "Aucun conseil pour le moment.", en: "No tips yet." },
-  selectPrompt: { fr: "Sélectionne une carte dans la liste.", en: "Select a map from the list." },
-  latestVideoTitle: { fr: "Dernières vidéos", en: "Latest Videos" },
-  patchAnalysisTitle: { fr: "Analyses Patch", en: "Patch Analyses" },
-  rankedTitle: { fr: "Cartes en ranked", en: "Ranked Maps" },
-  rankedEmpty: { fr: "Aucune carte en ranked pour le moment.", en: "No ranked maps yet." },
+  latestVideoTitle: { fr: "Dernière vidéo", en: "Latest video" },
+  previousVideos: { fr: "Vidéos précédentes", en: "Previous videos" },
+  seeVideos: { fr: "Vidéos", en: "Videos" },
+  patchAnalysisTitle: { fr: "Analyse de patch", en: "Patch analysis" },
+  ranked: { fr: "En ranked", en: "In ranked" },
   homeLoading: { fr: "Chargement…", en: "Loading…" },
   footerNote: { fr: "Une erreur sur une carte, un point d'intérêt ou un conseil ?", en: "Spotted a mistake on a map, a marker or a tip?" },
   footerContact: { fr: "Contact", en: "Contact" },
+  footerRights: { fr: "© 2026 Eowea, tous droits réservés sur le code et les textes du site. Heroes of the Storm, ses cartes, ses modèles 3D, ses images et ses icônes appartiennent à Blizzard Entertainment. Site de fan non officiel, sans lien avec Blizzard.", en: "© 2026 Eowea, all rights reserved on the site's code and texts. Heroes of the Storm, its maps, 3D models, images and icons belong to Blizzard Entertainment. Unofficial fan site, not affiliated with Blizzard." },
+  back: { fr: "Retour", en: "Back" },
+  prevMap: { fr: "Carte précédente", en: "Previous map" },
+  nextMap: { fr: "Carte suivante", en: "Next map" },
   prevVideo: { fr: "Vidéo précédente", en: "Previous video" },
   nextVideo: { fr: "Vidéo suivante", en: "Next video" },
   // Deux formulations : au bureau l'infobulle suit le survol, au tactile il faut toucher.
@@ -49,6 +52,38 @@ const BG_DICT = {
 };
 
 const bgTactile = window.matchMedia('(hover: none), (pointer: coarse)').matches;
+
+/* =========================================================================
+   HABILLAGE DES CARTES
+   L'univers (logo et sous-titre), la teinte (couleur du ciel de la fiche, en degrés) et y, la
+   hauteur de l'illustration à montrer en tête de fiche (0 : le haut, 100 : le bas).
+   Les cartes listées ici ont dans assets/maps/<id>/ leur illustration d'écran de chargement
+   (art.webp, 1920 × 1080) et sa vignette (vignette.webp, 480 × 270), tirées du jeu. Une carte
+   ajoutée depuis l'admin et absente d'ici s'affiche avec son portrait, sans logo.
+   `large` : minimap deux fois plus large que haute, le résumé passe alors dessous.
+   ========================================================================= */
+const BG_UNIVERS = { nexus: 'Nexus', warcraft: 'Warcraft', starcraft: 'StarCraft', diablo: 'Diablo', overwatch: 'Overwatch' };
+const BG_CARTES = {
+  'baie-coeur-noir': { univers: 'nexus', teinte: 110, y: 20 },
+  'champs-eternite': { univers: 'diablo', teinte: 20, y: 20 },
+  'comte-du-dragon': { univers: 'nexus', teinte: 5, y: 18 },
+  'fonderie-volskaya': { univers: 'overwatch', teinte: 280, y: 45 },
+  'jardins-de-terreur': { univers: 'nexus', teinte: 200, y: 28 },
+  'laboratoire-braxis': { univers: 'starcraft', teinte: 215, y: 0 },
+  'menace-nucleaire': { univers: 'starcraft', teinte: 25, y: 42 },
+  'mine-hantee': { univers: 'nexus', teinte: 0, y: 22, large: true },
+  'passe-alterac': { univers: 'warcraft', teinte: 210, y: 0 },
+  'sanctuaires-infernaux': { univers: 'diablo', teinte: 12, y: 0 },
+  'temple-celeste': { univers: 'nexus', teinte: 35, y: 62 },
+  'temple-hanamura': { univers: 'overwatch', teinte: 320, y: 66 },
+  'tombe-reine-araignee': { univers: 'nexus', teinte: 235, y: 16, large: true },
+  'tours-du-destin': { univers: 'nexus', teinte: 160, y: 3 },
+  'val-maudit': { univers: 'nexus', teinte: 285, y: 26 },
+};
+const bgHabillage = (b) => BG_CARTES[b.id] || {};
+const bgImageSrc = (b, sorte) => (BG_CARTES[b.id] ? `assets/maps/${b.id}/${sorte}.webp` : b.image || '');
+// Sans art ni vignette, le portrait ; sans portrait, les initiales du cadre (data-fallback).
+const bgImage = (b, sorte) => `<img src="${bgEsc(bgImageSrc(b, sorte))}" alt="" onerror="this.onerror=()=>{this.parentNode.classList.add('fallback');this.remove()};this.src='${bgEsc(b.image || '')}'" />`;
 
 /* =========================================================================
    POINTS D'INTÉRÊT SUR LA MINIMAP
@@ -100,15 +135,16 @@ const getInitialLangBg = () => {
   return (browserLang && browserLang.toLowerCase().startsWith('fr')) ? 'fr' : 'en';
 };
 
-const bgState = { search: '', bgId: null, lang: getInitialLangBg() };
+const bgState = { search: '', ranked: false, bgId: null, lang: getInitialLangBg() };
 
 const $bg = id => document.getElementById(id);
 const bgEls = {
   siteTitle: $bg('siteTitle'), headerNav: $bg('headerNav'), socials: $bg('socials'), siteUpdate: $bg('siteUpdate'),
   langSwitcher: $bg('langSwitcher'), searchInput: $bg('searchInput'), resultsCount: $bg('resultsCount'),
-  bgTitle: $bg('bgTitle'), bgNote: $bg('bgNote'), bgList: $bg('bgList'), detailView: $bg('detailView'),
+  bgTitle: $bg('bgTitle'), bgList: $bg('bgList'), detailView: $bg('detailView'),
   tooltipPortal: $bg('tooltipPortal'),
 };
+const bgLayout = document.querySelector('.layout');
 
 const bgLoc = (val) => (val && typeof val === 'object' && !Array.isArray(val)) ? (val[bgState.lang] !== undefined ? val[bgState.lang] : (val['fr'] || '')) : (val || '');
 function bgT(key, vars) {
@@ -137,12 +173,15 @@ const BG_ICONS = {
 };
 
 function bgVisible() { return BATTLEGROUNDS.filter(b => b.enabled !== false); }
+// Toutes les cartes, par ordre alphabétique dans la langue affichée.
+function bgTriees() {
+  return bgVisible().sort((a, b) => bgLoc(a.name).localeCompare(bgLoc(b.name), bgState.lang, { sensitivity: 'base' }));
+}
 function bgFiltered() {
   const q = bgNormalize(bgState.search);
-  return bgVisible()
-    .filter(b => !q || bgNormalize(b.name?.fr).includes(q) || bgNormalize(b.name?.en).includes(q))
-    .sort((a,b) => bgLoc(a.name).localeCompare(bgLoc(b.name), bgState.lang, {sensitivity:'base'}));
+  return bgTriees().filter(b => !q || bgNormalize(b.name?.fr).includes(q) || bgNormalize(b.name?.en).includes(q));
 }
+const bgCompte = (n) => (n ? bgT(n > 1 ? 'resultsCount' : 'resultsCountSingular', { n }) : bgT('emptyList'));
 function bgCurrent() { return BATTLEGROUNDS.find(b => b.id === bgState.bgId && b.enabled !== false) || null; }
 
 function renderBgHeader() {
@@ -174,101 +213,61 @@ function renderBgSiteUpdate() {
     + `<span class="site-update-date">${bgEsc(date)}</span>`;
 }
 
+// Les résultats d'une recherche faite depuis la fiche d'une carte.
 function renderBgList() {
   const list = bgFiltered();
-  bgEls.resultsCount.textContent = list.length > 1 ? bgT('resultsCount', {n:list.length}) : bgT('resultsCountSingular', {n:list.length});
-  if (!list.length) {
-    bgEls.bgList.innerHTML = `<div class="empty-state">${bgT('emptyList')}</div>`;
-    return;
-  }
-  bgEls.bgList.innerHTML = list.map(b => `
-    <button class="hero-link${b.id===bgState.bgId?' active':''}" type="button" data-bg-id="${b.id}">
-        <div class="portrait-wrapper" style="position: relative; flex-shrink: 0; display: flex;">
-            <div class="portrait" data-fallback="${bgEsc(bgInitials(bgLoc(b.name)))}">
-                <img src="${b.image||''}" alt="${bgEsc(bgLoc(b.name))}" loading="lazy" onerror="this.parentNode.classList.add('fallback');this.remove();" />
-            </div>
-        </div>
-        <div class="hero-meta">
-            <div class="hero-name-row">
-                <div class="hero-name">${bgEsc(bgLoc(b.name))}</div>
-            </div>
-        </div>
-    </button>`).join('');
+  bgEls.resultsCount.textContent = list.length ? bgCompte(list.length) : '';
+  bgEls.bgList.innerHTML = list.map(b => `<a class="ligne-carte${b.id === bgState.bgId ? ' active' : ''}" style="--teinte:${bgHabillage(b).teinte ?? 250}" href="#${bgEsc(bgLooseHashEncode(bgHashFor(b)))}" data-bg-id="${bgEsc(b.id)}"><span class="image" data-fallback="${bgEsc(bgInitials(bgLoc(b.name)))}">${bgImage(b, 'vignette')}</span>${bgEsc(bgLoc(b.name))}</a>`).join('')
+    || `<div class="empty-state">${bgT('emptyList')}</div>`;
 }
 
-// `contexte` sert à la mesure d'audience : il dit d'où part le clic (« maps-derniere »,
-// « maps-patch », « carte/val-maudit »), comme sur le site des builds.
-function bgBuildYoutubeCarouselMarkup(videos, contexte) {
-  const slug = (v, id) => {
-    const nom = bgNormalize(v?.title?.fr || v?.title?.en || '').replace(/ /g, '-') || id;
-    return contexte ? contexte + '/' + nom : nom;
-  };
-  const slides = (videos||[])
-    .map(v => ({ v, id: bgParseYouTubeId(v?.youtubeId||v?.youtubeUrl||v?.url||'') }))
-    .filter(x => x.id);
-  if (!slides.length) return '';
-  const isTouchLike = window.matchMedia('(hover: none), (pointer: coarse)').matches;
-  const linkAttrs = isTouchLike ? '' : ' target="_blank" rel="noopener noreferrer"';
-  const slidesHtml = slides.map((x, idx) => `
-    <div class="combo-slide${idx===0?' is-active':''}" data-index="${idx}">
-      <div class="combo-slide-title">${bgEsc(bgLoc(x.v.title) || '')}</div>
-      <a class="combo-stage guide-stage-link" data-yt-id="${x.id}" data-video-track="${bgEsc(slug(x.v, x.id))}" data-video-title="${bgEsc(x.v?.title?.fr || x.v?.title?.en || x.id)}" href="https://www.youtube.com/watch?v=${x.id}"${linkAttrs}>
-        <img class="combo-poster" src="${bgYtThumb(x.id)}" alt="${bgEsc(bgLoc(x.v.title))}" loading="lazy" />
-        <span class="youtube-play"></span>
-      </a>
-    </div>
-  `).join('');
-  const navHtml = slides.length > 1 ? `
+// Un lien vers une vidéo. Les classes et attributs servent à la mesure d'audience et, au
+// doigt, à l'ouverture de l'application YouTube (voir l'écoute des clics plus bas).
+// `contexte` dit d'où part le clic (« maps-derniere », « maps-patch », « carte/val-maudit »),
+// comme sur le site des builds.
+function bgLienVideo(v, contexte, classe, contenu) {
+  const id = bgIdVideo(v), titre = v?.title?.fr || v?.title?.en || '';
+  const slug = contexte + '/' + (bgNormalize(titre).replace(/ /g, '-') || id);
+  return `<a class="guide-stage-link ${classe}" data-yt-id="${id}" data-video-track="${bgEsc(slug)}" data-video-title="${bgEsc(titre || id)}" href="https://www.youtube.com/watch?v=${id}"${bgTactile ? '' : ' target="_blank" rel="noopener noreferrer"'}>${contenu}</a>`;
+}
+
+// Les vidéos guide d'une carte.
+function bgCarrouselVideos(videos, contexte) {
+  const liste = (videos || []).filter(bgIdVideo);
+  if (!liste.length) return '';
+  const slides = liste.map((v, i) => `
+    <div class="combo-slide${i === 0 ? ' is-active' : ''}">
+      <div class="combo-slide-title">${bgEsc(bgLoc(v.title))}</div>
+      ${bgLienVideo(v, contexte, 'combo-stage', `<img class="combo-poster" src="${bgYtThumb(bgIdVideo(v))}" alt="${bgEsc(bgLoc(v.title))}" loading="lazy" /><span class="youtube-play"></span>`)}
+    </div>`).join('');
+  const nav = liste.length > 1 ? `
     <button class="combo-nav prev" type="button" aria-label="${bgT('prevVideo')}">&#10094;</button>
     <button class="combo-nav next" type="button" aria-label="${bgT('nextVideo')}">&#10095;</button>
-    <div class="combo-dots">${slides.map((_,idx)=>`<span class="combo-dot${idx===0?' is-active':''}" data-dot="${idx}"></span>`).join('')}</div>
-  ` : '';
-  return `<div class="combo-carousel">${slidesHtml}${navHtml}</div>`;
+    <div class="combo-dots">${liste.map((_, i) => `<span class="combo-dot${i === 0 ? ' is-active' : ''}" data-dot="${i}"></span>`).join('')}</div>` : '';
+  return `<div class="combo-carousel">${slides}${nav}</div>`;
 }
 
 function bindBgCarousel() {
-  bgEls.detailView.querySelectorAll('.combo-carousel').forEach(carousel => {
-    if (carousel.dataset.bound) return;
-    carousel.dataset.bound = '1';
-    const slides = [...carousel.querySelectorAll('.combo-slide')];
-    const dots = [...carousel.querySelectorAll('.combo-dot')];
-    const prevBtn = carousel.querySelector('.combo-nav.prev');
-    const nextBtn = carousel.querySelector('.combo-nav.next');
-    let active = 0;
-    function goTo(idx) {
-      if (idx < 0) idx = slides.length - 1;
-      if (idx >= slides.length) idx = 0;
-      if (idx === active) return;
-      slides[active].classList.remove('is-active');
-      dots[active]?.classList.remove('is-active');
-      active = idx;
-      slides[active].classList.add('is-active');
-      dots[active]?.classList.add('is-active');
-    }
-    prevBtn?.addEventListener('click', () => goTo(active - 1));
-    nextBtn?.addEventListener('click', () => goTo(active + 1));
-    dots.forEach(d => d.addEventListener('click', () => goTo(Number(d.dataset.dot))));
-
-    if (window.matchMedia('(hover: none), (pointer: coarse)').matches) {
-      slides.forEach(slide => {
-        const link = slide.querySelector('.guide-stage-link[data-yt-id]');
-        if (!link) return;
-        link.addEventListener('click', (e) => {
-          e.preventDefault();
-          bgOpenYoutubeForceApp(link.dataset.ytId);
-        });
-      });
-    }
-  });
+  const carousel = bgEls.detailView.querySelector('.combo-carousel');
+  if (!carousel) return;
+  const slides = [...carousel.querySelectorAll('.combo-slide')];
+  const dots = [...carousel.querySelectorAll('.combo-dot')];
+  let active = 0;
+  const goTo = (i) => {
+    active = (i + slides.length) % slides.length;
+    slides.forEach((s, k) => s.classList.toggle('is-active', k === active));
+    dots.forEach((d, k) => d.classList.toggle('is-active', k === active));
+  };
+  carousel.querySelector('.prev')?.addEventListener('click', () => goTo(active - 1));
+  carousel.querySelector('.next')?.addEventListener('click', () => goTo(active + 1));
+  dots.forEach((d, k) => d.addEventListener('click', () => goTo(k)));
 }
 
 /* ── Accueil, quand aucune carte n'est choisie ─────────────────────────────
-   Même page que l'accueil du site des builds — dernières vidéos, analyses de patch —
-   sans la liste des auteurs de builds, et les cartes en ranked à la place de la
-   rotation gratuite des héros. Le contenu est lu
-   directement sur le site des builds (même origine, eowea.github.io) : ce qu'on y
-   modifie dans l'admin apparaît ici sans rien recopier. Si ce chargement échoue,
-   les vidéos retombent sur la copie locale de STREAMER_CONFIG. */
+   En haut, l'écran de sélection : toutes les cartes, sur l'illustration de celle qu'on
+   survole. Dessous, les vidéos du site des builds, lues directement sur lui (même origine,
+   eowea.github.io) : ce qu'on y modifie dans l'admin apparaît ici sans rien recopier. Si ce
+   chargement échoue, elles retombent sur la copie locale de STREAMER_CONFIG. */
 const BG_BUILDS_URL = 'https://eowea.github.io/builds/';
 let bgBuildsPromesse = null;
 let bgBuildsCharges;   // undefined = pas encore de réponse ; null = échec ; objet = contenu
@@ -320,49 +319,109 @@ function bgVideosDeSource(source, config) {
   return liste.filter(v => !exclus.has(bgIdVideo(v)));
 }
 
-// Cartes en ranked : celles cochées « En ranked » dans l'admin (champ ranked), dans
-// l'ordre alphabétique. Un clic ouvre la fiche de la carte, comme dans la liste.
-function bgRankedHtml() {
-  const cartes = bgVisible().filter(b => b.ranked)
-    .sort((a, b) => bgLoc(a.name).localeCompare(bgLoc(b.name), bgState.lang, { sensitivity: 'base' }));
-  if (!cartes.length) return `<div class="empty-state">${bgT('rankedEmpty')}</div>`;
-  return `<div class="rotation-hero-grid">${cartes.map(b => {
-    const nom = bgLoc(b.name);
-    return `<button class="rotation-hero ranked-map" type="button" data-bg-id="${bgEsc(b.id)}" title="${bgEsc(nom)}">
-      <div class="rotation-hero-portrait" data-fallback="${bgEsc(bgInitials(nom))}"><img src="${bgEsc(b.image || '')}" alt="${bgEsc(nom)}" loading="lazy" onerror="this.parentNode.classList.add('fallback');this.remove();" /></div>
-      <div class="rotation-hero-name">${bgEsc(nom)}</div>
-    </button>`;
-  }).join('')}</div>`;
+/* ── Écran de sélection ── */
+let bgMontree = null;   // la carte dont l'illustration est affichée
+
+const BG_ICONE_RANKED = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 5H3.5v1.5A3.5 3.5 0 0 0 7 10M17 5h3.5v1.5A3.5 3.5 0 0 1 17 10"/><path d="M12 14v4M8 20.5h8"/></svg>';
+
+function bgSelectionHtml() {
+  const cartes = bgTriees();
+  return `<section class="selection" id="selection" style="--n:${Math.max(4, Math.ceil(cartes.length / 2))}" aria-label="${bgEsc(bgT('bgTitle'))}">
+    <div class="sel-fond" id="selFond" aria-hidden="true"></div>
+    <div class="sel-scene">
+      <div class="sel-outils"><button class="sel-puce" type="button" id="selRanked">${BG_ICONE_RANKED}${bgEsc(bgT('ranked'))}</button><span id="selCompte" aria-live="polite"></span></div>
+      <div class="sel-titre" id="selTitre"></div>
+      <div class="sel-cartes">${cartes.map(b => `<a class="sel-carte" href="#${bgEsc(bgLooseHashEncode(bgHashFor(b)))}" data-bg-id="${bgEsc(b.id)}">
+        ${bgImage(b, 'vignette')}${b.ranked ? `<span class="icone-ranked" title="${bgEsc(bgT('ranked'))}">${BG_ICONE_RANKED}</span>` : ''}<strong>${bgEsc(bgLoc(b.name))}</strong></a>`).join('')}</div>
+      <button class="sel-puce sel-suite" type="button" id="selSuite">${bgEsc(bgT('seeVideos'))}</button>
+    </div>
+  </section>`;
+}
+
+// Nom, univers et accroche : la même tête sur l'écran de sélection et sur la fiche.
+function bgTeteHtml(b) {
+  const univers = bgHabillage(b).univers;
+  const sous = [univers && BG_UNIVERS[univers], b.ranked && bgT('ranked')].filter(Boolean).map(bgEsc).join('<i></i>');
+  return `<div class="tete">${univers ? `<div class="tete-logo"><img src="assets/jeu/univers-${univers}.webp" alt="" /></div>` : ''}
+      <div><h2 class="detail-title">${bgEsc(bgLoc(b.name))}</h2>${sous ? `<p class="tete-sous">${sous}</p>` : ''}</div></div>
+    <p class="detail-headline">${bgEsc(bgLoc(b.headline))}</p>`;
+}
+
+// Affiche une carte en grand. Son illustration n'est posée qu'une fois chargée : la précédente
+// reste en place jusque-là, puis disparaît sous elle.
+function bgMontrerCarte(b) {
+  const fond = document.getElementById('selFond');
+  if (!b || !fond) return;
+  bgMontree = b.id;
+  document.querySelectorAll('.sel-carte').forEach(c => c.classList.toggle('est-montre', c.dataset.bgId === b.id));
+  document.getElementById('selTitre').innerHTML = bgTeteHtml(b);
+  const image = new Image();
+  image.alt = '';
+  image.onload = () => {
+    if (bgMontree !== b.id || !fond.isConnected) return;
+    const avant = [...fond.children];
+    fond.append(image);
+    setTimeout(() => avant.forEach(e => e.remove()), 400);
+  };
+  image.onerror = () => { image.onerror = null; image.src = b.image || ''; };
+  image.src = bgImageSrc(b, 'art');
+}
+
+// Accorde l'écran de sélection à la recherche et au bouton « En ranked », sans le redessiner.
+function bgMajSelection() {
+  if (!document.getElementById('selection')) return;
+  const allumees = bgFiltered().filter(b => !bgState.ranked || b.ranked), ids = new Set(allumees.map(b => b.id));
+  document.querySelectorAll('.sel-carte').forEach(c => c.classList.toggle('est-eteint', !ids.has(c.dataset.bgId)));
+  document.getElementById('selRanked').setAttribute('aria-pressed', String(bgState.ranked));
+  document.getElementById('selCompte').textContent = bgCompte(allumees.length);
+  const actuelle = bgTriees().find(b => b.id === bgMontree);
+  const montre = (actuelle && (ids.has(actuelle.id) || !allumees.length)) ? actuelle
+    // Première visite : une carte au hasard. Recherche : le premier résultat.
+    : bgState.search.trim() ? allumees[0] : (allumees.length ? allumees : bgTriees())[Math.floor(Math.random() * (allumees.length || bgTriees().length))];
+  if (montre && (montre.id !== bgMontree || !document.getElementById('selTitre').firstChild)) bgMontrerCarte(montre);
+}
+
+// Le petit délai évite de changer d'illustration à chaque vignette traversée par la souris.
+let bgSurvolTimer = null;
+function bgSurvolerCarte(cible, delai) {
+  clearTimeout(bgSurvolTimer);
+  const vignette = cible.closest('.sel-carte');
+  if (!vignette || vignette.dataset.bgId === bgMontree) return;
+  bgSurvolTimer = setTimeout(() => bgMontrerCarte(BATTLEGROUNDS.find(b => b.id === vignette.dataset.bgId)), delai);
+}
+bgEls.detailView.addEventListener('pointerover', (e) => { if (e.pointerType !== 'touch') bgSurvolerCarte(e.target, 110); });
+bgEls.detailView.addEventListener('focusin', (e) => bgSurvolerCarte(e.target, 0));
+
+/* ── Vidéos, sous l'écran de sélection : la dernière en grand, les analyses de patch et les
+   précédentes à côté. ── */
+function bgVideosHtml(builds) {
+  if (builds === undefined) return `<div class="empty-state">${bgT('homeLoading')}</div>`;
+  const config = (builds && builds.config) || STREAMER_CONFIG;
+  const [derniere, ...autres] = bgVideosDeSource(BG_SOURCES_VIDEOS[0], config).filter(bgIdVideo);
+  const patchs = bgVideosDeSource(BG_SOURCES_VIDEOS[1], config).filter(bgIdVideo);
+  if (!derniere && !patchs.length) return `<div class="empty-state">${bgT('noVideosYet')}</div>`;
+  // Toutes les vidéos n'ont pas de miniature haute définition : YouTube renvoie alors
+  // une image grise de 120 px, qu'on remplace par la miniature ordinaire.
+  const grande = v => {
+    const id = bgIdVideo(v);
+    return bgLienVideo(v, 'maps-derniere', 'video-grande', `<span class="vignette"><img src="https://i.ytimg.com/vi/${id}/maxresdefault.jpg" alt="" loading="lazy" onload="if(this.naturalWidth<=120)this.src='${bgYtThumb(id)}'" onerror="this.onerror=null;this.src='${bgYtThumb(id)}'" /></span><span class="video-titre">${bgEsc(bgLoc(v.title))}</span>`);
+  };
+  const ligne = contexte => v => bgLienVideo(v, contexte, 'video-ligne', `<span class="vignette"><img src="${bgYtThumb(bgIdVideo(v))}" alt="" loading="lazy" /></span><span>${bgEsc(bgLoc(v.title))}</span>`);
+  const cadre = (titre, contenu) => `<section class="carte"><h2 class="carte-titre">${bgT(titre)}</h2>${contenu}</section>`;
+  const cote = (patchs.length ? cadre('patchAnalysisTitle', patchs.slice(0, 2).map(ligne('maps-patch')).join('')) : '')
+    + (autres.length ? cadre('previousVideos', autres.slice(0, 4).map(ligne('maps-derniere')).join('')) : '');
+  return `<div class="videos-accueil">${derniere ? cadre('latestVideoTitle', grande(derniere)) : ''}${cote ? `<div class="videos-cote">${cote}</div>` : ''}</div>`;
 }
 
 function renderBgAccueil() {
-  const dessiner = (builds) => {
-    // L'utilisateur a pu choisir une carte pendant le chargement : on ne l'écrase pas.
-    if (bgCurrent()) return;
-    const config = (builds && builds.config) || STREAMER_CONFIG;
-    const col = (titre, videos, contexte) => {
-      const markup = builds === undefined ? '' : bgBuildYoutubeCarouselMarkup(videos || [], contexte);
-      const corps = builds === undefined
-        ? `<div class="empty-state">${bgT('homeLoading')}</div>`
-        : markup ? `<section class="guide-video-section">${markup}</section>` : `<div class="empty-state">${bgT('noVideosYet')}</div>`;
-      return `<div class="video-group">
-        <h2 class="section-title" style="text-align:center;margin-bottom:16px;">${bgT(titre)}</h2>
-        ${corps}
-      </div>`;
-    };
-    // À la place de la rotation gratuite du site des builds : les cartes en ranked,
-    // propres à ce site, donc affichées tout de suite sans attendre le chargement.
-    const ranked = `<div class="video-group">
-        <h2 class="section-title" style="text-align:center;margin-bottom:16px;">${bgT('rankedTitle')}</h2>
-        <section class="rotation-section">${bgRankedHtml()}</section>
-      </div>`;
-    bgEls.detailView.innerHTML = `<div class="videos-layout with-guide">${col('latestVideoTitle', bgVideosDeSource(BG_SOURCES_VIDEOS[0], config), 'maps-derniere')}${col('patchAnalysisTitle', bgVideosDeSource(BG_SOURCES_VIDEOS[1], config), 'maps-patch')}</div>${ranked}`;
-    bindBgCarousel();
-  };
-  // Déjà chargé : affichage direct. Sinon un squelette, remplacé dès que le site des builds a répondu.
-  if (bgBuildsCharges !== undefined) { dessiner(bgBuildsCharges); return; }
-  dessiner(undefined);
-  bgChargerBuilds().then(dessiner);
+  bgEls.detailView.innerHTML = bgSelectionHtml() + `<div class="bloc accueil" id="accueilVideos">${bgVideosHtml(bgBuildsCharges)}</div>`;
+  bgMajSelection();
+  if (bgBuildsCharges !== undefined) return;
+  // L'utilisateur a pu ouvrir une carte pendant le chargement : il n'y a alors rien à remplir.
+  bgChargerBuilds().then(builds => {
+    const zone = document.getElementById('accueilVideos');
+    if (zone) zone.innerHTML = bgVideosHtml(builds);
+  });
 }
 
 function bgOpenYoutubeForceApp(id) {
@@ -411,7 +470,7 @@ const BG_AIDE_MINIMAP = {
   close:  { cle: 'closeZoomHint', icone: '<path d="M6 6l12 12M18 6 6 18"/>' },
 };
 function bgAideMinimapHtml(gestes) {
-  return `<ul class="bg-minimap-help">${gestes.map(g => {
+  return `<ul class="aide-minimap">${gestes.map(g => {
     const a = BG_AIDE_MINIMAP[g];
     const texte = bgT(bgTactile ? a.cle + 'Touch' : a.cle);
     return `<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${a.icone}</svg>${bgEsc(texte)}</li>`;
@@ -423,8 +482,8 @@ function bgLegendeHtml(b) {
   const types = Object.keys(BG_HOTSPOT_TYPES)
     .filter(k => points.some(h => bgHotspotTypeKey(h.type) === k));
   if (!types.length) return '';
-  return `<div class="bg-hotspot-legend">${types.map(k =>
-    `<button class="bg-legend-item" type="button" data-type="${k}" aria-pressed="false" title="${bgEsc(bgT('legendFilter'))}"><span class="bg-legend-dot" aria-hidden="true"></span>${bgEsc(bgLoc(BG_HOTSPOT_TYPES[k].label))}</button>`
+  return `<div class="legende">${types.map(k =>
+    `<button class="legende-type" type="button" data-type="${k}" aria-pressed="false" title="${bgEsc(bgT('legendFilter'))}">${bgEsc(bgLoc(BG_HOTSPOT_TYPES[k].label))}</button>`
   ).join('')}</div>`;
 }
 
@@ -507,13 +566,11 @@ function bgPointsListHtml(b) {
         <span class="point-badge">${g.t.icon}</span>
         <span class="point-group-name">${bgEsc(bgLoc(g.t.label))}</span>
         <span class="point-group-count">${g.items.length}</span>
-        <span class="point-chevron" aria-hidden="true">▸</span>
       </summary>
       <div class="point-group-body">
         ${bgRegrouperPoints(g.items).map(p => {
           const { titre, lieux } = bgTitreEtLieux(p.items.map(({ h }) => bgLoc(h.name)), bgLoc(g.t.label));
           const indices = p.items.map(({ i }) => i).join(' ');
-          const images = [...new Set(p.items.map(({ h }) => h.image).filter(Boolean))];
           return `
             <article class="point-item" data-points="${indices}">
               <div class="point-item-head">
@@ -523,8 +580,6 @@ function bgPointsListHtml(b) {
               ${lieux.length ? `<div class="point-locs">${lieux.map((l, k) =>
                 `<span class="point-loc" data-points="${p.items[k].i}">${bgEsc(l)}</span>`).join('')}</div>` : ''}
               ${p.texte ? `<p>${bgEsc(p.texte)}</p>` : ''}
-              ${images.length ? `<div class="point-shots">${images.map(src =>
-                `<div class="point-shot"><img src="${bgEsc(src)}" alt="${bgEsc(titre)}" loading="lazy" onerror="this.parentNode.remove()" /></div>`).join('')}</div>` : ''}
             </article>`;
         }).join('')}
       </div>
@@ -534,72 +589,50 @@ function bgPointsListHtml(b) {
 function renderBgDetail() {
   // La liste est reconstruite avec toutes ses familles repliées : plus rien à filtrer.
   bgTypesFiltres.clear();
+  clearTimeout(bgSurvolTimer);
   const b = bgCurrent();
+  bgLayout.classList.toggle('est-accueil', !b);
   if (!b) { renderBgAccueil(); return; }
-  const tipsHtml = (b.tips||[]).length
-    ? `<ul class="bullet-list">${b.tips.map(tip=>`<li>${bgEsc(bgLoc(tip))}</li>`).join('')}</ul>`
-    : `<p>${bgEsc(bgT('noTipsYet'))}</p>`;
-  const videoMarkup = bgBuildYoutubeCarouselMarkup(b.guideVideos, 'carte/' + b.id);
-  const videoSectionHtml = videoMarkup
-    ? `<section class="guide-video-section">${videoMarkup}</section>`
-    : `<div class="empty-state">${bgT('noVideosYet')}</div>`;
-
-  const points = bgHotspotsOf(b);
-  const marqueursHtml = bgMarqueursHtml(b);
-  const legendeHtml = bgLegendeHtml(b);
-  const aide = points.length ? ['point', 'zoom', 'legend'] : ['zoom'];
-  const minimapHtml = b.minimapImage
-    ? `<section class="bg-minimap-section">
-        <div class="bg-minimap-frame">
-          <div class="bg-minimap-stage is-zoomable">
-            <img src="${bgEsc(b.minimapImage)}" alt="${bgEsc(bgT('minimap'))} — ${bgEsc(bgLoc(b.name))}" />
-            ${marqueursHtml}
-            ${bgBoutonVue3dHtml(b)}
-          </div>
+  const cadre = (classe, titre, contenu) => `<article class="carte ${classe}"><h3 class="carte-titre">${titre}</h3>${contenu}</article>`;
+  const points = bgHotspotsOf(b), tips = b.tips || [];
+  const resume = cadre('', bgT('objectives'), `<p>${bgEsc(bgLoc(b.objectives))}</p>`);
+  const resumeDessous = !!(b.minimapImage && bgHabillage(b).large);
+  const videos = bgCarrouselVideos(b.guideVideos, 'carte/' + b.id);
+  const minimap = b.minimapImage
+    ? `<section class="carte">
+        <div class="minimap is-zoomable">
+          <img src="${bgEsc(b.minimapImage)}" alt="${bgEsc(bgT('minimap'))} — ${bgEsc(bgLoc(b.name))}" />
+          ${bgMarqueursHtml(b)}
+          ${bgBoutonVue3dHtml(b)}
         </div>
-        ${legendeHtml}
-        ${bgAideMinimapHtml(aide)}
+        ${bgLegendeHtml(b)}
+        ${bgAideMinimapHtml(points.length ? ['point', 'zoom', 'legend'] : ['zoom'])}
       </section>`
     : '';
 
-  bgEls.detailView.innerHTML = `
-    <section class="hero-header">
-      <div class="detail-portrait" data-fallback="${bgEsc(bgInitials(bgLoc(b.name)))}">
-        <img src="${b.image||''}" alt="${bgEsc(bgLoc(b.name))}" loading="lazy" onerror="this.parentNode.classList.add('fallback');this.remove();" />
-      </div>
-      <div>
-        <h2 class="detail-title">${bgEsc(bgLoc(b.name))}</h2>
-        <p class="detail-headline">${bgEsc(bgLoc(b.headline))}</p>
-      </div>
-    </section>
-    <section class="bg-map-row${minimapHtml ? '' : ' no-map'}">
-      <article class="card">
-        <div class="card-head">${bgT('pointsList')}${points.length ? ` <span class="card-count">(${points.length})</span>` : ''}</div>
-        <div class="card-body">${bgPointsListHtml(b)}</div>
-      </article>
-      ${minimapHtml}
-    </section>
-    <section class="meta-grid">
-      <article class="card">
-        <div class="card-head">${bgT('objectives')}</div>
-        <div class="card-body"><p>${bgEsc(bgLoc(b.objectives))}</p></div>
-      </article>
-      <article class="card">
-        <div class="card-head">${bgT('guideVideos')}</div>
-        <div class="card-body">${videoSectionHtml}</div>
-      </article>
-    </section>
-    <!-- Les conseils occupent seuls leur rangée : c'est la carte dont la longueur varie
-         le plus, et à côté du résumé elle l'étirait pour rien. Sur toute la largeur,
-         la liste passe sur deux colonnes plutôt que de s'allonger. -->
-    <section class="meta-grid one-col">
-      <article class="card tips-card">
-        <div class="card-head">${bgT('tips')}</div>
-        <div class="card-body">${tipsHtml}</div>
-      </article>
-    </section>
-  `;
+  bgEls.detailView.innerHTML = `<div class="fiche" style="--teinte:${bgHabillage(b).teinte ?? 250};--y:${bgHabillage(b).y ?? 22}%">
+    <div class="fiche-art" aria-hidden="true">${bgImage(b, 'art')}</div>
+    <div class="bloc">
+      <section class="banniere">${bgTeteHtml(b)}</section>
+      <section class="rangee-carte${minimap ? '' : ' sans-minimap'}">
+        <div class="pile">
+          ${resumeDessous ? '' : resume}
+          ${cadre('', bgT('pointsList') + (points.length ? `<span>${points.length}</span>` : ''), bgPointsListHtml(b))}
+        </div>
+        ${minimap ? `<div class="pile colonne-minimap">${minimap}${resumeDessous ? resume : ''}</div>` : ''}
+      </section>
+      ${cadre('carte-conseils', bgT('tips'), tips.length ? `<ul class="bullet-list">${tips.map(tip => `<li>${bgEsc(bgLoc(tip))}</li>`).join('')}</ul>` : `<p>${bgEsc(bgT('noTipsYet'))}</p>`)}
+      ${videos ? cadre('', bgT('guideVideos'), videos) : ''}
+    </div>${bgFlechesHtml(b)}</div>`;
   bindBgCarousel();
+}
+
+// Les flèches du jeu, sur les bords : carte précédente et suivante, par ordre alphabétique.
+function bgFlechesHtml(b) {
+  const liste = bgTriees(), i = liste.indexOf(b);
+  if (i < 0 || liste.length < 2) return '';
+  const fleche = (x, cote, mot) => `<a class="fleche-carte ${cote}" href="#${bgEsc(bgLooseHashEncode(bgHashFor(x)))}" data-bg-id="${bgEsc(x.id)}"><span><span class="hors-ecran">${bgT(mot)} : </span>${bgEsc(bgLoc(x.name))}</span></a>`;
+  return fleche(liste.at(i - 1), 'gauche', 'prevMap') + fleche(liste[(i + 1) % liste.length], 'droite', 'nextMap');
 }
 
 /* ── Infobulle d'un point de la minimap ───────────────────────────────────
@@ -760,9 +793,9 @@ const BG_VUES_3D = new Set(['mine-hantee', 'passe-alterac']);
 
 function bgBoutonVue3dHtml(b) {
   if (!BG_VUES_3D.has(b.id)) return '';
-  return `<button class="bg-vue3d-btn" type="button" aria-haspopup="dialog">
+  return `<button class="bouton-or bg-vue3d-btn" type="button" aria-haspopup="dialog">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5"/><path d="M12 12v10"/></svg>
-      ${bgEsc(bgT('vue3d'))} <span class="bg-vue3d-beta">${bgEsc(bgT('vue3dBeta'))}</span>
+      ${bgEsc(bgT('vue3d'))} <span class="beta">${bgEsc(bgT('vue3dBeta'))}</span>
     </button>`;
 }
 
@@ -789,14 +822,13 @@ function bgOuvrirAvertissementVue3d() {
   const o = bgOverlayVue3d();
   o.dataset.etape = 'avertissement';
   o.innerHTML = `
-    <div class="vue3d-dialogue" role="dialog" aria-modal="true" aria-labelledby="vue3dTitre">
-      <div class="vue3d-badge">${bgEsc(bgT('vue3dBeta'))}</div>
-      <h3 id="vue3dTitre">${bgEsc(bgT('vue3dTitre'))}</h3>
+    <div class="carte vue3d-dialogue" role="dialog" aria-modal="true" aria-labelledby="vue3dTitre">
+      <h3 class="carte-titre" id="vue3dTitre">${bgEsc(bgT('vue3dTitre'))}</h3>
       <p>${bgEsc(bgT('vue3dTexte'))}</p>
       <p>${bgEsc(bgT('vue3dChargement'))}</p>
       <div class="vue3d-actions">
-        <button type="button" class="vue3d-secondaire" data-vue3d="annuler">${bgEsc(bgT('vue3dAnnuler'))}</button>
-        <button type="button" class="vue3d-principal" data-vue3d="lancer">${bgEsc(bgT('vue3dLancer'))}</button>
+        <button type="button" class="btn" data-vue3d="annuler">${bgEsc(bgT('vue3dAnnuler'))}</button>
+        <button type="button" class="bouton-or" data-vue3d="lancer">${bgEsc(bgT('vue3dLancer'))}</button>
       </div>
     </div>`;
   o.classList.add('active');
@@ -810,7 +842,7 @@ function bgLancerVue3d() {
   o.dataset.etape = 'vue';
   o.innerHTML = `
     <iframe class="vue3d-cadre" src="carte-3d.html?integre#${encodeURIComponent(b.id)}" title="${bgEsc(bgT('vue3dTitre'))} — ${bgEsc(bgLoc(b.name))}" allow="fullscreen"></iframe>
-    <button class="map-zoom-close vue3d-fermer" type="button" data-vue3d="fermer" aria-label="${bgEsc(bgT('vue3dFermer'))}">✕</button>`;
+    <button class="close-overlay vue3d-fermer" type="button" data-vue3d="fermer" aria-label="${bgEsc(bgT('vue3dFermer'))}">&times;</button>`;
   o.classList.add('active');
   document.documentElement.classList.add('vue3d-ouverte');   // pas de défilement derrière
   o.querySelector('.vue3d-fermer').focus();
@@ -837,19 +869,19 @@ function bgOpenMapZoom() {
   const overlay = document.getElementById('mapZoomOverlay');
   if (!b || !b.minimapImage || !overlay) return;
   overlay.innerHTML = `
-    <button class="map-zoom-close" type="button" aria-label="${bgEsc(bgT('closeZoom'))}">✕</button>
+    <button class="close-overlay" type="button" aria-label="${bgEsc(bgT('closeZoom'))}">&times;</button>
     <div class="map-zoom-inner">
-      <div class="bg-minimap-stage map-zoom-stage">
+      <h2 class="map-zoom-titre">${bgEsc(bgLoc(b.name))}</h2>
+      <div class="minimap map-zoom-stage">
         <img src="${bgEsc(b.minimapImage)}" alt="${bgEsc(bgT('minimap'))} — ${bgEsc(bgLoc(b.name))}" />
         ${bgMarqueursHtml(b)}
       </div>
-      <div class="bg-minimap-caption">${bgEsc(bgLoc(b.name))}</div>
       ${bgLegendeHtml(b)}
       ${bgAideMinimapHtml(bgHotspotsOf(b).length ? ['point', 'legend', 'close'] : ['close'])}
     </div>`;
   overlay.classList.add('active');
   bgAppliquerFiltre();   // l'agrandissement montre la même sélection que la fiche
-  overlay.querySelector('.map-zoom-close').focus();
+  overlay.querySelector('.close-overlay').focus();
 }
 // Renvoie true si elle avait bien quelque chose à fermer, pour que Échap sache
 // s'il doit enchaîner sur l'infobulle.
@@ -868,7 +900,7 @@ function bgCloseMapZoom() {
   bgEls.detailView.addEventListener('click', (e) => {
     if (e.target.closest('.bg-vue3d-btn')) { bgOuvrirAvertissementVue3d(); return; }
     if (e.target.closest('.bg-hotspot')) return;
-    if (!e.target.closest('.bg-minimap-stage.is-zoomable')) return;
+    if (!e.target.closest('.minimap.is-zoomable')) return;
     bgOpenMapZoom();
   });
 
@@ -876,8 +908,8 @@ function bgCloseMapZoom() {
   if (!overlay) return;
   overlay.addEventListener('click', (e) => {
     if (e.target.closest('.bg-hotspot')) return;
-    if (e.target.closest('.bg-legend-item')) return;   // la légende filtre, elle ne ferme pas
-    if (e.target.closest('.map-zoom-close')) { bgCloseMapZoom(); return; }
+    if (e.target.closest('.legende-type')) return;   // la légende filtre, elle ne ferme pas
+    if (e.target.closest('.close-overlay')) { bgCloseMapZoom(); return; }
     // Tout ce qui n'est pas l'image ferme : le fond, mais aussi la marge, le bandeau
     // et la légende, qui ne sont pas interactifs.
     if (!e.target.closest('.map-zoom-stage')) bgCloseMapZoom();
@@ -892,9 +924,9 @@ function bgCloseMapZoom() {
 const bgTypesFiltres = new Set();
 function bgAppliquerFiltre() {
   const actif = bgTypesFiltres.size > 0;
-  document.querySelectorAll('.bg-minimap-stage .bg-hotspot').forEach(m =>
+  document.querySelectorAll('.minimap .bg-hotspot').forEach(m =>
     m.classList.toggle('is-filtered-out', actif && !bgTypesFiltres.has(m.dataset.type)));
-  document.querySelectorAll('.bg-legend-item').forEach(l => {
+  document.querySelectorAll('.legende-type').forEach(l => {
     const choisi = bgTypesFiltres.has(l.dataset.type);
     l.classList.toggle('is-dim', actif && !choisi);
     l.classList.toggle('is-active', choisi);
@@ -912,7 +944,7 @@ function bgChoisirType(type) {
   bgAppliquerFiltre();
 }
 document.addEventListener('click', (e) => {
-  const item = e.target.closest('.bg-legend-item');
+  const item = e.target.closest('.legende-type');
   if (item) bgChoisirType(item.dataset.type);
 });
 (function bindBgTypeFilter() {
@@ -981,8 +1013,7 @@ document.addEventListener('click', (e) => {
 })();
 
 /* ── Adresse de la page ───────────────────────────────────────────────────
-   Même mécanique que la page Builds : le fragment porte l'identifiant de la carte,
-   posé en replaceState pour ne pas empiler une entrée d'historique à chaque clic.
+   Le fragment porte l'identifiant de la carte.
    Les identifiants sont déjà des noms lisibles, d'où des liens du genre
    #comte-du-dragon, partageables tels quels. */
 function bgLooseHashEncode(str) {
@@ -1008,11 +1039,17 @@ function bgHashFor(b) {
   if (bgState.lang === 'en') return bgSlugify(b.name?.en) || b.id;
   return b.id;
 }
+// Ouvrir une carte ou revenir à l'accueil ajoute une étape à l'historique : le bouton
+// Précédent du navigateur ramène donc à la page d'avant. Changer de langue réécrit
+// seulement l'adresse de la page en cours.
+let bgPageEcrite, bgAdresseEcrite;
 function bgUpdateHash() {
-  const b = bgCurrent();
-  // Sans carte sélectionnée, on retire le fragment plutôt que d'en laisser un mort.
-  if (!b) { history.replaceState(null, '', location.pathname + location.search); return; }
-  history.replaceState(null, '', '#' + bgLooseHashEncode(bgHashFor(b)));
+  const b = bgCurrent(), page = b ? b.id : '';
+  const url = b ? '#' + bgLooseHashEncode(bgHashFor(b)) : location.pathname + location.search;
+  const change = bgPageEcrite !== undefined && page !== bgPageEcrite;
+  history[change ? 'pushState' : 'replaceState'](null, '', url);
+  bgPageEcrite = page;
+  bgAdresseEcrite = location.href;
 }
 function bgRestoreFromHash() {
   const brut = (location.hash || '').replace(/^#/, '');
@@ -1031,10 +1068,11 @@ function bgRestoreFromHash() {
 }
 
 function renderBgAll() {
+  document.documentElement.lang = bgState.lang;
   document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.toggle('active', btn.dataset.lang === bgState.lang));
   bgEls.searchInput.placeholder = bgT('searchPlaceholder');
   bgEls.bgTitle.textContent = bgT('bgTitle');
-  bgEls.bgNote.textContent = bgT('bgNote');
+  document.getElementById('retourBtn').textContent = bgT('back');
   renderBgHeader();
   renderBgList();
   renderBgDetail();
@@ -1053,7 +1091,8 @@ function renderBgFooter() {
   pied.innerHTML = `<span class="footer-note">${bgEsc(bgT('footerNote'))}</span>`
     + `<a class="footer-link" href="${bgEsc(cible)}">`
     + `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 7 9 6 9-6"/></svg>`
-    + `<span>${bgEsc(bgT('footerContact'))}</span></a>`;
+    + `<span>${bgEsc(bgT('footerContact'))}</span></a>`
+    + `<p class="footer-droits">${bgEsc(bgT('footerRights'))}</p>`;
   pied.hidden = false;
 }
 
@@ -1074,48 +1113,94 @@ function bgTrack(nom, titre) {
     window.goatcounter.count({ path: nom, title: titre || nom, event: true });
   } catch (e) { /* sans effet */ }
 }
-// Ouvrir une carte, depuis la liste ou depuis les cartes en ranked de l'accueil.
+// Ouvrir une carte, depuis l'écran de sélection, la recherche ou les flèches.
 // Le nom français sert de titre, pour qu'une lecture en anglais compte au même endroit.
 function bgOuvrirCarte(id, depuis) {
   const b = BATTLEGROUNDS.find(x => x.id === id);
-  if (b) bgTrack('carte/' + id, b.name?.fr || id);
-  if (depuis) bgTrack('carte-depuis/' + depuis + '/' + id, (b?.name?.fr || id) + ' (' + depuis + ')');
+  if (!b) return;
+  bgTrack('carte/' + id, b.name?.fr || id);
+  if (depuis) bgTrack('carte-depuis/' + depuis + '/' + id, (b.name?.fr || id) + ' (' + depuis + ')');
+  bgAller(id);
+}
+// Va à une carte, ou à l'accueil avec null : la recherche est levée, la page reprend en haut.
+function bgAller(id) {
+  bgViderRecherche();
+  bgHideHotspotTip(true);
+  bgMontree = id || bgState.bgId || bgMontree;   // de retour à l'accueil, la carte quittée est affichée
   bgState.bgId = id;
   renderBgAll();
+  window.scrollTo(0, 0);
 }
+function bgViderRecherche() {
+  clearTimeout(bgSearchTimeout);
+  bgState.search = bgEls.searchInput.value = '';
+  bgListeProvisoire(false);
+}
+/* Sur la fiche d'une carte, la liste n'apparaît que le temps d'une recherche, par-dessus la
+   page. Une carte choisie, un clic ailleurs ou Échap la referme. */
+function bgListeProvisoire(ouverte) { bgLayout.classList.toggle('liste-provisoire', ouverte); }
 
-bgEls.bgList.addEventListener('click', (e) => {
-  const btn = e.target.closest('[data-bg-id]');
-  if (!btn) return;
-  bgOuvrirCarte(btn.dataset.bgId);
+// Un vrai lien s'ouvre aussi dans un nouvel onglet : on laisse alors faire le navigateur.
+const bgClicModifie = (e) => e.ctrlKey || e.metaKey || e.shiftKey;
+document.addEventListener('click', (e) => {
+  const lien = e.target.closest('.sel-carte, .fleche-carte, .ligne-carte');
+  if (!lien || bgClicModifie(e)) return;
+  e.preventDefault();
+  bgOuvrirCarte(lien.dataset.bgId, lien.matches('.sel-carte') && bgState.ranked ? 'ranked' : '');
 });
-// Les cartes en ranked de l'accueil ouvrent leur fiche, puis on remonte en haut de celle-ci.
 bgEls.detailView.addEventListener('click', (e) => {
-  const btn = e.target.closest('.ranked-map[data-bg-id]');
-  if (!btn) return;
-  bgOuvrirCarte(btn.dataset.bgId, 'ranked');
-  document.getElementById('detailViewWrap')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  if (e.target.closest('#selRanked')) { bgState.ranked = !bgState.ranked; bgMajSelection(); }
+  if (e.target.closest('#selSuite')) document.getElementById('accueilVideos').scrollIntoView({ behavior: 'smooth' });
 });
+document.getElementById('retourBtn').addEventListener('click', () => bgAller(null));
+document.getElementById('homeBtn').addEventListener('click', (e) => {
+  if (bgClicModifie(e)) return;
+  e.preventDefault();
+  bgState.ranked = false;
+  bgAller(null);
+});
+
 // Vidéos (accueil et vidéos guide d'une carte) et bouton Contact. Écoute posée sur
-// le document : ces éléments sont réécrits à chaque rendu. Elle survit au
-// preventDefault posé sur mobile pour ouvrir l'application YouTube.
+// le document : ces éléments sont réécrits à chaque rendu.
 document.addEventListener('click', (e) => {
   const video = e.target.closest && e.target.closest('.guide-stage-link');
   if (video) {
     const chemin = video.dataset.videoTrack || video.dataset.ytId || 'inconnue';
     bgTrack('video/' + chemin, video.dataset.videoTitle || chemin);
+    // Au doigt : l'application YouTube plutôt que le site.
+    if (bgTactile) { e.preventDefault(); bgOpenYoutubeForceApp(video.dataset.ytId); }
     return;
   }
   if (e.target.closest && e.target.closest('#siteFooter .footer-link')) bgTrack('contact/maps', 'Contact (cartes)');
 });
 
 let bgSearchTimeout;
-bgEls.searchInput.addEventListener('input', (e) => {
+function bgChercher() {
   clearTimeout(bgSearchTimeout);
-  bgSearchTimeout = setTimeout(() => {
-    bgState.search = e.target.value;
-    renderBgAll();
-  }, 250);
+  bgState.search = bgEls.searchInput.value;
+  renderBgList();
+  bgMajSelection();
+}
+bgEls.searchInput.addEventListener('input', () => {
+  clearTimeout(bgSearchTimeout);
+  bgSearchTimeout = setTimeout(bgChercher, 150);
+  bgListeProvisoire(!!bgEls.searchInput.value.trim());
+});
+// Entrée ouvre le premier résultat.
+bgEls.searchInput.addEventListener('keydown', (e) => {
+  if (e.key !== 'Enter' || !bgEls.searchInput.value.trim()) return;
+  bgChercher();
+  const premiere = bgFiltered()[0];
+  if (premiere) { bgEls.searchInput.blur(); bgOuvrirCarte(premiere.id); }
+});
+document.addEventListener('pointerdown', (e) => { if (!e.target.closest('.sidebar, .search-wrap')) bgListeProvisoire(false); });
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') bgListeProvisoire(false);
+  // « / » place le curseur dans la recherche, sauf si on écrit déjà quelque part.
+  if (e.key !== '/' || e.ctrlKey || e.metaKey || /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName || '')) return;
+  if (document.querySelector('.map-zoom-overlay.active, .vue3d-overlay.active')) return;
+  e.preventDefault();
+  bgEls.searchInput.focus();
 });
 
 bgEls.langSwitcher.addEventListener('click', (e) => {
@@ -1128,18 +1213,11 @@ bgEls.langSwitcher.addEventListener('click', (e) => {
   renderBgAll();
 });
 
-document.addEventListener('click', function(e) {
-  const socials = document.getElementById('socials');
-  if (socials && !socials.contains(e.target)) {
-    socials.classList.remove('active');
-  }
-});
-
 const bgBackToTopBtn = document.getElementById('backToTop');
 if (bgBackToTopBtn) {
   window.addEventListener('scroll', () => {
     bgBackToTopBtn.classList.toggle('is-visible', window.scrollY > 300);
-  });
+  }, { passive: true });
   bgBackToTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 }
 
@@ -1147,15 +1225,26 @@ if (bgBackToTopBtn) {
 bgRestoreFromHash();
 renderBgAll();
 
-// replaceState n'émet pas hashchange : seules les modifications venues de l'extérieur
-// arrivent ici — un lien collé dans la barre d'adresse, ou un retour vers la page.
-window.addEventListener('hashchange', () => {
+// L'adresse a changé sans nous : boutons Précédent et Suivant, ou lien collé dans la barre
+// d'adresse. Les deux événements peuvent arriver pour un même changement : le second n'a
+// plus rien à faire.
+function bgSuivreAdresse() {
+  if (location.href === bgAdresseEcrite) return;
+  const avant = bgState.bgId;
   if (!bgRestoreFromHash()) {
     // Fragment inconnu : on remet l'adresse en accord avec ce qui est affiché, plutôt
     // que de laisser dans la barre un lien qui ne mène pas à cette page.
-    bgUpdateHash();
-    return;
+    if (location.hash.length > 1) { bgUpdateHash(); return; }
+    bgState.bgId = null;
+    bgMontree = avant || bgMontree;
   }
+  bgFermerVue3d();
+  bgCloseMapZoom();
   bgHideHotspotTip(true);
+  bgViderRecherche();
+  bgPageEcrite = bgState.bgId || '';   // déjà dans l'historique : à réécrire, pas à ajouter
   renderBgAll();
-});
+  window.scrollTo(0, 0);
+}
+window.addEventListener('popstate', bgSuivreAdresse);
+window.addEventListener('hashchange', bgSuivreAdresse);

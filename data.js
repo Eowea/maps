@@ -35,7 +35,7 @@ const STREAMER_CONFIG = {
     },
     {
       "label": "Discord",
-      "url": "https://discord.gg/KTAKdKUe5g",
+      "url": "https://discord.gg/zfzmmfgDm3",
       "icon": "discord"
     },
     {
