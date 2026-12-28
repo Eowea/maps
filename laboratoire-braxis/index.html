@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<!-- Page écrite par .github/scripts/pages.mjs : ne pas modifier. -->
+<html lang="fr">
+    <head>
+  <meta charset="UTF-8" />
+  <base href="../" />
+  <title>Laboratoire de Braxis : carte HotS, objectif et conseils - Eowea</title>
+  <meta name="description" content="Laboratoire de Braxis dans Heroes of the Storm : l&#39;objectif expliqué, la minimap avec ses points d&#39;intérêt et des conseils. Deux balises à capturer pour remplir sa cellule de zergs — et les vagues partent des deux côtés à la fois." />
+  <link rel="canonical" href="https://eowea.github.io/maps/laboratoire-braxis/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Eowea Maps" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:url" content="https://eowea.github.io/maps/laboratoire-braxis/" />
+  <meta property="og:title" content="Laboratoire de Braxis : objectif, minimap et conseils" />
+  <meta property="og:description" content="Laboratoire de Braxis dans Heroes of the Storm : l&#39;objectif expliqué, la minimap avec ses points d&#39;intérêt et des conseils. Deux balises à capturer pour remplir sa cellule de zergs — et les vagues partent des deux côtés à la fois." />
+  <meta property="og:image" content="https://eowea.github.io/maps/assets/partage/laboratoire-braxis.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Laboratoire de Braxis" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script>try { var l = localStorage.getItem('eowea_lang'); if (l && l !== 'fr') document.documentElement.classList.add('autre-langue'); } catch (e) { /* navigation privée */ }</script>
+  <meta name="viewport" content="width=1280" />
+  <link rel="icon" type="image/png" href="https://static.wikia.nocookie.net/allstars_gamepedia/images/e/e5/Emoji_Elements_Pack_Flower.png/">
+  <link rel="preload" href="assets/fonts/metronic-for-blizzard.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/metronic-for-blizzard-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="entete">
+    <button class="retour" id="retourBtn" type="button"></button>
+    <a class="logo" id="homeBtn" href="./" aria-label="Accueil" title="Accueil"><h1 class="site-title" id="siteTitle">Eowea maps</h1></a>
+    <nav class="header-nav" id="headerNav" aria-label="Navigation"></nav>
+    <div class="search-wrap">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input class="search" id="searchInput" type="search" placeholder="Rechercher une carte..." autocomplete="off" />
+      <kbd title="Touche / pour chercher">/</kbd>
+    </div>
+    <div class="site-update" id="siteUpdate"></div>
+    <nav class="socials" id="socials" aria-label="Réseaux sociaux"></nav>
+    <div class="lang-switcher" id="langSwitcher">
+      <button class="lang-btn" data-lang="fr" type="button" aria-label="Français" title="Français"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#fff" d="M0 0h60v40H0z"/><path fill="#0055a4" d="M0 0h20v40H0z"/><path fill="#ef4135" d="M40 0h20v40H40z"/></svg></button>
+      <button class="lang-btn" data-lang="en" type="button" aria-label="English" title="English"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="M0 0l60 40M60 0L0 40"/><path stroke="#c8102e" stroke-width="3" d="M0 0l60 40M60 0L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/></svg></button>
+    </div>
+  </header>
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="liste-titre"><h2 class="carte-titre" id="bgTitle">Cartes</h2><span id="resultsCount" aria-live="polite"></span></div>
+      <div class="liste-cartes" id="bgList" aria-label="Liste des cartes"></div>
+    </aside>
+    <div class="layout-main">
+      <section id="detailViewWrap">
+        <div id="detailView"><div class="fiche est-statique" style="--teinte:215;--y:0%"><div class="fiche-art" aria-hidden="true"><img src="assets/maps/laboratoire-braxis/art.webp" alt="" onerror="this.onerror=()=>{this.parentNode.classList.add('fallback');this.remove()};this.src='assets/maps/laboratoire-braxis/portrait.jpg'" /></div><div class="bloc"><section class="banniere"><div class="tete"><div class="tete-logo"><img src="assets/jeu/univers-starcraft.webp" alt="" /></div>
+      <div><h2 class="detail-title">Laboratoire de Braxis</h2><p class="tete-sous">StarCraft<i></i>En ranked</p></div></div>
+    <p class="detail-headline">Deux balises à capturer pour remplir sa cellule de zergs — et les vagues partent des deux côtés à la fois.</p></section><div class="carte attente"><h3>Résumé de la carte</h3><p>Deux balises s&#39;activent à 1:30, puis 2:10 après la mort des vagues précédentes. Capturer une balise prend trois secondes si elle est neutre, six si elle appartient à l&#39;adversaire ; la progression monte de 2 % toutes les 0,75 seconde, soit environ 40 secondes pour la remplir. Dès qu&#39;une des deux cellules est pleine, les deux s&#39;ouvrent et lâchent leur vague dans la voie opposée. À 100 %, la vague compte 6 zerglings, 10 banelings, 4 hydralisks, 3 gardiens et 3 ultralisks.</p><h3>Conseils</h3><ul><li>Ta vague part en même temps que celle d&#39;en face. Remplir sa cellule ne sert qu&#39;à rendre la sienne plus grosse que l&#39;autre.</li><li>Tiens au moins une balise, et tiens-la longtemps sans mourir. Contester les deux à cinq revient souvent à n&#39;en garder aucune.</li><li>Si l&#39;adversaire s&#39;engage en haut, va prendre celle du bas plutôt que de suivre.</li><li>À 0:30, ou juste après la mort des vagues, nettoie le camp de bruisers allié. Le camp de siège se prend à 1:10 pour arriver avec la vague.</li><li>Deux générateurs de globes, au-dessus de la voie du haut et sous celle du bas, produisent un globe neutre toutes les 45 secondes après ramassage.</li><li>Les zergs s&#39;en prennent aux héros, pas seulement aux structures. S&#39;engager pendant une vague est plus risqué qu&#39;il n&#39;y paraît.</li><li>La couleur des cages au milieu des voies annonce où partira chaque vague : la tienne côté cage bleue, celle d&#39;en face côté cage rouge.</li><li>Objectif gagné de loin (100 % contre 25 %) : pousse avec ta vague. Gagné de peu (100 % contre 75 %) : défends contre celle d&#39;en face, sauf si la tienne peut finir l&#39;idole.</li><li>Les zergs résistent à 50 % aux contrôles. Les gardiens et les ultralisks larguent des capsules avec 3 zerglings et 1 hydralisk : envoie tes meilleurs nettoyeurs de vague contre la vague adverse.</li><li>L&#39;objectif est long à gagner : utilise la fontaine dès qu&#39;elle est prête.</li></ul></div></div></div></div>
+      </section>
+      <footer class="site-footer" id="siteFooter" hidden></footer>
+    </div>
+  </main>
+  <div id="tooltipPortal" class="spell-portal" aria-hidden="true"></div>
+  <div id="mapZoomOverlay" class="map-zoom-overlay"></div>
+  <button id="backToTop" aria-label="Remonter" title="Remonter en haut">
+      <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+          <path d="M13 7.828V20h-2V7.828l-5.364 5.364-1.414-1.414L12 4l7.778 7.778-1.414 1.414L13 7.828z"/>
+      </svg>
+  </button>
+  <script src="data.js"></script>
+  <script src="cartes.js"></script>
+  <script src="maps.js"></script>
+  <script>
+    // Mesure d'audience : réglage lu dans data.js, renseigné depuis le panneau admin.
+    // Sans code renseigné, rien n'est chargé.
+    (function () {
+      // STREAMER_CONFIG est déclaré en const : il n'existe pas sur window, d'où le typeof.
+      var a = (typeof STREAMER_CONFIG !== 'undefined' && STREAMER_CONFIG.analytics) || {};
+      var code = a.enabled === false ? '' : String(a.goatcounterCode || '').trim();
+      // Ni le local, ni un dépôt de test (…test/) ne sont comptés.
+      var h = location.hostname, c = location.pathname;
+      if (!h || h === 'localhost' || h === '127.0.0.1' || /(^|\/)[a-z0-9-]*test(\/|$)/i.test(c)) return;
+      if (!code) return;
+      var s = document.createElement('script');
+      s.async = true;
+      s.setAttribute('data-goatcounter', 'https://' + code + '.goatcounter.com/count');
+      s.src = '//gc.zgo.at/count.js';
+      document.head.appendChild(s);
+      // Clics sur les liens du header, sous les mêmes noms que sur la page Builds.
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('#headerNav a');
+        if (!a || !window.goatcounter || !window.goatcounter.count) return;
+        try {
+          window.goatcounter.count({
+            path: 'lien/' + (a.dataset.navId || 'lien'),
+            title: a.textContent.trim(),
+            event: true
+          });
+        } catch (err) { /* sans effet */ }
+      });
+    })();
+  </script>
+</body>
+</html>

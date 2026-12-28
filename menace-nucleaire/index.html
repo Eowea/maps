@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<!-- Page écrite par .github/scripts/pages.mjs : ne pas modifier. -->
+<html lang="fr">
+    <head>
+  <meta charset="UTF-8" />
+  <base href="../" />
+  <title>Menace nucléaire : carte HotS, objectif et conseils - Eowea</title>
+  <meta name="description" content="Menace nucléaire dans Heroes of the Storm : l&#39;objectif expliqué, la minimap avec ses points d&#39;intérêt et des conseils. Des ogives éparpillées sur la carte : en ramasser une arme une frappe, mourir avec la fait perdre." />
+  <link rel="canonical" href="https://eowea.github.io/maps/menace-nucleaire/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Eowea Maps" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:url" content="https://eowea.github.io/maps/menace-nucleaire/" />
+  <meta property="og:title" content="Menace nucléaire : objectif, minimap et conseils" />
+  <meta property="og:description" content="Menace nucléaire dans Heroes of the Storm : l&#39;objectif expliqué, la minimap avec ses points d&#39;intérêt et des conseils. Des ogives éparpillées sur la carte : en ramasser une arme une frappe, mourir avec la fait perdre." />
+  <meta property="og:image" content="https://eowea.github.io/maps/assets/partage/menace-nucleaire.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Menace nucléaire" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script>try { var l = localStorage.getItem('eowea_lang'); if (l && l !== 'fr') document.documentElement.classList.add('autre-langue'); } catch (e) { /* navigation privée */ }</script>
+  <meta name="viewport" content="width=1280" />
+  <link rel="icon" type="image/png" href="https://static.wikia.nocookie.net/allstars_gamepedia/images/e/e5/Emoji_Elements_Pack_Flower.png/">
+  <link rel="preload" href="assets/fonts/metronic-for-blizzard.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/metronic-for-blizzard-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="entete">
+    <button class="retour" id="retourBtn" type="button"></button>
+    <a class="logo" id="homeBtn" href="./" aria-label="Accueil" title="Accueil"><h1 class="site-title" id="siteTitle">Eowea maps</h1></a>
+    <nav class="header-nav" id="headerNav" aria-label="Navigation"></nav>
+    <div class="search-wrap">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input class="search" id="searchInput" type="search" placeholder="Rechercher une carte..." autocomplete="off" />
+      <kbd title="Touche / pour chercher">/</kbd>
+    </div>
+    <div class="site-update" id="siteUpdate"></div>
+    <nav class="socials" id="socials" aria-label="Réseaux sociaux"></nav>
+    <div class="lang-switcher" id="langSwitcher">
+      <button class="lang-btn" data-lang="fr" type="button" aria-label="Français" title="Français"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#fff" d="M0 0h60v40H0z"/><path fill="#0055a4" d="M0 0h20v40H0z"/><path fill="#ef4135" d="M40 0h20v40H40z"/></svg></button>
+      <button class="lang-btn" data-lang="en" type="button" aria-label="English" title="English"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="M0 0l60 40M60 0L0 40"/><path stroke="#c8102e" stroke-width="3" d="M0 0l60 40M60 0L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/></svg></button>
+    </div>
+  </header>
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="liste-titre"><h2 class="carte-titre" id="bgTitle">Cartes</h2><span id="resultsCount" aria-live="polite"></span></div>
+      <div class="liste-cartes" id="bgList" aria-label="Liste des cartes"></div>
+    </aside>
+    <div class="layout-main">
+      <section id="detailViewWrap">
+        <div id="detailView"><div class="fiche est-statique" style="--teinte:25;--y:42%"><div class="fiche-art" aria-hidden="true"><img src="assets/maps/menace-nucleaire/art.webp" alt="" onerror="this.onerror=()=>{this.parentNode.classList.add('fallback');this.remove()};this.src='assets/maps/menace-nucleaire/portrait.jpg'" /></div><div class="bloc"><section class="banniere"><div class="tete"><div class="tete-logo"><img src="assets/jeu/univers-starcraft.webp" alt="" /></div>
+      <div><h2 class="detail-title">Menace nucléaire</h2><p class="tete-sous">StarCraft</p></div></div>
+    <p class="detail-headline">Des ogives éparpillées sur la carte : en ramasser une arme une frappe, mourir avec la fait perdre.</p></section><div class="carte attente"><h3>Résumé de la carte</h3><p>Les ogives apparaissent à partir de 3:00, deux à la fois le plus souvent — trois possibles à la première phase, trois ou quatre à la quatrième —, réparties sur les trois voies ; elles reviennent 2:55 après que toutes ont été ramassées. Cinq secondes d&#39;incantation pour en prendre une, puis trois secondes d&#39;incantation et quatre de délai avant l&#39;explosion. L&#39;impact inflige 1 750 points, plus 70 par minute pendant 25 minutes, et enflamme les structures dix secondes. Forts, bastions et idoles encaissent 125 % de dégâts en plus.</p><h3>Conseils</h3><ul><li>Vise au moins la moitié des ogives disponibles. Le reste du travail consiste à harceler ceux qui ramassent et à interrompre ceux qui lancent.</li><li>Garde les ogives pour la fin : trois d&#39;entre elles font environ 110 % de la vie d&#39;une idole, bouclier de 50 % compris.</li><li>Les fenêtres de tir suivent les vagues. Pour un fort ou une tour : :09 et :39 au milieu, :16 et :46 en haut, :17 et :57 en bas.</li><li>Pour viser un bastion : :28 et :58 au milieu, :29 et :59 en haut comme en bas.</li><li>Le tunnel d&#39;égout relie le haut et le bas en deux secondes d&#39;incantation. Deux tours de guet en surveillent les entrées.</li><li>Prends le camp de bruisers allié à 0:45 : il envoie les mêmes unités se battre pour toi dans la voie correspondante.</li><li>Une ogive non lancée est perdue à la mort. Entre la garder et la tirer sur une tour, tirer vaut toujours mieux que mourir avec.</li><li>Une ogive cesse de monter en puissance dès qu&#39;elle est ramassée : celle prise à 3:05 frappe environ 700 points de moins que celle prise à 13:05.</li><li>Une incantation interrompue bloque l&#39;ogive 5 secondes. En défense, reste près de tes structures : l&#39;adversaire tentera de tirer depuis les côtés, derrière le relief qui entoure les forts.</li><li>Les attaques de base des héros prolongent la brûlure des structures touchées : tire tes ogives accompagné, avec des serviteurs pour encaisser les tirs.</li><li>Pour finir la partie, vise l&#39;idole un peu du côté de ton équipe : l&#39;impact repousse aussi les adversaires loin de toi.</li><li>Utilise la fontaine avant 1:00 : elle sera de nouveau prête pour les premières ogives à 3:00.</li></ul></div></div></div></div>
+      </section>
+      <footer class="site-footer" id="siteFooter" hidden></footer>
+    </div>
+  </main>
+  <div id="tooltipPortal" class="spell-portal" aria-hidden="true"></div>
+  <div id="mapZoomOverlay" class="map-zoom-overlay"></div>
+  <button id="backToTop" aria-label="Remonter" title="Remonter en haut">
+      <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+          <path d="M13 7.828V20h-2V7.828l-5.364 5.364-1.414-1.414L12 4l7.778 7.778-1.414 1.414L13 7.828z"/>
+      </svg>
+  </button>
+  <script src="data.js"></script>
+  <script src="cartes.js"></script>
+  <script src="maps.js"></script>
+  <script>
+    // Mesure d'audience : réglage lu dans data.js, renseigné depuis le panneau admin.
+    // Sans code renseigné, rien n'est chargé.
+    (function () {
+      // STREAMER_CONFIG est déclaré en const : il n'existe pas sur window, d'où le typeof.
+      var a = (typeof STREAMER_CONFIG !== 'undefined' && STREAMER_CONFIG.analytics) || {};
+      var code = a.enabled === false ? '' : String(a.goatcounterCode || '').trim();
+      // Ni le local, ni un dépôt de test (…test/) ne sont comptés.
+      var h = location.hostname, c = location.pathname;
+      if (!h || h === 'localhost' || h === '127.0.0.1' || /(^|\/)[a-z0-9-]*test(\/|$)/i.test(c)) return;
+      if (!code) return;
+      var s = document.createElement('script');
+      s.async = true;
+      s.setAttribute('data-goatcounter', 'https://' + code + '.goatcounter.com/count');
+      s.src = '//gc.zgo.at/count.js';
+      document.head.appendChild(s);
+      // Clics sur les liens du header, sous les mêmes noms que sur la page Builds.
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('#headerNav a');
+        if (!a || !window.goatcounter || !window.goatcounter.count) return;
+        try {
+          window.goatcounter.count({
+            path: 'lien/' + (a.dataset.navId || 'lien'),
+            title: a.textContent.trim(),
+            event: true
+          });
+        } catch (err) { /* sans effet */ }
+      });
+    })();
+  </script>
+</body>
+</html>

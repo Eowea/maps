@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<!-- Page écrite par .github/scripts/pages.mjs : ne pas modifier. -->
+<html lang="fr">
+    <head>
+  <meta charset="UTF-8" />
+  <base href="../" />
+  <title>Mine Hantée : carte HotS, objectif et conseils - Eowea</title>
+  <meta name="description" content="Mine Hantée dans Heroes of the Storm : l&#39;objectif expliqué, la minimap avec ses points d&#39;intérêt et des conseils. Deux voies en surface, une mine ouverte en permanence en dessous. La première équipe à y ramasser 55 crânes maudits déclenche les golems sépulcraux." />
+  <link rel="canonical" href="https://eowea.github.io/maps/mine-hantee/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Eowea Maps" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:url" content="https://eowea.github.io/maps/mine-hantee/" />
+  <meta property="og:title" content="Mine Hantée : objectif, minimap et conseils" />
+  <meta property="og:description" content="Mine Hantée dans Heroes of the Storm : l&#39;objectif expliqué, la minimap avec ses points d&#39;intérêt et des conseils. Deux voies en surface, une mine ouverte en permanence en dessous. La première équipe à y ramasser 55 crânes maudits déclenche les golems sépulcraux." />
+  <meta property="og:image" content="https://eowea.github.io/maps/assets/partage/mine-hantee.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Mine Hantée" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script>try { var l = localStorage.getItem('eowea_lang'); if (l && l !== 'fr') document.documentElement.classList.add('autre-langue'); } catch (e) { /* navigation privée */ }</script>
+  <meta name="viewport" content="width=1280" />
+  <link rel="icon" type="image/png" href="https://static.wikia.nocookie.net/allstars_gamepedia/images/e/e5/Emoji_Elements_Pack_Flower.png/">
+  <link rel="preload" href="assets/fonts/metronic-for-blizzard.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/metronic-for-blizzard-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="entete">
+    <button class="retour" id="retourBtn" type="button"></button>
+    <a class="logo" id="homeBtn" href="./" aria-label="Accueil" title="Accueil"><h1 class="site-title" id="siteTitle">Eowea maps</h1></a>
+    <nav class="header-nav" id="headerNav" aria-label="Navigation"></nav>
+    <div class="search-wrap">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input class="search" id="searchInput" type="search" placeholder="Rechercher une carte..." autocomplete="off" />
+      <kbd title="Touche / pour chercher">/</kbd>
+    </div>
+    <div class="site-update" id="siteUpdate"></div>
+    <nav class="socials" id="socials" aria-label="Réseaux sociaux"></nav>
+    <div class="lang-switcher" id="langSwitcher">
+      <button class="lang-btn" data-lang="fr" type="button" aria-label="Français" title="Français"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#fff" d="M0 0h60v40H0z"/><path fill="#0055a4" d="M0 0h20v40H0z"/><path fill="#ef4135" d="M40 0h20v40H40z"/></svg></button>
+      <button class="lang-btn" data-lang="en" type="button" aria-label="English" title="English"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="M0 0l60 40M60 0L0 40"/><path stroke="#c8102e" stroke-width="3" d="M0 0l60 40M60 0L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/></svg></button>
+    </div>
+  </header>
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="liste-titre"><h2 class="carte-titre" id="bgTitle">Cartes</h2><span id="resultsCount" aria-live="polite"></span></div>
+      <div class="liste-cartes" id="bgList" aria-label="Liste des cartes"></div>
+    </aside>
+    <div class="layout-main">
+      <section id="detailViewWrap">
+        <div id="detailView"><div class="fiche est-statique" style="--teinte:0;--y:22%"><div class="fiche-art" aria-hidden="true"><img src="assets/maps/mine-hantee/art.webp" alt="" onerror="this.onerror=()=>{this.parentNode.classList.add('fallback');this.remove()};this.src='assets/maps/mine-hantee/portrait.jpg'" /></div><div class="bloc"><section class="banniere"><div class="tete"><div class="tete-logo"><img src="assets/jeu/univers-nexus.webp" alt="" /></div>
+      <div><h2 class="detail-title">Mine Hantée</h2><p class="tete-sous">Nexus<i></i>En ranked</p></div></div>
+    <p class="detail-headline">Deux voies en surface, une mine ouverte en permanence en dessous. La première équipe à y ramasser 55 crânes maudits déclenche les golems sépulcraux.</p></section><div class="carte attente"><h3>Résumé de la carte</h3><p>À 3:00, l&#39;armée de morts-vivants se lève dans la mine, qui reste ouverte jusqu&#39;à la fin de la partie. Huit groupes de mineurs et un golem sépulcral y lâchent 110 crânes maudits en tout : chaque mineur en donne 2, et le golem souterrain 8 par tranche de 25 % de vie perdue, plus 6 à sa mort — 38 à lui seul. La première équipe à en ramasser 55 met fin à la phase. Les deux camps reçoivent alors leur propre golem sépulcral, qui part pousser une voie : chaque crâne récolté lui ajoute 7 % de puissance. L&#39;armée réapparaît 2:00 après la mort des golems.</p><h3>Conseils</h3><ul><li>Les groupes de mineurs en haut à droite et en bas à gauche rapportent 10 crânes au lieu de 8. Commence toujours par eux, puis enchaîne sur les groupes voisins encore debout.</li><li>Sous terre, la vision des héros tombe de 12 à 6,5 : on ne voit plus arriver l&#39;équipe adverse, et certaines compétences perdent de la portée. Reste près d&#39;un allié ou d&#39;une unité qui donne de la vision avant d&#39;engager.</li><li>Les deux tours de guet gardent les entrées gauche et droite de la mine. Les tenir, c&#39;est voir l&#39;équipe adverse descendre avant qu&#39;elle n&#39;atteigne les crânes.</li><li>Prends le camp de sapeurs dès 0:30, avant que la mine n&#39;ouvre : c&#39;est de la pression gratuite tant que personne ne peut y répondre.</li><li>Enchaîne sur le camp de géants de siège vers 2:20–2:40, juste avant l&#39;apparition de l&#39;armée : les géants poussent pendant que les dix héros sont sous terre.</li><li>Descendre à cinq n&#39;a rien d&#39;obligatoire. Si ton équipe pousse mieux qu&#39;elle ne se bat, laisser quelqu&#39;un travailler une voie pendant que les autres ramassent rapporte parfois plus que les crânes eux-mêmes.</li><li>Entre la fin de la phase et l&#39;arrivée des golems, il reste une trentaine de secondes : c&#39;est le moment de prendre le camp de siège de ton côté pour accompagner ton golem.</li><li>La mine est pleine de murs infranchissables. Les compétences de contrôle et de déplacement y valent bien plus qu&#39;en surface, dans un sens comme dans l&#39;autre.</li><li>Utilise la fontaine avant 1:00 : elle sera de nouveau prête quand la mine ouvrira à 3:00.</li><li>Les os lumineux près du milieu de chaque voie annoncent où sortiront les golems : le tien du côté des os les plus proches de ton idole.</li><li>Place la caméra au centre de la partie haute du champ de bataille : tu aperçois le cœur de la mine et vois si l&#39;adversaire attaque le golem.</li><li>Le golem souterrain lâche aussi un globe de régénération à 70 % et à 30 % de vie.</li><li>Juste avant qu&#39;un golem sorte en voie, contrôle les héros adverses près de son point d&#39;apparition : ils encaisseront ses premiers coups.</li></ul></div></div></div></div>
+      </section>
+      <footer class="site-footer" id="siteFooter" hidden></footer>
+    </div>
+  </main>
+  <div id="tooltipPortal" class="spell-portal" aria-hidden="true"></div>
+  <div id="mapZoomOverlay" class="map-zoom-overlay"></div>
+  <button id="backToTop" aria-label="Remonter" title="Remonter en haut">
+      <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+          <path d="M13 7.828V20h-2V7.828l-5.364 5.364-1.414-1.414L12 4l7.778 7.778-1.414 1.414L13 7.828z"/>
+      </svg>
+  </button>
+  <script src="data.js"></script>
+  <script src="cartes.js"></script>
+  <script src="maps.js"></script>
+  <script>
+    // Mesure d'audience : réglage lu dans data.js, renseigné depuis le panneau admin.
+    // Sans code renseigné, rien n'est chargé.
+    (function () {
+      // STREAMER_CONFIG est déclaré en const : il n'existe pas sur window, d'où le typeof.
+      var a = (typeof STREAMER_CONFIG !== 'undefined' && STREAMER_CONFIG.analytics) || {};
+      var code = a.enabled === false ? '' : String(a.goatcounterCode || '').trim();
+      // Ni le local, ni un dépôt de test (…test/) ne sont comptés.
+      var h = location.hostname, c = location.pathname;
+      if (!h || h === 'localhost' || h === '127.0.0.1' || /(^|\/)[a-z0-9-]*test(\/|$)/i.test(c)) return;
+      if (!code) return;
+      var s = document.createElement('script');
+      s.async = true;
+      s.setAttribute('data-goatcounter', 'https://' + code + '.goatcounter.com/count');
+      s.src = '//gc.zgo.at/count.js';
+      document.head.appendChild(s);
+      // Clics sur les liens du header, sous les mêmes noms que sur la page Builds.
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('#headerNav a');
+        if (!a || !window.goatcounter || !window.goatcounter.count) return;
+        try {
+          window.goatcounter.count({
+            path: 'lien/' + (a.dataset.navId || 'lien'),
+            title: a.textContent.trim(),
+            event: true
+          });
+        } catch (err) { /* sans effet */ }
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<!-- Page écrite par .github/scripts/pages.mjs : ne pas modifier. -->
+<html lang="fr">
+    <head>
+  <meta charset="UTF-8" />
+  <base href="../" />
+  <title>Sanctuaires infernaux : carte HotS, objectif et conseils - Eowea</title>
+  <meta name="description" content="Sanctuaires infernaux dans Heroes of the Storm : l&#39;objectif expliqué, la minimap avec ses points d&#39;intérêt et des conseils. Un sanctuaire s&#39;allume, 40 gardiens à tuer avant l&#39;adversaire, et un dominateur part sur une voie." />
+  <link rel="canonical" href="https://eowea.github.io/maps/sanctuaires-infernaux/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Eowea Maps" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:url" content="https://eowea.github.io/maps/sanctuaires-infernaux/" />
+  <meta property="og:title" content="Sanctuaires infernaux : objectif, minimap et conseils" />
+  <meta property="og:description" content="Sanctuaires infernaux dans Heroes of the Storm : l&#39;objectif expliqué, la minimap avec ses points d&#39;intérêt et des conseils. Un sanctuaire s&#39;allume, 40 gardiens à tuer avant l&#39;adversaire, et un dominateur part sur une voie." />
+  <meta property="og:image" content="https://eowea.github.io/maps/assets/partage/sanctuaires-infernaux.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Sanctuaires infernaux" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script>try { var l = localStorage.getItem('eowea_lang'); if (l && l !== 'fr') document.documentElement.classList.add('autre-langue'); } catch (e) { /* navigation privée */ }</script>
+  <meta name="viewport" content="width=1280" />
+  <link rel="icon" type="image/png" href="https://static.wikia.nocookie.net/allstars_gamepedia/images/e/e5/Emoji_Elements_Pack_Flower.png/">
+  <link rel="preload" href="assets/fonts/metronic-for-blizzard.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/metronic-for-blizzard-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="entete">
+    <button class="retour" id="retourBtn" type="button"></button>
+    <a class="logo" id="homeBtn" href="./" aria-label="Accueil" title="Accueil"><h1 class="site-title" id="siteTitle">Eowea maps</h1></a>
+    <nav class="header-nav" id="headerNav" aria-label="Navigation"></nav>
+    <div class="search-wrap">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input class="search" id="searchInput" type="search" placeholder="Rechercher une carte..." autocomplete="off" />
+      <kbd title="Touche / pour chercher">/</kbd>
+    </div>
+    <div class="site-update" id="siteUpdate"></div>
+    <nav class="socials" id="socials" aria-label="Réseaux sociaux"></nav>
+    <div class="lang-switcher" id="langSwitcher">
+      <button class="lang-btn" data-lang="fr" type="button" aria-label="Français" title="Français"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#fff" d="M0 0h60v40H0z"/><path fill="#0055a4" d="M0 0h20v40H0z"/><path fill="#ef4135" d="M40 0h20v40H40z"/></svg></button>
+      <button class="lang-btn" data-lang="en" type="button" aria-label="English" title="English"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="M0 0l60 40M60 0L0 40"/><path stroke="#c8102e" stroke-width="3" d="M0 0l60 40M60 0L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/></svg></button>
+    </div>
+  </header>
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="liste-titre"><h2 class="carte-titre" id="bgTitle">Cartes</h2><span id="resultsCount" aria-live="polite"></span></div>
+      <div class="liste-cartes" id="bgList" aria-label="Liste des cartes"></div>
+    </aside>
+    <div class="layout-main">
+      <section id="detailViewWrap">
+        <div id="detailView"><div class="fiche est-statique" style="--teinte:12;--y:0%"><div class="fiche-art" aria-hidden="true"><img src="assets/maps/sanctuaires-infernaux/art.webp" alt="" onerror="this.onerror=()=>{this.parentNode.classList.add('fallback');this.remove()};this.src='assets/maps/sanctuaires-infernaux/portrait.jpg'" /></div><div class="bloc"><section class="banniere"><div class="tete"><div class="tete-logo"><img src="assets/jeu/univers-diablo.webp" alt="" /></div>
+      <div><h2 class="detail-title">Sanctuaires infernaux</h2><p class="tete-sous">Diablo<i></i>En ranked</p></div></div>
+    <p class="detail-headline">Un sanctuaire s&#39;allume, 40 gardiens à tuer avant l&#39;adversaire, et un dominateur part sur une voie.</p></section><div class="carte attente"><h3>Résumé de la carte</h3><p>Les sanctuaires s&#39;activent à 3:00, puis trois minutes après la mort du dominateur. Une fois l&#39;un d&#39;eux allumé, des gardiens sortent sans discontinuer — dix au maximum en même temps, avec 20 points d&#39;armure des sorts. La première équipe à en tuer 40 invoque un dominateur, qui part pousser une voie. Trois emplacements possibles pour le sanctuaire : au-dessus de la voie du haut, au-dessus du milieu, ou entre le milieu et le bas.</p><h3>Conseils</h3><ul><li>Sois en place 30 à 40 secondes avant l&#39;activation. Cinq secondes de retard offrent 10 gardiens à l&#39;adversaire ; dix secondes, 20 — soit un dominateur presque gratuit.</li><li>Trois dominateurs possibles : l&#39;arcanique et ses rayons tournants, le glacial et ses bombes qui immobilisent et neutralisent les structures, le mortier et ses bombes incendiaires.</li><li>Un dominateur saute sur les portes et sur les héros, inflige des dégâts et étourdit. Il vise les portes en priorité — sans plus bondir par-dessus — : ne reste pas collé à une porte en défense.</li><li>Prends le camp de siège allié du milieu à 0:30, puis le camp neutre du bas si tu as l&#39;avantage.</li><li>Nettoie le camp de bruisers allié vers 2:15 et capture-le vers 2:40 : il arrive juste avant la phase.</li><li>Après un objectif gagné, détruis les murs latéraux à côté des portes : ça ouvre de la place pour les engagements suivants.</li><li>L&#39;idole tire deux salves d&#39;orbes glacées toutes les 12 secondes, à 5 % de vie maximale et 1,5 seconde d&#39;immobilisation.</li><li>La couleur du sanctuaire, ou son icône sur la minicarte, annonce le prochain dominateur : orange pour le mortier, bleu pour le glacial, violet pour l&#39;arcanique.</li><li>Avec l&#39;avantage, s&#39;arrêter à 39 gardiens retarde le dominateur : le temps que tes alliés réapparaissent ou que le palier de talents suivant arrive.</li><li>Les gardiens te suivent : regroupe-les en te déplaçant, puis achève-les avec des zones. L&#39;adversaire essaiera de te voler les derniers coups — fais de même.</li><li>Objectif perdu : recule et tue le dominateur vite, sans mourir. Ne t&#39;acharne pas à sauver une structure presque détruite.</li><li>Utilise la fontaine avant 1:00 : elle sera de nouveau prête pour le premier sanctuaire à 3:00.</li></ul></div></div></div></div>
+      </section>
+      <footer class="site-footer" id="siteFooter" hidden></footer>
+    </div>
+  </main>
+  <div id="tooltipPortal" class="spell-portal" aria-hidden="true"></div>
+  <div id="mapZoomOverlay" class="map-zoom-overlay"></div>
+  <button id="backToTop" aria-label="Remonter" title="Remonter en haut">
+      <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+          <path d="M13 7.828V20h-2V7.828l-5.364 5.364-1.414-1.414L12 4l7.778 7.778-1.414 1.414L13 7.828z"/>
+      </svg>
+  </button>
+  <script src="data.js"></script>
+  <script src="cartes.js"></script>
+  <script src="maps.js"></script>
+  <script>
+    // Mesure d'audience : réglage lu dans data.js, renseigné depuis le panneau admin.
+    // Sans code renseigné, rien n'est chargé.
+    (function () {
+      // STREAMER_CONFIG est déclaré en const : il n'existe pas sur window, d'où le typeof.
+      var a = (typeof STREAMER_CONFIG !== 'undefined' && STREAMER_CONFIG.analytics) || {};
+      var code = a.enabled === false ? '' : String(a.goatcounterCode || '').trim();
+      // Ni le local, ni un dépôt de test (…test/) ne sont comptés.
+      var h = location.hostname, c = location.pathname;
+      if (!h || h === 'localhost' || h === '127.0.0.1' || /(^|\/)[a-z0-9-]*test(\/|$)/i.test(c)) return;
+      if (!code) return;
+      var s = document.createElement('script');
+      s.async = true;
+      s.setAttribute('data-goatcounter', 'https://' + code + '.goatcounter.com/count');
+      s.src = '//gc.zgo.at/count.js';
+      document.head.appendChild(s);
+      // Clics sur les liens du header, sous les mêmes noms que sur la page Builds.
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('#headerNav a');
+        if (!a || !window.goatcounter || !window.goatcounter.count) return;
+        try {
+          window.goatcounter.count({
+            path: 'lien/' + (a.dataset.navId || 'lien'),
+            title: a.textContent.trim(),
+            event: true
+          });
+        } catch (err) { /* sans effet */ }
+      });
+    })();
+  </script>
+</body>
+</html>

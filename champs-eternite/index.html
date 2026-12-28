@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<!-- Page écrite par .github/scripts/pages.mjs : ne pas modifier. -->
+<html lang="fr">
+    <head>
+  <meta charset="UTF-8" />
+  <base href="../" />
+  <title>Champs de l&#39;éternité : carte HotS, objectif et conseils - Eowea</title>
+  <meta name="description" content="Champs de l&#39;éternité dans Heroes of the Storm : l&#39;objectif expliqué, la minimap avec ses points d&#39;intérêt et des conseils. Deux Immortels s&#39;affrontent sans fin. Aider le sien à l&#39;emporter lâche un allié qui rase les forts adverses." />
+  <link rel="canonical" href="https://eowea.github.io/maps/champs-eternite/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Eowea Maps" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:url" content="https://eowea.github.io/maps/champs-eternite/" />
+  <meta property="og:title" content="Champs de l&#39;éternité : objectif, minimap et conseils" />
+  <meta property="og:description" content="Champs de l&#39;éternité dans Heroes of the Storm : l&#39;objectif expliqué, la minimap avec ses points d&#39;intérêt et des conseils. Deux Immortels s&#39;affrontent sans fin. Aider le sien à l&#39;emporter lâche un allié qui rase les forts adverses." />
+  <meta property="og:image" content="https://eowea.github.io/maps/assets/partage/champs-eternite.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Champs de l&#39;éternité" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script>try { var l = localStorage.getItem('eowea_lang'); if (l && l !== 'fr') document.documentElement.classList.add('autre-langue'); } catch (e) { /* navigation privée */ }</script>
+  <meta name="viewport" content="width=1280" />
+  <link rel="icon" type="image/png" href="https://static.wikia.nocookie.net/allstars_gamepedia/images/e/e5/Emoji_Elements_Pack_Flower.png/">
+  <link rel="preload" href="assets/fonts/metronic-for-blizzard.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/metronic-for-blizzard-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="entete">
+    <button class="retour" id="retourBtn" type="button"></button>
+    <a class="logo" id="homeBtn" href="./" aria-label="Accueil" title="Accueil"><h1 class="site-title" id="siteTitle">Eowea maps</h1></a>
+    <nav class="header-nav" id="headerNav" aria-label="Navigation"></nav>
+    <div class="search-wrap">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input class="search" id="searchInput" type="search" placeholder="Rechercher une carte..." autocomplete="off" />
+      <kbd title="Touche / pour chercher">/</kbd>
+    </div>
+    <div class="site-update" id="siteUpdate"></div>
+    <nav class="socials" id="socials" aria-label="Réseaux sociaux"></nav>
+    <div class="lang-switcher" id="langSwitcher">
+      <button class="lang-btn" data-lang="fr" type="button" aria-label="Français" title="Français"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#fff" d="M0 0h60v40H0z"/><path fill="#0055a4" d="M0 0h20v40H0z"/><path fill="#ef4135" d="M40 0h20v40H40z"/></svg></button>
+      <button class="lang-btn" data-lang="en" type="button" aria-label="English" title="English"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="M0 0l60 40M60 0L0 40"/><path stroke="#c8102e" stroke-width="3" d="M0 0l60 40M60 0L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/></svg></button>
+    </div>
+  </header>
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="liste-titre"><h2 class="carte-titre" id="bgTitle">Cartes</h2><span id="resultsCount" aria-live="polite"></span></div>
+      <div class="liste-cartes" id="bgList" aria-label="Liste des cartes"></div>
+    </aside>
+    <div class="layout-main">
+      <section id="detailViewWrap">
+        <div id="detailView"><div class="fiche est-statique" style="--teinte:20;--y:20%"><div class="fiche-art" aria-hidden="true"><img src="assets/maps/champs-eternite/art.webp" alt="" onerror="this.onerror=()=>{this.parentNode.classList.add('fallback');this.remove()};this.src='assets/maps/champs-eternite/portrait.jpg'" /></div><div class="bloc"><section class="banniere"><div class="tete"><div class="tete-logo"><img src="assets/jeu/univers-diablo.webp" alt="" /></div>
+      <div><h2 class="detail-title">Champs de l&#39;éternité</h2><p class="tete-sous">Diablo<i></i>En ranked</p></div></div>
+    <p class="detail-headline">Deux Immortels s&#39;affrontent sans fin. Aider le sien à l&#39;emporter lâche un allié qui rase les forts adverses.</p></section><div class="carte attente"><h3>Résumé de la carte</h3><p>L&#39;ange Ilarian et le seigneur démon Beleth se livrent un combat sans fin au centre de la carte. Ils ne se font aucun dégât : c&#39;est aux héros d&#39;abattre celui d&#39;en face. Le premier affrontement démarre à 3:00, et l&#39;Immortel vainqueur part ensuite dévaster les bâtiments adverses, dans la voie la moins endommagée. L&#39;accompagner vaut mieux que le laisser seul — sa puissance ne remplace pas une équipe.</p><h3>Conseils</h3><ul><li>L&#39;objectif tombe à 3:00, puis 1:45 après la mort du dernier Immortel parti dans une voie. Arriver cinq secondes en retard offre 25 % d&#39;avance à l&#39;adversaire ; dix secondes, 50 %.</li><li>Les deux Immortels ne se blessent pas entre eux. Seuls les héros peuvent entamer celui d&#39;en face — frapper le tien ne sert à rien.</li><li>Pendant la phase d&#39;objectif, chaque Immortel porte un bouclier égal à ses points de vie restants : il y a donc deux fois plus à abattre qu&#39;il n&#39;y paraît.</li><li>À 50 % de vie, les Immortels mettent dix secondes à échanger leurs places, et sont intouchables pendant ce temps. C&#39;est la fenêtre pour se replacer, se soigner ou prendre un camp.</li><li>Leurs deux attaques ont 14 secondes de recharge, 16 une fois dans une voie : l&#39;une projette et étourdit une demi-seconde, l&#39;autre frappe une zone après deux secondes et étourdit deux secondes. Les deux tuent un serviteur d&#39;un seul coup.</li><li>Pousser un adversaire sous la zone d&#39;explosion avec une projection cumule les dégâts et l&#39;étourdissement — c&#39;est le meilleur usage des compétences de déplacement sur cette carte.</li><li>L&#39;Immortel vainqueur part dans la voie la moins endommagée, et deux globes de régénération apparaissent au centre du champ de bataille.</li><li>Prendre le camp de bruisers vers 2:45 le fait arriver avec la vague de serviteurs, juste avant le début de la phase.</li><li>Les camps disparaissent dès que les Immortels partent dans les voies — sauf si des mercenaires y sont déjà engagés — et reviennent à la mort de l&#39;Immortel.</li><li>L&#39;idole tire deux salves d&#39;orbes glacées toutes les 12 secondes : elles explosent pour 5 % de vie maximale et immobilisent 1,5 seconde. Plonger sur une idole n&#39;est jamais gratuit.</li><li>Les icônes de la minicarte, visibles bien avant la phase, désignent l&#39;Immortel à attaquer (haches croisées) et celui à défendre (bouclier).</li><li>Les buissons aident à choisir : près de buissons de leur couleur, les Immortels se défendent mieux ; près de buissons de la couleur opposée, la course est plus facile.</li><li>Au premier affrontement, les places sont fixes : Ilarian au sud et Beleth au nord, puis Ilarian à l&#39;est et Beleth à l&#39;ouest après l&#39;échange.</li><li>Utilise la fontaine avant 1:00 : elle sera de nouveau prête pour le premier affrontement à 3:00.</li></ul></div></div></div></div>
+      </section>
+      <footer class="site-footer" id="siteFooter" hidden></footer>
+    </div>
+  </main>
+  <div id="tooltipPortal" class="spell-portal" aria-hidden="true"></div>
+  <div id="mapZoomOverlay" class="map-zoom-overlay"></div>
+  <button id="backToTop" aria-label="Remonter" title="Remonter en haut">
+      <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+          <path d="M13 7.828V20h-2V7.828l-5.364 5.364-1.414-1.414L12 4l7.778 7.778-1.414 1.414L13 7.828z"/>
+      </svg>
+  </button>
+  <script src="data.js"></script>
+  <script src="cartes.js"></script>
+  <script src="maps.js"></script>
+  <script>
+    // Mesure d'audience : réglage lu dans data.js, renseigné depuis le panneau admin.
+    // Sans code renseigné, rien n'est chargé.
+    (function () {
+      // STREAMER_CONFIG est déclaré en const : il n'existe pas sur window, d'où le typeof.
+      var a = (typeof STREAMER_CONFIG !== 'undefined' && STREAMER_CONFIG.analytics) || {};
+      var code = a.enabled === false ? '' : String(a.goatcounterCode || '').trim();
+      // Ni le local, ni un dépôt de test (…test/) ne sont comptés.
+      var h = location.hostname, c = location.pathname;
+      if (!h || h === 'localhost' || h === '127.0.0.1' || /(^|\/)[a-z0-9-]*test(\/|$)/i.test(c)) return;
+      if (!code) return;
+      var s = document.createElement('script');
+      s.async = true;
+      s.setAttribute('data-goatcounter', 'https://' + code + '.goatcounter.com/count');
+      s.src = '//gc.zgo.at/count.js';
+      document.head.appendChild(s);
+      // Clics sur les liens du header, sous les mêmes noms que sur la page Builds.
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('#headerNav a');
+        if (!a || !window.goatcounter || !window.goatcounter.count) return;
+        try {
+          window.goatcounter.count({
+            path: 'lien/' + (a.dataset.navId || 'lien'),
+            title: a.textContent.trim(),
+            event: true
+          });
+        } catch (err) { /* sans effet */ }
+      });
+    })();
+  </script>
+</body>
+</html>

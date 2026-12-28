@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<!-- Page écrite par .github/scripts/pages.mjs : ne pas modifier. -->
+<html lang="fr">
+    <head>
+  <meta charset="UTF-8" />
+  <base href="../" />
+  <title>Jardins de terreur : carte HotS, objectif et conseils - Eowea</title>
+  <meta name="description" content="Jardins de terreur dans Heroes of the Storm : l&#39;objectif expliqué, la minimap avec ses points d&#39;intérêt et des conseils. La reine Belladone fait pousser des graines gardées par des traîne-racines. Trois graines réunies, et une terreur de jardin part sur chaque voie." />
+  <link rel="canonical" href="https://eowea.github.io/maps/jardins-de-terreur/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Eowea Maps" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:url" content="https://eowea.github.io/maps/jardins-de-terreur/" />
+  <meta property="og:title" content="Jardins de terreur : objectif, minimap et conseils" />
+  <meta property="og:description" content="Jardins de terreur dans Heroes of the Storm : l&#39;objectif expliqué, la minimap avec ses points d&#39;intérêt et des conseils. La reine Belladone fait pousser des graines gardées par des traîne-racines. Trois graines réunies, et une terreur de jardin part sur chaque voie." />
+  <meta property="og:image" content="https://eowea.github.io/maps/assets/partage/jardins-de-terreur.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Jardins de terreur" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script>try { var l = localStorage.getItem('eowea_lang'); if (l && l !== 'fr') document.documentElement.classList.add('autre-langue'); } catch (e) { /* navigation privée */ }</script>
+  <meta name="viewport" content="width=1280" />
+  <link rel="icon" type="image/png" href="https://static.wikia.nocookie.net/allstars_gamepedia/images/e/e5/Emoji_Elements_Pack_Flower.png/">
+  <link rel="preload" href="assets/fonts/metronic-for-blizzard.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/metronic-for-blizzard-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="entete">
+    <button class="retour" id="retourBtn" type="button"></button>
+    <a class="logo" id="homeBtn" href="./" aria-label="Accueil" title="Accueil"><h1 class="site-title" id="siteTitle">Eowea maps</h1></a>
+    <nav class="header-nav" id="headerNav" aria-label="Navigation"></nav>
+    <div class="search-wrap">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input class="search" id="searchInput" type="search" placeholder="Rechercher une carte..." autocomplete="off" />
+      <kbd title="Touche / pour chercher">/</kbd>
+    </div>
+    <div class="site-update" id="siteUpdate"></div>
+    <nav class="socials" id="socials" aria-label="Réseaux sociaux"></nav>
+    <div class="lang-switcher" id="langSwitcher">
+      <button class="lang-btn" data-lang="fr" type="button" aria-label="Français" title="Français"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#fff" d="M0 0h60v40H0z"/><path fill="#0055a4" d="M0 0h20v40H0z"/><path fill="#ef4135" d="M40 0h20v40H40z"/></svg></button>
+      <button class="lang-btn" data-lang="en" type="button" aria-label="English" title="English"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="M0 0l60 40M60 0L0 40"/><path stroke="#c8102e" stroke-width="3" d="M0 0l60 40M60 0L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/></svg></button>
+    </div>
+  </header>
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="liste-titre"><h2 class="carte-titre" id="bgTitle">Cartes</h2><span id="resultsCount" aria-live="polite"></span></div>
+      <div class="liste-cartes" id="bgList" aria-label="Liste des cartes"></div>
+    </aside>
+    <div class="layout-main">
+      <section id="detailViewWrap">
+        <div id="detailView"><div class="fiche est-statique" style="--teinte:200;--y:28%"><div class="fiche-art" aria-hidden="true"><img src="assets/maps/jardins-de-terreur/art.webp" alt="" onerror="this.onerror=()=>{this.parentNode.classList.add('fallback');this.remove()};this.src='assets/maps/jardins-de-terreur/portrait.jpg'" /></div><div class="bloc"><section class="banniere"><div class="tete"><div class="tete-logo"><img src="assets/jeu/univers-nexus.webp" alt="" /></div>
+      <div><h2 class="detail-title">Jardins de terreur</h2><p class="tete-sous">Nexus<i></i>En ranked</p></div></div>
+    <p class="detail-headline">La reine Belladone fait pousser des graines gardées par des traîne-racines. Trois graines réunies, et une terreur de jardin part sur chaque voie.</p></section><div class="carte attente"><h3>Résumé de la carte</h3><p>Premier objectif à 2:30. La reine Belladone fait pousser une graine, gardée par des traîne-racines qu&#39;il faut abattre ; ramasser la graine demande six secondes d&#39;incantation. Trois graines réunies font surgir une terreur de jardin sur chaque voie. Chacune plante une prolifération qui neutralise les structures ennemies tant qu&#39;elle vit : elle perd 10 % de sa vie maximale par seconde, soit dix secondes au plus. Les graines suivantes arrivent 0:50 à 1:20 après une récolte, ou 1:30 à 2:00 après la mort des terreurs.</p><h3>Conseils</h3><ul><li>Six camps sur cette carte, plus que sur la plupart : quatre de siège et deux de bruisers. Il y a toujours quelque chose à prendre.</li><li>Prends le camp de siège du milieu entre 0:30 et 0:42 : il arrive dans la voie devant tes serviteurs.</li><li>Conteste l&#39;objectif à quatre et laisse le cinquième défendre contre les mercenaires adverses — c&#39;est le moment où ils poussent.</li><li>Une terreur de jardin qui neutralise les structures ouvre la porte : plonge pendant que la prolifération tient.</li><li>En défense, détruis la prolifération en priorité. Tant qu&#39;elle tient, tes tours ne tirent pas.</li><li>Les traîne-racines qui gardent la graine se tuent vite à plusieurs. Seul, l&#39;incantation de six secondes sera interrompue.</li><li>La première graine apparaît toujours en bas à gauche ou en bas à droite. Une graine n&#39;est jamais sur la même rangée que la précédente, et trois graines de suite occupent trois colonnes différentes : dès la deuxième, toute la suite est prévisible.</li><li>Pas prêt à contester ? Ne tue pas les traîne-racines : ils ralentiront l&#39;adversaire pendant que ton équipe se regroupe.</li><li>Pour aller vite, un héros attire les traîne-racines pendant qu&#39;un autre lance l&#39;incantation sur la graine.</li><li>Utilise la fontaine avant 0:30 : elle sera de nouveau prête pour la première graine à 2:30.</li><li>L&#39;idole lance une graine sous un héros proche toutes les 5 secondes : ceux qui restent dedans sont métamorphosés 3 secondes.</li></ul></div></div></div></div>
+      </section>
+      <footer class="site-footer" id="siteFooter" hidden></footer>
+    </div>
+  </main>
+  <div id="tooltipPortal" class="spell-portal" aria-hidden="true"></div>
+  <div id="mapZoomOverlay" class="map-zoom-overlay"></div>
+  <button id="backToTop" aria-label="Remonter" title="Remonter en haut">
+      <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+          <path d="M13 7.828V20h-2V7.828l-5.364 5.364-1.414-1.414L12 4l7.778 7.778-1.414 1.414L13 7.828z"/>
+      </svg>
+  </button>
+  <script src="data.js"></script>
+  <script src="cartes.js"></script>
+  <script src="maps.js"></script>
+  <script>
+    // Mesure d'audience : réglage lu dans data.js, renseigné depuis le panneau admin.
+    // Sans code renseigné, rien n'est chargé.
+    (function () {
+      // STREAMER_CONFIG est déclaré en const : il n'existe pas sur window, d'où le typeof.
+      var a = (typeof STREAMER_CONFIG !== 'undefined' && STREAMER_CONFIG.analytics) || {};
+      var code = a.enabled === false ? '' : String(a.goatcounterCode || '').trim();
+      // Ni le local, ni un dépôt de test (…test/) ne sont comptés.
+      var h = location.hostname, c = location.pathname;
+      if (!h || h === 'localhost' || h === '127.0.0.1' || /(^|\/)[a-z0-9-]*test(\/|$)/i.test(c)) return;
+      if (!code) return;
+      var s = document.createElement('script');
+      s.async = true;
+      s.setAttribute('data-goatcounter', 'https://' + code + '.goatcounter.com/count');
+      s.src = '//gc.zgo.at/count.js';
+      document.head.appendChild(s);
+      // Clics sur les liens du header, sous les mêmes noms que sur la page Builds.
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('#headerNav a');
+        if (!a || !window.goatcounter || !window.goatcounter.count) return;
+        try {
+          window.goatcounter.count({
+            path: 'lien/' + (a.dataset.navId || 'lien'),
+            title: a.textContent.trim(),
+            event: true
+          });
+        } catch (err) { /* sans effet */ }
+      });
+    })();
+  </script>
+</body>
+</html>
