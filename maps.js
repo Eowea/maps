@@ -2,6 +2,8 @@
    DICTIONNAIRE MULTILINGUE (Interface) — page Cartes
    ========================================================================= */
 const BG_DICT = {
+  homeTitle: { fr: "Eowea Maps - Cartes HotS", en: "Eowea Maps - HotS Battlegrounds" },
+  pageTitle: { fr: "{n} : carte HotS, objectif et conseils - Eowea", en: "{n}: HotS map, objective and tips - Eowea" },
   siteUpdateLabel: { fr: "Mise à jour", en: "Update" },
   searchPlaceholder: { fr: "Rechercher une carte...", en: "Search for a map..." },
   resultsCount: { fr: "{n} cartes", en: "{n} maps" },
@@ -54,38 +56,6 @@ const BG_DICT = {
 const bgTactile = window.matchMedia('(hover: none), (pointer: coarse)').matches;
 
 /* =========================================================================
-   HABILLAGE DES CARTES
-   L'univers (logo et sous-titre), la teinte (couleur du ciel de la fiche, en degrés) et y, la
-   hauteur de l'illustration à montrer en tête de fiche (0 : le haut, 100 : le bas).
-   Les cartes listées ici ont dans assets/maps/<id>/ leur illustration d'écran de chargement
-   (art.webp, 1920 × 1080) et sa vignette (vignette.webp, 480 × 270), tirées du jeu. Une carte
-   ajoutée depuis l'admin et absente d'ici s'affiche avec son portrait, sans logo.
-   `large` : minimap deux fois plus large que haute, le résumé passe alors dessous.
-   ========================================================================= */
-const BG_UNIVERS = { nexus: 'Nexus', warcraft: 'Warcraft', starcraft: 'StarCraft', diablo: 'Diablo', overwatch: 'Overwatch' };
-const BG_CARTES = {
-  'baie-coeur-noir': { univers: 'nexus', teinte: 110, y: 20 },
-  'champs-eternite': { univers: 'diablo', teinte: 20, y: 20 },
-  'comte-du-dragon': { univers: 'nexus', teinte: 5, y: 18 },
-  'fonderie-volskaya': { univers: 'overwatch', teinte: 280, y: 45 },
-  'jardins-de-terreur': { univers: 'nexus', teinte: 200, y: 28 },
-  'laboratoire-braxis': { univers: 'starcraft', teinte: 215, y: 0 },
-  'menace-nucleaire': { univers: 'starcraft', teinte: 25, y: 42 },
-  'mine-hantee': { univers: 'nexus', teinte: 0, y: 22, large: true },
-  'passe-alterac': { univers: 'warcraft', teinte: 210, y: 0 },
-  'sanctuaires-infernaux': { univers: 'diablo', teinte: 12, y: 0 },
-  'temple-celeste': { univers: 'nexus', teinte: 35, y: 62 },
-  'temple-hanamura': { univers: 'overwatch', teinte: 320, y: 66 },
-  'tombe-reine-araignee': { univers: 'nexus', teinte: 235, y: 16, large: true },
-  'tours-du-destin': { univers: 'nexus', teinte: 160, y: 3 },
-  'val-maudit': { univers: 'nexus', teinte: 285, y: 26 },
-};
-const bgHabillage = (b) => BG_CARTES[b.id] || {};
-const bgImageSrc = (b, sorte) => (BG_CARTES[b.id] ? `assets/maps/${b.id}/${sorte}.webp` : b.image || '');
-// Sans art ni vignette, le portrait ; sans portrait, les initiales du cadre (data-fallback).
-const bgImage = (b, sorte) => `<img src="${bgEsc(bgImageSrc(b, sorte))}" alt="" onerror="this.onerror=()=>{this.parentNode.classList.add('fallback');this.remove()};this.src='${bgEsc(b.image || '')}'" />`;
-
-/* =========================================================================
    POINTS D'INTÉRÊT SUR LA MINIMAP
    Chaque point est posé en pourcentage de la largeur et de la hauteur de l'image :
    il suit donc la minimap quelle que soit la taille de l'écran, sans recalcul.
@@ -128,9 +98,24 @@ const bgHotspotsOf = (b) => (b && Array.isArray(b.hotspots) ? b.hotspots : [])
   .filter(h => h && Number.isFinite(h.x) && Number.isFinite(h.y));
 
 /* ── Utilities (copie autonome des helpers d'app.js, page indépendante) ── */
+// La racine du site (« /maps/ »), où que l'on soit : chaque carte a son adresse, <racine>/<nom>/, et
+// sa page (.github/scripts/pages.mjs). La <base> est figée en absolu : elle porte tous les chemins
+// relatifs du site, qui ne doivent pas suivre l'adresse quand on la réécrit.
+const BG_RACINE = (() => {
+  const b = document.querySelector('base');
+  if (b) b.href = b.href;
+  return new URL('.', document.baseURI).pathname;
+})();
+// La page demandée, sous la racine : « val-maudit », « en/cursed-hollow » ou rien pour l'accueil.
+const bgPageDemandee = () => location.pathname.startsWith(BG_RACINE) ? location.pathname.slice(BG_RACINE.length).replace(/(^|\/)index\.html$/, '$1') : '';
+
+// La langue que le visiteur a choisie, sinon celle de l'adresse (« en/ »), sinon celle du navigateur.
+// Un moteur de recherche se dit toujours anglais : il s'en tient à l'adresse.
 const getInitialLangBg = () => {
   const saved = localStorage.getItem('eowea_lang');
   if (saved) return saved;
+  if (/^en(\/|$)/.test(bgPageDemandee())) return 'en';
+  if (bgPageDemandee() || /bot\b|crawler|spider/i.test(navigator.userAgent)) return 'fr';
   const browserLang = navigator.language || navigator.userLanguage;
   return (browserLang && browserLang.toLowerCase().startsWith('fr')) ? 'fr' : 'en';
 };
@@ -152,7 +137,6 @@ function bgT(key, vars) {
   if (vars) for (const k in vars) s = s.replace(`{${k}}`, vars[k]);
   return s;
 }
-const bgEsc = (v) => String(v||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
 function bgNormalize(text) { return String(text||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(); }
 function bgInitials(text) { return String(text||'').split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase(); }
 // Même règle que navSlug() dans app.js : les deux pages doivent produire le même
@@ -217,7 +201,7 @@ function renderBgSiteUpdate() {
 function renderBgList() {
   const list = bgFiltered();
   bgEls.resultsCount.textContent = list.length ? bgCompte(list.length) : '';
-  bgEls.bgList.innerHTML = list.map(b => `<a class="ligne-carte${b.id === bgState.bgId ? ' active' : ''}" style="--teinte:${bgHabillage(b).teinte ?? 250}" href="#${bgEsc(bgLooseHashEncode(bgHashFor(b)))}" data-bg-id="${bgEsc(b.id)}"><span class="image" data-fallback="${bgEsc(bgInitials(bgLoc(b.name)))}">${bgImage(b, 'vignette')}</span>${bgEsc(bgLoc(b.name))}</a>`).join('')
+  bgEls.bgList.innerHTML = list.map(b => `<a class="ligne-carte${b.id === bgState.bgId ? ' active' : ''}" style="--teinte:${bgHabillage(b).teinte ?? 250}" href="${bgEsc(bgAdresse(b))}" data-bg-id="${bgEsc(b.id)}"><span class="image" data-fallback="${bgEsc(bgInitials(bgLoc(b.name)))}">${bgImage(b, 'vignette')}</span>${bgEsc(bgLoc(b.name))}</a>`).join('')
     || `<div class="empty-state">${bgT('emptyList')}</div>`;
 }
 
@@ -331,21 +315,14 @@ function bgSelectionHtml() {
     <div class="sel-scene">
       <div class="sel-outils"><button class="sel-puce" type="button" id="selRanked">${BG_ICONE_RANKED}${bgEsc(bgT('ranked'))}</button><span id="selCompte" aria-live="polite"></span></div>
       <div class="sel-titre" id="selTitre"></div>
-      <div class="sel-cartes">${cartes.map(b => `<a class="sel-carte" href="#${bgEsc(bgLooseHashEncode(bgHashFor(b)))}" data-bg-id="${bgEsc(b.id)}">
+      <div class="sel-cartes">${cartes.map(b => `<a class="sel-carte" href="${bgEsc(bgAdresse(b))}" data-bg-id="${bgEsc(b.id)}">
         ${bgImage(b, 'vignette')}${b.ranked ? `<span class="icone-ranked" title="${bgEsc(bgT('ranked'))}">${BG_ICONE_RANKED}</span>` : ''}<strong>${bgEsc(bgLoc(b.name))}</strong></a>`).join('')}</div>
       <button class="sel-puce sel-suite" type="button" id="selSuite">${bgEsc(bgT('seeVideos'))}</button>
     </div>
   </section>`;
 }
 
-// Nom, univers et accroche : la même tête sur l'écran de sélection et sur la fiche.
-function bgTeteHtml(b) {
-  const univers = bgHabillage(b).univers;
-  const sous = [univers && BG_UNIVERS[univers], b.ranked && bgT('ranked')].filter(Boolean).map(bgEsc).join('<i></i>');
-  return `<div class="tete">${univers ? `<div class="tete-logo"><img src="assets/jeu/univers-${univers}.webp" alt="" /></div>` : ''}
-      <div><h2 class="detail-title">${bgEsc(bgLoc(b.name))}</h2>${sous ? `<p class="tete-sous">${sous}</p>` : ''}</div></div>
-    <p class="detail-headline">${bgEsc(bgLoc(b.headline))}</p>`;
-}
+const bgTeteHtml = (b) => bgTeteDe(b, bgLoc(b.name), bgLoc(b.headline), bgT('ranked'));
 
 // Affiche une carte en grand. Son illustration n'est posée qu'une fois chargée : la précédente
 // reste en place jusque-là, puis disparaît sous elle.
@@ -631,7 +608,7 @@ function renderBgDetail() {
 function bgFlechesHtml(b) {
   const liste = bgTriees(), i = liste.indexOf(b);
   if (i < 0 || liste.length < 2) return '';
-  const fleche = (x, cote, mot) => `<a class="fleche-carte ${cote}" href="#${bgEsc(bgLooseHashEncode(bgHashFor(x)))}" data-bg-id="${bgEsc(x.id)}"><span><span class="hors-ecran">${bgT(mot)} : </span>${bgEsc(bgLoc(x.name))}</span></a>`;
+  const fleche = (x, cote, mot) => `<a class="fleche-carte ${cote}" href="${bgEsc(bgAdresse(x))}" data-bg-id="${bgEsc(x.id)}"><span><span class="hors-ecran">${bgT(mot)} : </span>${bgEsc(bgLoc(x.name))}</span></a>`;
   return fleche(liste.at(i - 1), 'gauche', 'prevMap') + fleche(liste[(i + 1) % liste.length], 'droite', 'nextMap');
 }
 
@@ -1013,58 +990,35 @@ document.addEventListener('click', (e) => {
 })();
 
 /* ── Adresse de la page ───────────────────────────────────────────────────
-   Le fragment porte l'identifiant de la carte.
-   Les identifiants sont déjà des noms lisibles, d'où des liens du genre
-   #comte-du-dragon, partageables tels quels. */
-function bgLooseHashEncode(str) {
-  // On n'échappe que ce qui casserait le fragment : espace, %, & et #.
-  return String(str).replace(/[%&#\s]/g, c => encodeURIComponent(c));
-}
-// Nom réduit à un identifiant d'URL : accents retirés, ligatures développées,
-// apostrophes supprimées plutôt que transformées en tiret (blackhearts-bay, pas
-// blackheart-s-bay), le reste rassemblé par des tirets.
-function bgSlugify(nom) {
-  return String(nom || '')
-    .replace(/[œŒ]/g, 'oe').replace(/[æÆ]/g, 'ae')
-    .normalize('NFD').replace(/[̀-ͯ]/g, '')
-    .replace(/['’]/g, '')
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-+|-+$/g, '');
-}
-// Le fragment suit la langue affichée : un lecteur anglais partage #cursed-hollow,
-// un lecteur français #val-maudit. En français l'identifiant interne est déjà le slug
-// voulu ; en anglais on le dérive du nom.
-function bgHashFor(b) {
-  if (bgState.lang === 'en') return bgSlugify(b.name?.en) || b.id;
-  return b.id;
-}
+   Chaque carte a la sienne, dans chaque langue : /maps/val-maudit/ et /maps/en/cursed-hollow/.
+   L'aperçu d'un lien partagé sur Discord est donc dans la langue de celui qui le partage. */
+const bgAdresse = (b) => BG_RACINE + (bgState.lang === 'en' ? 'en/' : '') + (b ? bgSlugDe(b, bgState.lang) + '/' : '');
+
 // Ouvrir une carte ou revenir à l'accueil ajoute une étape à l'historique : le bouton
 // Précédent du navigateur ramène donc à la page d'avant. Changer de langue réécrit
 // seulement l'adresse de la page en cours.
 let bgPageEcrite, bgAdresseEcrite;
-function bgUpdateHash() {
+function bgEcrireAdresse() {
   const b = bgCurrent(), page = b ? b.id : '';
-  const url = b ? '#' + bgLooseHashEncode(bgHashFor(b)) : location.pathname + location.search;
   const change = bgPageEcrite !== undefined && page !== bgPageEcrite;
-  history[change ? 'pushState' : 'replaceState'](null, '', url);
+  history[change ? 'pushState' : 'replaceState'](null, '', bgAdresse(b) + (change ? '' : location.search));
   bgPageEcrite = page;
   bgAdresseEcrite = location.href;
 }
-function bgRestoreFromHash() {
-  const brut = (location.hash || '').replace(/^#/, '');
-  if (!brut) return false;
-  let cherche;
-  try { cherche = decodeURIComponent(brut).toLowerCase(); } catch (e) { return false; }
-  // Les deux langues sont acceptées en lecture : un lien anglais ouvre la bonne carte
-  // même chez un visiteur qui lit en français, et un ancien lien continue de marcher.
-  const b = BATTLEGROUNDS.find(x => x.enabled !== false && (
-    x.id.toLowerCase() === cherche ||
-    bgSlugify(x.name?.en) === cherche ||
-    bgSlugify(x.name?.fr) === cherche));
-  if (!b) return false;
-  bgState.bgId = b.id;
-  return true;
+// La carte vient de l'adresse de la page, ou du fragment pour les liens partagés avant que chaque
+// carte ait la sienne (« /maps/#val-maudit »). Les deux langues sont acceptées en lecture : un lien
+// anglais ouvre la bonne carte même chez un visiteur qui lit en français.
+function bgLireAdresse() {
+  for (const brut of [location.hash.slice(1), bgPageDemandee().replace(/^en(\/|$)/, '')]) {
+    let cherche;
+    try { cherche = decodeURIComponent(brut).toLowerCase().replace(/\/+$/, ''); } catch (e) { continue; }
+    const b = cherche && BATTLEGROUNDS.find(x => x.enabled !== false && (
+      x.id.toLowerCase() === cherche ||
+      bgSlugify(x.name?.en) === cherche ||
+      bgSlugify(x.name?.fr) === cherche));
+    if (b) { bgState.bgId = b.id; return true; }
+  }
+  return false;
 }
 
 function renderBgAll() {
@@ -1076,18 +1030,21 @@ function renderBgAll() {
   renderBgHeader();
   renderBgList();
   renderBgDetail();
-  bgUpdateHash();
+  bgEcrireAdresse();
   renderBgFooter();
+  const ouverte = bgCurrent();
+  document.title = ouverte ? bgT('pageTitle', { n: bgLoc(ouverte.name) }) : bgT('homeTitle');
+  document.getElementById('homeBtn').href = bgAdresse(null);
 }
 
 /* Pied de page : une phrase et un lien vers la page de contact, partagée avec le
    site des builds. Le lien emporte la carte ouverte : la page de contact s'en sert
-   pour proposer un retour dessus. Appelé après bgUpdateHash(), pour lire le bon fragment. */
+   pour proposer un retour dessus. */
 function renderBgFooter() {
   const pied = document.getElementById('siteFooter');
   if (!pied) return;
-  const retour = (location.hash || '').replace(/^#/, '');
-  const cible = BG_BUILDS_URL + 'contact.html?depuis=maps' + (retour ? '&retour=' + encodeURIComponent(retour) : '');
+  const b = bgCurrent();
+  const cible = BG_BUILDS_URL + 'contact.html?depuis=maps&lang=' + bgState.lang + (b ? '&retour=' + encodeURIComponent(bgSlugDe(b, bgState.lang)) : '');
   pied.innerHTML = `<span class="footer-note">${bgEsc(bgT('footerNote'))}</span>`
     + `<a class="footer-link" href="${bgEsc(cible)}">`
     + `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 7 9 6 9-6"/></svg>`
@@ -1221,8 +1178,8 @@ if (bgBackToTopBtn) {
   bgBackToTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 }
 
-// Un lien reçu avec un fragment ouvre directement la bonne fiche.
-bgRestoreFromHash();
+// Un lien reçu ouvre directement la bonne fiche.
+bgLireAdresse();
 renderBgAll();
 
 // L'adresse a changé sans nous : boutons Précédent et Suivant, ou lien collé dans la barre
@@ -1231,10 +1188,10 @@ renderBgAll();
 function bgSuivreAdresse() {
   if (location.href === bgAdresseEcrite) return;
   const avant = bgState.bgId;
-  if (!bgRestoreFromHash()) {
+  if (!bgLireAdresse()) {
     // Fragment inconnu : on remet l'adresse en accord avec ce qui est affiché, plutôt
     // que de laisser dans la barre un lien qui ne mène pas à cette page.
-    if (location.hash.length > 1) { bgUpdateHash(); return; }
+    if (location.hash.length > 1) { bgEcrireAdresse(); return; }
     bgState.bgId = null;
     bgMontree = avant || bgMontree;
   }
