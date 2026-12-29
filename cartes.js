@@ -24,7 +24,7 @@ const BG_CARTES = {
   'passe-alterac': { univers: 'warcraft', teinte: 210, y: 0 },
   'sanctuaires-infernaux': { univers: 'diablo', teinte: 12, y: 0 },
   'temple-celeste': { univers: 'nexus', teinte: 35, y: 62 },
-  'temple-hanamura': { univers: 'overwatch', teinte: 320, y: 66 },
+  'temple-hanamura': { univers: 'overwatch', teinte: 320, y: 20 },
   'tombe-reine-araignee': { univers: 'nexus', teinte: 235, y: 16, large: true },
   'tours-du-destin': { univers: 'nexus', teinte: 160, y: 3 },
   'val-maudit': { univers: 'nexus', teinte: 285, y: 26 },
