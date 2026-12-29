@@ -6712,12 +6712,12 @@ const BATTLEGROUNDS = [
         },
         {
           "value": {
-            "fr": "40 s",
-            "en": "40s"
+            "fr": "+2 %",
+            "en": "+2%"
           },
           "text": {
-            "fr": "environ pour remplir ta cellule",
-            "en": "or so to fill your cell"
+            "fr": "toutes les 0,75 s avec les deux balises, environ 40 s en tout",
+            "en": "every 0.75s with both Beacons, about 40s in total"
           }
         },
         {

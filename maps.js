@@ -587,7 +587,7 @@ function bgTempsHtml(b) {
     ? `<span class="temps-legende">${boucle.replace(/role="img" aria-label="[^"]*"/, 'aria-hidden="true"')}${bgT('tempsRetour')}</span>` : '';
   return `<article class="carte carte-temps"><h3 class="carte-titre">${bgT('temps')}${legende}</h3><div class="temps">
       ${debut.length ? `<div><h4>${bgT('tempsDebut')}</h4><ul class="temps-debut">${reperes}</ul></div>` : ''}
-      ${etapes.length ? `<div><h4>${bgT('tempsObjectif')}</h4><ol class="temps-etapes">${etapes.map(e => `<li${e.respawn ? ' class="est-retour"' : ''}><b>${e.respawn ? boucle : ''}${bgEsc(bgLoc(e.value))}</b><span>${bgEsc(bgLoc(e.text))}</span></li>`).join('')}</ol></div>` : ''}
+      ${etapes.length ? `<div><h4>${bgT('tempsObjectif')}</h4><ol class="temps-etapes">${etapes.map(e => `<li${e.respawn ? ' class="est-retour"' : ''}><b>${e.respawn ? boucle : ''}${bgEsc(bgLoc(e.value))}</b><span>${bgEsc(bgLoc(e.text).replace(/(\d) (?=(?:s\b|%))/g, '$1\u00a0'))}</span></li>`).join('')}</ol></div>` : ''}
     </div></article>`;
 }
 
