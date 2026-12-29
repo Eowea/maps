@@ -17,6 +17,7 @@ const BG_DICT = {
   tempsRetour: { fr: "Temps de réapparition", en: "Respawn time" },
   tips: { fr: "Conseils", en: "Tips" },
   topTips: { fr: "Les 3 à retenir", en: "3 things to remember" },
+  allTips: { fr: "Voir tous les conseils", en: "See all tips" },
   otherTips: { fr: "Autres conseils", en: "More tips" },
   guideVideos: { fr: "Vidéos guide", en: "Guide Videos" },
   minimap: { fr: "Minimap", en: "Minimap" },
@@ -614,7 +615,7 @@ function renderBgDetail() {
   // ordre 0 : plus mis en avant, seul son titre est gardé.
   const retenus = (b.tips || []).filter(t => t.retenir?.ordre).sort((x, y) => x.retenir.ordre - y.retenir.ordre);
   const tips = (b.tips || []).filter(t => !t.retenir?.ordre);
-  const aRetenir = retenus.length ? cadre('carte-retenir', bgT('topTips'), `<ol class="retenir">${retenus.map(t => `<li><strong>${bgEsc(bgLoc(t.retenir))}</strong><p>${bgEsc(bgLoc(t))}</p></li>`).join('')}</ol>`) : '';
+  const aRetenir = retenus.length ? cadre('carte-retenir', bgT('topTips') + (tips.length ? `<button type="button" class="voir-conseils">${bgEsc(bgT('allTips'))}</button>` : ''), `<ol class="retenir">${retenus.map(t => `<li><strong>${bgEsc(bgLoc(t.retenir))}</strong><p>${bgEsc(bgLoc(t))}</p></li>`).join('')}</ol>`) : '';
   const resume = cadre('', bgT('objectives'), `<p>${bgEsc(bgLoc(b.objectives))}</p>`);
   const resumeDessous = !!(b.minimapImage && bgHabillage(b).large);
   const videos = bgCarrouselVideos(b.guideVideos, 'carte/' + b.id);
@@ -1185,6 +1186,7 @@ document.addEventListener('click', (e) => {
 });
 bgEls.detailView.addEventListener('click', (e) => {
   if (e.target.closest('#selRanked')) { bgState.ranked = !bgState.ranked; bgMajSelection(); }
+  if (e.target.closest('.voir-conseils')) document.querySelector('.carte-conseils').scrollIntoView({ behavior: 'smooth' });
   if (e.target.closest('#selSuite')) document.getElementById('accueilVideos').scrollIntoView({ behavior: 'smooth' });
 });
 document.getElementById('retourBtn').addEventListener('click', () => bgAller(null));
