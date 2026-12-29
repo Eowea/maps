@@ -1643,15 +1643,20 @@ function renderTempsTab(bg){
           </select></div>
       </div>
       <div class="row">${champ('debut', k, 'name.fr', 'Nom (FR)', r.name?.fr)}${champ('debut', k, 'name.en', 'Nom (EN)', r.name?.en)}</div>
-      <div class="row">${champ('debut', k, 'note.fr', 'Précisions (FR), une par ligne', r.note?.fr, true)}${champ('debut', k, 'note.en', 'Précisions (EN), une par ligne', r.note?.en, true)}</div>`)).join('');
+      <div class="row">${champ('debut', k, 'note.fr', 'Précisions (FR), une par ligne', r.note?.fr, true)}${champ('debut', k, 'note.en', 'Précisions (EN), une par ligne', r.note?.en, true)}</div>
+      <div class="row">${champ('debut', k, 'respawn.fr', 'Réapparition (FR), une par ligne, délai à la fin', r.respawn?.fr, true)}${champ('debut', k, 'respawn.en', 'Réapparition (EN), une par ligne, délai à la fin', r.respawn?.en, true)}</div>`)).join('');
   const objectif = bg.temps.objectif.map((e, k) => bloc('objectif', k, `
       <div class="row">${champ('objectif', k, 'value.fr', 'Chiffre (FR)', e.value?.fr)}${champ('objectif', k, 'value.en', 'Chiffre (EN)', e.value?.en)}</div>
-      <div class="row">${champ('objectif', k, 'text.fr', 'Explication (FR)', e.text?.fr)}${champ('objectif', k, 'text.en', 'Explication (EN)', e.text?.en)}</div>`)).join('');
+      <div class="row">${champ('objectif', k, 'text.fr', 'Explication (FR)', e.text?.fr)}${champ('objectif', k, 'text.en', 'Explication (EN)', e.text?.en)}</div>
+      <div class="checkbox-row">
+        <input type="checkbox" ${e.respawn ? 'checked' : ''} onchange="setNested(BATTLEGROUNDS[${i}].temps.objectif[${k}],'respawn',this.checked)" />
+        <label style="margin:0;text-transform:none;">C'est le retour de l'objectif (flèche en boucle)</label>
+      </div>`)).join('');
   const vide = '<p style="color:var(--text-dim);font-size:13px;">Rien pour le moment.</p>';
   return `
     <div class="card">
       <h3>Début de partie</h3>
-      <small class="help" style="margin-top:-4px;margin-bottom:10px;">Partie gauche de la carte « Les temps à connaître ». Trois repères au plus, dans l'ordre du jeu. Exemple : 3:00, « Premier tribut ».</small>
+      <small class="help" style="margin-top:-4px;margin-bottom:10px;">Partie gauche de la carte « Les temps à connaître ». Trois repères au plus, dans l'ordre du jeu. Exemple : 3:00, « Premier tribut ». Réapparition : « Siège 3:00 », ou seulement « 5:00 ».</small>
       ${debut || vide}
       <button class="list-add-btn" onclick="addTemps('debut')">+ Ajouter un repère</button>
     </div>
@@ -1665,7 +1670,7 @@ function renderTempsTab(bg){
 }
 function addTemps(liste){
   BATTLEGROUNDS[currentMapIndex].temps[liste].push(liste === 'debut'
-    ? { time:'', type:'objectif', name:{fr:'',en:''}, note:{fr:'',en:''} }
+    ? { time:'', type:'objectif', name:{fr:'',en:''}, note:{fr:'',en:''}, respawn:{fr:'',en:''} }
     : { value:{fr:'',en:''}, text:{fr:'',en:''} });
   markDirty(); renderMapPanel();
 }

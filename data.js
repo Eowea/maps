@@ -235,8 +235,12 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Réapparition :\nsapeurs après 2:30\nsiège après 3:00",
-            "en": "Sappers: back in 2:30\nSiege: back in 3:00"
+            "fr": "",
+            "en": ""
+          },
+          "respawn": {
+            "fr": "Sapeurs 2:30\nSiège 3:00",
+            "en": "Sappers 2:30\nSiege 3:00"
           }
         },
         {
@@ -249,6 +253,10 @@ const BATTLEGROUNDS = [
           "note": {
             "fr": "Et le reste toute la partie",
             "en": "And stays open all game"
+          },
+          "respawn": {
+            "fr": "",
+            "en": ""
           }
         }
       ],
@@ -291,7 +299,8 @@ const BATTLEGROUNDS = [
           "text": {
             "fr": "après la mort des golems, l'armée revient",
             "en": "after the Golems die, the Army returns"
-          }
+          },
+          "respawn": true
         }
       ]
     },
@@ -854,8 +863,12 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Réapparition :\nsiège après 1:30",
-            "en": "Siege: back in 1:30"
+            "fr": "",
+            "en": ""
+          },
+          "respawn": {
+            "fr": "Siège 1:30",
+            "en": "Siege 1:30"
           }
         },
         {
@@ -868,6 +881,10 @@ const BATTLEGROUNDS = [
           "note": {
             "fr": "Un camp par équipe",
             "en": "One camp per team"
+          },
+          "respawn": {
+            "fr": "",
+            "en": ""
           }
         },
         {
@@ -878,8 +895,12 @@ const BATTLEGROUNDS = [
             "en": "Boss"
           },
           "note": {
-            "fr": "Réapparaît après 5:00",
-            "en": "Back in 5:00"
+            "fr": "",
+            "en": ""
+          },
+          "respawn": {
+            "fr": "5:00",
+            "en": "5:00"
           }
         }
       ],
@@ -922,7 +943,8 @@ const BATTLEGROUNDS = [
           "text": {
             "fr": "avant l'objectif suivant, 2 s de moins par minute de jeu",
             "en": "before the next objective, 2s less per minute of game time"
-          }
+          },
+          "respawn": true
         }
       ]
     },
@@ -1428,8 +1450,12 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Réapparition :\nsiège après 3:00\nbruisers après 4:00",
-            "en": "Siege: back in 3:00\nBruisers: back in 4:00"
+            "fr": "",
+            "en": ""
+          },
+          "respawn": {
+            "fr": "Siège 3:00\nBruisers 4:00",
+            "en": "Siege 3:00\nBruisers 4:00"
           }
         },
         {
@@ -1442,6 +1468,10 @@ const BATTLEGROUNDS = [
           "note": {
             "fr": "Gardée par des traîne-racines",
             "en": "Guarded by Shamblers"
+          },
+          "respawn": {
+            "fr": "",
+            "en": ""
           }
         }
       ],
@@ -1494,7 +1524,8 @@ const BATTLEGROUNDS = [
           "text": {
             "fr": "après la mort des terreurs, nouvelle graine",
             "en": "after the Terrors die, a new Seed"
-          }
+          },
+          "respawn": true
         }
       ]
     },
@@ -1936,8 +1967,12 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Réapparition :\nfortification après 2:30\nsamouraïs après 2:30",
-            "en": "Fortification: back in 2:30\nSamurai: back in 2:30"
+            "fr": "",
+            "en": ""
+          },
+          "respawn": {
+            "fr": "Fortification 2:30\nSamouraïs 2:30",
+            "en": "Fortification 2:30\nSamurai 2:30"
           }
         },
         {
@@ -1950,6 +1985,10 @@ const BATTLEGROUNDS = [
           "note": {
             "fr": "Un seul pour les deux équipes",
             "en": "Only one for both teams"
+          },
+          "respawn": {
+            "fr": "",
+            "en": ""
           }
         }
       ],
@@ -1992,7 +2031,8 @@ const BATTLEGROUNDS = [
           "text": {
             "fr": "après la livraison, nouveau convoi",
             "en": "after the delivery, a new payload"
-          }
+          },
+          "respawn": true
         }
       ]
     },
@@ -2299,8 +2339,12 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Réapparition :\nfortification après 2:30\nsiège après 3:00\nsoutien après 3:00",
-            "en": "Fortification: back in 2:30\nSiege: back in 3:00\nSupport: back in 3:00"
+            "fr": "",
+            "en": ""
+          },
+          "respawn": {
+            "fr": "Fortification 2:30\nSiège 3:00\nSoutien 3:00",
+            "en": "Fortification 2:30\nSiege 3:00\nSupport 3:00"
           }
         },
         {
@@ -2313,6 +2357,10 @@ const BATTLEGROUNDS = [
           "note": {
             "fr": "Milieu, puis haut, puis bas",
             "en": "Middle, then top, then bottom"
+          },
+          "respawn": {
+            "fr": "",
+            "en": ""
           }
         }
       ],
@@ -2355,7 +2403,8 @@ const BATTLEGROUNDS = [
           "text": {
             "fr": "après la mort du méca, point suivant",
             "en": "after the mech dies, the next point"
-          }
+          },
+          "respawn": true
         }
       ]
     },
@@ -2737,8 +2786,12 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Réapparition :\nsapeurs après 2:30",
-            "en": "Sappers: back in 2:30"
+            "fr": "",
+            "en": ""
+          },
+          "respawn": {
+            "fr": "Sapeurs 2:30",
+            "en": "Sappers 2:30"
           }
         },
         {
@@ -2751,6 +2804,10 @@ const BATTLEGROUNDS = [
           "note": {
             "fr": "Les premiers de la partie",
             "en": "The first of the game"
+          },
+          "respawn": {
+            "fr": "",
+            "en": ""
           }
         },
         {
@@ -2761,8 +2818,12 @@ const BATTLEGROUNDS = [
             "en": "Boss"
           },
           "note": {
-            "fr": "4 points à l'idole\nRéapparaît après 5:00",
-            "en": "4 damage to the Core\nBack in 5:00"
+            "fr": "4 points à l'idole",
+            "en": "4 damage to the Core"
+          },
+          "respawn": {
+            "fr": "5:00",
+            "en": "5:00"
           }
         }
       ],
@@ -3236,8 +3297,12 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Réapparition :\nsiège après 3:00\nbruisers après 4:00",
-            "en": "Siege: back in 3:00\nBruisers: back in 4:00"
+            "fr": "",
+            "en": ""
+          },
+          "respawn": {
+            "fr": "Siège 3:00\nBruisers 4:00",
+            "en": "Siege 3:00\nBruisers 4:00"
           }
         },
         {
@@ -3250,6 +3315,10 @@ const BATTLEGROUNDS = [
           "note": {
             "fr": "Trois emplacements possibles",
             "en": "Three possible locations"
+          },
+          "respawn": {
+            "fr": "",
+            "en": ""
           }
         }
       ],
@@ -3282,7 +3351,8 @@ const BATTLEGROUNDS = [
           "text": {
             "fr": "après la mort du dominateur, nouveau sanctuaire",
             "en": "after the Punisher dies, a new shrine"
-          }
+          },
+          "respawn": true
         }
       ]
     },
@@ -3683,8 +3753,12 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Réapparition :\nsiège après 3:00\nbruisers après 4:00",
-            "en": "Siege: back in 3:00\nBruisers: back in 4:00"
+            "fr": "",
+            "en": ""
+          },
+          "respawn": {
+            "fr": "Siège 3:00\nBruisers 4:00",
+            "en": "Siege 3:00\nBruisers 4:00"
           }
         },
         {
@@ -3697,6 +3771,10 @@ const BATTLEGROUNDS = [
           "note": {
             "fr": "Au centre de la carte",
             "en": "At the centre of the map"
+          },
+          "respawn": {
+            "fr": "",
+            "en": ""
           }
         }
       ],
@@ -3729,7 +3807,8 @@ const BATTLEGROUNDS = [
           "text": {
             "fr": "après la mort du dernier Immortel, nouveau combat",
             "en": "after the last Immortal dies, a new clash"
-          }
+          },
+          "respawn": true
         }
       ]
     },
@@ -4063,8 +4142,12 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Réapparition :\nsiège après 3:00\nbruisers après 4:00",
-            "en": "Siege: back in 3:00\nBruisers: back in 4:00"
+            "fr": "",
+            "en": ""
+          },
+          "respawn": {
+            "fr": "Siège 3:00\nBruisers 4:00",
+            "en": "Siege 3:00\nBruisers 4:00"
           }
         },
         {
@@ -4075,8 +4158,12 @@ const BATTLEGROUNDS = [
             "en": "Boss"
           },
           "note": {
-            "fr": "Réapparaît après 5:00",
-            "en": "Back in 5:00"
+            "fr": "",
+            "en": ""
+          },
+          "respawn": {
+            "fr": "5:00",
+            "en": "5:00"
           }
         }
       ],
@@ -4471,8 +4558,12 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Réapparition :\nsiège après 3:00\nbruisers après 4:00",
-            "en": "Siege: back in 3:00\nBruisers: back in 4:00"
+            "fr": "",
+            "en": ""
+          },
+          "respawn": {
+            "fr": "Siège 3:00\nBruisers 4:00",
+            "en": "Siege 3:00\nBruisers 4:00"
           }
         },
         {
@@ -4485,6 +4576,10 @@ const BATTLEGROUNDS = [
           "note": {
             "fr": "Haut et milieu d'abord",
             "en": "Top and middle first"
+          },
+          "respawn": {
+            "fr": "",
+            "en": ""
           }
         },
         {
@@ -4495,8 +4590,12 @@ const BATTLEGROUNDS = [
             "en": "Boss"
           },
           "note": {
-            "fr": "Réapparaît après 5:00",
-            "en": "Back in 5:00"
+            "fr": "",
+            "en": ""
+          },
+          "respawn": {
+            "fr": "5:00",
+            "en": "5:00"
           }
         }
       ],
@@ -4539,7 +4638,8 @@ const BATTLEGROUNDS = [
           "text": {
             "fr": "après la phase, nouveaux temples",
             "en": "after the phase, new Temples"
-          }
+          },
+          "respawn": true
         }
       ]
     },
@@ -4940,8 +5040,12 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Réapparition :\ndoublons après 2:30\nsiège après 3:00\nbruisers après 4:00",
-            "en": "Doubloons: back in 2:30\nSiege: back in 3:00\nBruisers: back in 4:00"
+            "fr": "",
+            "en": ""
+          },
+          "respawn": {
+            "fr": "Doublons 2:30\nSiège 3:00\nBruisers 4:00",
+            "en": "Doubloons 2:30\nSiege 3:00\nBruisers 4:00"
           }
         },
         {
@@ -4954,6 +5058,10 @@ const BATTLEGROUNDS = [
           "note": {
             "fr": "Voie du haut",
             "en": "Top lane"
+          },
+          "respawn": {
+            "fr": "",
+            "en": ""
           }
         },
         {
@@ -4964,22 +5072,16 @@ const BATTLEGROUNDS = [
             "en": "Boss"
           },
           "note": {
-            "fr": "Réapparaît après 5:00",
-            "en": "Back in 5:00"
+            "fr": "",
+            "en": ""
+          },
+          "respawn": {
+            "fr": "5:00",
+            "en": "5:00"
           }
         }
       ],
       "objectif": [
-        {
-          "value": {
-            "fr": "4:00",
-            "en": "4:00"
-          },
-          "text": {
-            "fr": "environ entre deux vagues de coffres",
-            "en": "or so between two waves of chests"
-          }
-        },
         {
           "value": {
             "fr": "8 doublons",
@@ -5009,6 +5111,17 @@ const BATTLEGROUNDS = [
             "fr": "de bombardement, 12 boulets",
             "en": "of bombardment, 12 cannonballs"
           }
+        },
+        {
+          "value": {
+            "fr": "4:00",
+            "en": "4:00"
+          },
+          "text": {
+            "fr": "environ entre deux vagues de coffres",
+            "en": "or so between two waves of chests"
+          },
+          "respawn": true
         }
       ]
     },
@@ -5514,8 +5627,12 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Réapparition :\nsiège après 3:00\nbruisers après 4:00",
-            "en": "Siege: back in 3:00\nBruisers: back in 4:00"
+            "fr": "",
+            "en": ""
+          },
+          "respawn": {
+            "fr": "Siège 3:00\nBruisers 4:00",
+            "en": "Siege 3:00\nBruisers 4:00"
           }
         },
         {
@@ -5528,6 +5645,10 @@ const BATTLEGROUNDS = [
           "note": {
             "fr": "À tenir en même temps",
             "en": "Hold both at once"
+          },
+          "respawn": {
+            "fr": "",
+            "en": ""
           }
         }
       ],
@@ -5570,7 +5691,8 @@ const BATTLEGROUNDS = [
           "text": {
             "fr": "après sa mort, les sanctuaires reviennent",
             "en": "after it dies, the Shrines return"
-          }
+          },
+          "respawn": true
         }
       ]
     },
@@ -5963,8 +6085,12 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Réapparition :\nsiège après 3:00\nbruisers après 4:00",
-            "en": "Siege: back in 3:00\nBruisers: back in 4:00"
+            "fr": "",
+            "en": ""
+          },
+          "respawn": {
+            "fr": "Siège 3:00\nBruisers 4:00",
+            "en": "Siege 3:00\nBruisers 4:00"
           }
         },
         {
@@ -5977,6 +6103,10 @@ const BATTLEGROUNDS = [
           "note": {
             "fr": "Au milieu, haut ou bas",
             "en": "Middle, top or bottom"
+          },
+          "respawn": {
+            "fr": "",
+            "en": ""
           }
         },
         {
@@ -5987,8 +6117,12 @@ const BATTLEGROUNDS = [
             "en": "Boss"
           },
           "note": {
-            "fr": "Réapparaît après 5:00",
-            "en": "Back in 5:00"
+            "fr": "",
+            "en": ""
+          },
+          "respawn": {
+            "fr": "5:00",
+            "en": "5:00"
           }
         }
       ],
@@ -6041,7 +6175,8 @@ const BATTLEGROUNDS = [
           "text": {
             "fr": "puis un nouveau tribut",
             "en": "then a new Tribute"
-          }
+          },
+          "respawn": true
         }
       ]
     },
@@ -6513,8 +6648,12 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Réapparition :\nsiège après 3:00\nbruisers après 4:00",
-            "en": "Siege: back in 3:00\nBruisers: back in 4:00"
+            "fr": "",
+            "en": ""
+          },
+          "respawn": {
+            "fr": "Siège 3:00\nBruisers 4:00",
+            "en": "Siege 3:00\nBruisers 4:00"
           }
         },
         {
@@ -6527,6 +6666,10 @@ const BATTLEGROUNDS = [
           "note": {
             "fr": "À tenir en même temps",
             "en": "Hold both at once"
+          },
+          "respawn": {
+            "fr": "",
+            "en": ""
           }
         },
         {
@@ -6537,8 +6680,12 @@ const BATTLEGROUNDS = [
             "en": "Boss"
           },
           "note": {
-            "fr": "Réapparaît après 5:00",
-            "en": "Back in 5:00"
+            "fr": "",
+            "en": ""
+          },
+          "respawn": {
+            "fr": "5:00",
+            "en": "5:00"
           }
         }
       ],
@@ -6581,7 +6728,8 @@ const BATTLEGROUNDS = [
           "text": {
             "fr": "après la mort des vagues, nouvelles balises",
             "en": "after the waves die, new Beacons"
-          }
+          },
+          "respawn": true
         }
       ]
     },
@@ -7004,8 +7152,12 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Réapparition :\nsiège après 3:00\nbruisers après 4:00",
-            "en": "Siege: back in 3:00\nBruisers: back in 4:00"
+            "fr": "",
+            "en": ""
+          },
+          "respawn": {
+            "fr": "Siège 3:00\nBruisers 4:00",
+            "en": "Siege 3:00\nBruisers 4:00"
           }
         },
         {
@@ -7018,6 +7170,10 @@ const BATTLEGROUNDS = [
           "note": {
             "fr": "Deux à la fois, parfois plus",
             "en": "Two at a time, sometimes more"
+          },
+          "respawn": {
+            "fr": "",
+            "en": ""
           }
         },
         {
@@ -7028,8 +7184,12 @@ const BATTLEGROUNDS = [
             "en": "Boss"
           },
           "note": {
-            "fr": "Réapparaît après 5:00",
-            "en": "Back in 5:00"
+            "fr": "",
+            "en": ""
+          },
+          "respawn": {
+            "fr": "5:00",
+            "en": "5:00"
           }
         }
       ],
@@ -7072,7 +7232,8 @@ const BATTLEGROUNDS = [
           "text": {
             "fr": "après la dernière ramassée, nouvelles ogives",
             "en": "after the last one is picked up, new Warheads"
-          }
+          },
+          "respawn": true
         }
       ]
     },

@@ -17,13 +17,13 @@ const { BATTLEGROUNDS, bgEsc: esc, bgHabillage, bgImage, bgSlugDe, bgTeteDe } = 
 // Les titres sont ceux que maps.js pose ensuite (pageTitle et homeTitle).
 const LANGUES = {
   fr: {
-    dossier: '', locale: 'fr_FR', ranked: 'En ranked', resume: 'Résumé de la carte', temps: 'Les temps à connaître', conseils: 'Conseils',
+    dossier: '', locale: 'fr_FR', ranked: 'En ranked', resume: 'Résumé de la carte', temps: 'Les temps à connaître', retour: 'réapparition :', conseils: 'Conseils',
     titre: nom => `${nom} : carte HotS, objectif et conseils - Eowea`,
     titreCourt: nom => `${nom} : objectif, minimap et conseils`,
     description: nom => `${nom} dans Heroes of the Storm : l'objectif expliqué, la minimap avec ses points d'intérêt et des conseils.`
   },
   en: {
-    dossier: 'en/', locale: 'en_US', ranked: 'In ranked', resume: 'Map Summary', temps: 'Timings to know', conseils: 'Tips',
+    dossier: 'en/', locale: 'en_US', ranked: 'In ranked', resume: 'Map Summary', temps: 'Timings to know', retour: 'respawn:', conseils: 'Tips',
     titre: nom => `${nom}: HotS map, objective and tips - Eowea`,
     titreCourt: nom => `${nom}: objective, minimap and tips`,
     description: nom => `${nom} in Heroes of the Storm: the objective explained, the minimap with its points of interest and tips.`,
@@ -35,11 +35,12 @@ const dans = (v, l) => (v && typeof v === 'object' ? v[l] || v.fr : v) || '';
 // La bannière est celle de la vraie fiche (renderBgDetail, maps.js) : elle ne bouge pas quand
 // maps.js prend la suite. Le reste n'apparaît que si la page tarde vraiment (site.css).
 function contenu(b, l) {
+  const L = LANGUES[l];
   const temps = [
-    ...(b.temps?.debut || []).filter(r => r.time).map(r => [r.time, [dans(r.name, l), dans(r.note, l).replace(/:\n/g, ': ').replace(/\n/g, ', ')].filter(Boolean).join(' - ')]),
+    ...(b.temps?.debut || []).filter(r => r.time).map(r => [r.time, [dans(r.name, l), dans(r.note, l).replace(/\n/g, ', '), dans(r.respawn, l) && `${L.retour} ${dans(r.respawn, l).replace(/\n/g, ', ')}`].filter(Boolean).join(' - ')]),
     ...(b.temps?.objectif || []).filter(e => dans(e.value, l)).map(e => [dans(e.value, l), dans(e.text, l)])
   ].map(([t, texte]) => `<li><b>${esc(t)}</b> ${esc(texte)}</li>`).join('');
-  const { teinte = 250, y = 22 } = bgHabillage(b), L = LANGUES[l];
+  const { teinte = 250, y = 22 } = bgHabillage(b);
   return `<div class="fiche est-statique" style="--teinte:${teinte};--y:${y}%"><div class="fiche-art" aria-hidden="true">${bgImage(b, 'art')}</div>`
     + `<div class="bloc"><section class="banniere">${bgTeteDe(b, dans(b.name, l), dans(b.headline, l), L.ranked)}</section>`
     + `<div class="carte attente"><h3>${L.resume}</h3><p>${esc(dans(b.objectives, l))}</p>`

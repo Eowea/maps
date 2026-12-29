@@ -14,6 +14,7 @@ const BG_DICT = {
   temps: { fr: "Les temps à connaître", en: "Timings to know" },
   tempsDebut: { fr: "Début de partie", en: "Early game" },
   tempsObjectif: { fr: "L'objectif, étape par étape", en: "The objective, step by step" },
+  tempsRetour: { fr: "Temps de réapparition", en: "Respawn time" },
   tips: { fr: "Conseils", en: "Tips" },
   guideVideos: { fr: "Vidéos guide", en: "Guide Videos" },
   minimap: { fr: "Minimap", en: "Minimap" },
@@ -568,16 +569,25 @@ function bgPointsListHtml(b) {
 
 /* « Les temps à connaître », en tête de fiche : à gauche ce qui apparaît en début de partie, à
    droite l'objectif étape par étape. Saisis dans l'onglet « Temps » de l'admin (b.temps). Une
-   ligne sans temps ni valeur est ignorée, et la carte disparaît s'il n'y a rien à montrer. */
+   ligne sans temps ni valeur est ignorée, et la carte disparaît s'il n'y a rien à montrer.
+   La flèche en boucle remplace « réapparaît après » : à gauche devant le délai d'un camp, à
+   droite sur l'étape qui ramène l'objectif (respawn). */
 function bgTempsHtml(b) {
   const debut = (b.temps?.debut || []).filter(r => r.time);
   const etapes = (b.temps?.objectif || []).filter(e => bgLoc(e.value));
   if (!debut.length && !etapes.length) return '';
-  const reperes = debut.map(r => `<li class="repere" data-type="${bgHotspotTypeKey(r.type)}"><span class="point-badge" aria-hidden="true">${bgHotspotType(r.type).icon}</span>
-      <b>${bgEsc(r.time)}</b><strong>${bgEsc(bgLoc(r.name))}</strong>${bgLoc(r.note).split('\n').filter(Boolean).map(l => `<small>${bgEsc(l)}</small>`).join('')}</li>`).join('');
-  return `<article class="carte carte-temps"><h3 class="carte-titre">${bgT('temps')}</h3><div class="temps">
+  const lignes = t => bgLoc(t).split('\n').map(l => l.trim()).filter(Boolean);
+  const boucle = `<svg class="boucle" role="img" aria-label="${bgT('tempsRetour')}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.5-5.8"/><path d="M20.5 2.5v5h-5"/></svg>`;
+  const retour = l => { const [, nom, delai] = l.match(/^(.*?)\s*(\S+)$/); return `<li><span>${bgEsc(nom)}</span>${boucle}<b>${bgEsc(delai)}</b></li>`; };
+  const reperes = debut.map(r => `<li class="repere" data-type="${bgHotspotTypeKey(r.type)}">
+      <div class="repere-heure"><span class="point-badge" aria-hidden="true">${bgHotspotType(r.type).icon}</span><b>${bgEsc(r.time)}</b></div>
+      <strong>${bgEsc(bgLoc(r.name))}</strong>${lignes(r.note).map(l => `<small>${bgEsc(l)}</small>`).join('')}
+      ${lignes(r.respawn).length ? `<ul class="retours">${lignes(r.respawn).map(retour).join('')}</ul>` : ''}</li>`).join('');
+  const legende = [...debut, ...etapes].some(x => x.respawn === true || (x.respawn && bgLoc(x.respawn)))
+    ? `<span class="temps-legende">${boucle.replace(/role="img" aria-label="[^"]*"/, 'aria-hidden="true"')}${bgT('tempsRetour')}</span>` : '';
+  return `<article class="carte carte-temps"><h3 class="carte-titre">${bgT('temps')}${legende}</h3><div class="temps">
       ${debut.length ? `<div><h4>${bgT('tempsDebut')}</h4><ul class="temps-debut">${reperes}</ul></div>` : ''}
-      ${etapes.length ? `<div><h4>${bgT('tempsObjectif')}</h4><ol class="temps-etapes">${etapes.map(e => `<li><b>${bgEsc(bgLoc(e.value))}</b><span>${bgEsc(bgLoc(e.text))}</span></li>`).join('')}</ol></div>` : ''}
+      ${etapes.length ? `<div><h4>${bgT('tempsObjectif')}</h4><ol class="temps-etapes">${etapes.map(e => `<li${e.respawn ? ' class="est-retour"' : ''}><b>${e.respawn ? boucle : ''}${bgEsc(bgLoc(e.value))}</b><span>${bgEsc(bgLoc(e.text))}</span></li>`).join('')}</ol></div>` : ''}
     </div></article>`;
 }
 

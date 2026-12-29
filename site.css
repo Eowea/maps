@@ -157,33 +157,48 @@ body:has(.est-accueil) .retour { display: none; }
 .fleche-carte > span { position: absolute; inset: auto 0 12px; font-size: 13px; font-weight: 700; line-height: 1.15; text-align: center; color: #a9cbff; opacity: 0; }
 .fleche-carte:is(:hover, :focus-visible) > span { opacity: 1; }
 
-/* ── Les temps à connaître ── */
+/* ── Les temps à connaître ──
+   Les deux moitiés suivent les mêmes rangées : la ligne du temps (ou les flèches), puis le texte. */
 .carte-temps { margin-bottom: 20px; container-type: inline-size; }
+.carte-temps .carte-titre .temps-legende { display: inline-flex; align-items: center; gap: 7px; margin-left: auto; font-size: 14px; font-weight: 400; color: var(--doux); }
+.boucle { flex: none; width: 14px; height: 14px; color: #a99bff; }
 .temps { display: flex; margin: -20px -24px -22px; }
-.temps > div { flex: 1 1 0; min-width: 0; padding: 16px 24px 18px; }
-.temps > div + div { flex-grow: 1.3; border-left: 1px solid var(--cadre); }
-.temps h4 { margin-bottom: 12px; font-size: 15px; color: var(--doux); }
-.temps ol { list-style: none; padding: 0; }
-.temps b { font-size: 21px; line-height: 1.25; color: #fff; white-space: nowrap; }
-.temps :is(small, li > span:not(.point-badge)) { display: block; font-size: 14px; line-height: 1.4; color: var(--doux); }
-.temps-debut { position: relative; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 14px; }
-.temps-debut::before { content: ''; position: absolute; left: 0; right: 0; top: 12px; height: 3px; border-radius: 2px; background: linear-gradient(90deg, #6f55d8 80%, transparent); }
-.repere { position: relative; }
-.repere .point-badge { margin-bottom: 8px; }
-.repere strong { margin-left: 7px; font-size: 15px; color: #a9cbff; }
-.temps-etapes { display: flex; }
-.temps-etapes li { position: relative; flex: 1; padding: 0 10px 0 20px; }
-.temps-etapes li:first-child { padding-left: 0; }
-.temps-etapes li + li::before { content: ''; position: absolute; left: 4px; top: 6px; width: 7px; height: 15px; background: #8c80dc; clip-path: var(--chevron); }
-.temps-etapes span { margin-top: 3px; }
-/* À l'étroit, le nom passe sous l'heure ; encore plus étroit, l'objectif passe dessous. */
+.temps > div { flex: 1 1 0; min-width: 0; padding: 14px 24px 18px; }
+.temps > div + div { flex-grow: 1.5; border-left: 1px solid var(--cadre); }
+.temps h4 { margin-bottom: 10px; font-size: 15px; color: var(--doux); }
+.temps :is(ul, ol) { list-style: none; padding: 0; margin: 0; }
+.temps b { color: #fff; white-space: nowrap; }
+.temps small, .temps-etapes span { display: block; font-size: 14px; line-height: 1.4; color: var(--doux); text-wrap: balance; }
+
+.temps-debut { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; }
+.repere-heure { display: flex; align-items: center; gap: 8px; height: 34px; margin-bottom: 8px; }
+.repere-heure b { font-size: 21px; }
+.repere-heure::after { content: ''; flex: 1; height: 3px; margin-right: 8px; border-radius: 2px; background: #6f55d8; }
+.repere:last-child .repere-heure::after { margin: 0; background: linear-gradient(90deg, #6f55d8, transparent); }
+.repere > :not(.repere-heure) { margin-right: 14px; }
+.repere strong { display: block; font-size: 15px; line-height: 1.4; color: #a9cbff; }
+.retours { display: grid; grid-template-columns: auto auto 1fr; column-gap: 6px; font-size: 14px; line-height: 1.4; color: var(--doux); }
+.retours li { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; align-items: center; }
+.retours li:has(span:empty) { display: flex; gap: 6px; }
+.retours span:empty { display: none; }
+
+.temps-etapes { display: flex; gap: 2px; }
+.temps-etapes li { flex: 1 1 0; min-width: 0; }
+.temps-etapes .est-retour { flex-grow: 1.22; }
+.temps-etapes b { --p: 11px; display: flex; align-items: center; gap: 6px; height: 34px; margin: 0 -8px 8px 0; padding: 0 12px 0 22px; font-size: 19px; background: #35297e; clip-path: polygon(0 0, calc(100% - var(--p)) 0, 100% 50%, calc(100% - var(--p)) 100%, 0 100%, var(--p) 50%); }
+.temps-etapes li:first-child b { padding-left: 12px; clip-path: polygon(0 0, calc(100% - var(--p)) 0, 100% 50%, calc(100% - var(--p)) 100%, 0 100%); }
+.temps-etapes li:last-child b { margin-right: 0; }
+.temps-etapes .est-retour b { background: #5540b4; }
+.temps-etapes .boucle { width: 16px; height: 16px; color: #d6ceff; }
+.temps-etapes span { padding: 0 8px 0 22px; }
+.temps-etapes li:first-child span { padding-left: 12px; }
+/* À l'étroit, tout se resserre ; encore plus étroit, l'objectif passe dessous. */
 @container (max-width: 1240px) {
-  .repere strong { display: block; margin: 0; }
-  .temps > div { padding-inline: 20px 8px; }
-  .temps-debut { gap: 10px; }
-  .temps .temps-debut li small { font-size: 13px; text-wrap: balance; }
-  .temps b { font-size: 19px; }
-  .temps-etapes li { padding: 0 6px 0 17px; }
+  .temps > div { padding-inline: 20px 10px; }
+  .temps-debut small, .retours { font-size: 13px; }
+  .repere-heure b { font-size: 19px; }
+  .temps-etapes b { gap: 4px; padding: 0 9px 0 17px; font-size: 17px; }
+  .temps-etapes span { padding: 0 4px 0 17px; }
 }
 @container (max-width: 940px) {
   .temps { flex-direction: column; }
