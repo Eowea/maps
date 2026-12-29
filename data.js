@@ -6588,7 +6588,7 @@ const BATTLEGROUNDS = [
           "en": "Boss Camp — Grave Golem, top right"
         },
         "description": {
-          "fr": "Deux camps sur cette carte. Écrasement toutes les 10 secondes, racines toutes les 15. Immunisés contre la corruption. Disponibles à 5:00, ils réapparaissent 5:00 après.",
+          "fr": "Deux camps sur cette carte. Écrasement toutes les 10 secondes, root toutes les 15. Immunisés contre la corruption. Disponibles à 5:00, ils réapparaissent 5:00 après.",
           "en": "Two camps on this map. Mega Smash every 10 seconds, Binding Roots every 15. Immune to Bribe. Available at 5:00, back 5:00 after."
         },
         "image": "assets/maps/val-maudit/points/11.jpg"
@@ -6603,7 +6603,7 @@ const BATTLEGROUNDS = [
           "en": "Boss Camp — Grave Golem, bottom left"
         },
         "description": {
-          "fr": "Deux camps sur cette carte. Écrasement toutes les 10 secondes, racines toutes les 15. Immunisés contre la corruption. Disponibles à 5:00, ils réapparaissent 5:00 après.",
+          "fr": "Deux camps sur cette carte. Écrasement toutes les 10 secondes, root toutes les 15. Immunisés contre la corruption. Disponibles à 5:00, ils réapparaissent 5:00 après.",
           "en": "Two camps on this map. Mega Smash every 10 seconds, Binding Roots every 15. Immune to Bribe. Available at 5:00, back 5:00 after."
         },
         "image": "assets/maps/val-maudit/points/12.jpg"
