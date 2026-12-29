@@ -631,6 +631,29 @@ function renderBgDetail() {
       ${videos ? cadre('', bgT('guideVideos'), videos) : ''}
     </div>${bgFlechesHtml(b)}</div>`;
   bindBgCarousel();
+  bgPrechargerPoints(b);
+}
+
+// Les captures des points, demandées dès l'ouverture de la carte pour que l'infobulle les
+// affiche sans attente au survol. Quatre à la fois, une fois la page chargée : elles passent
+// après l'illustration et la minimap. On garde les images : le navigateur les oublierait sinon.
+let bgPrechargees = { id: '', images: [] };
+function bgPrechargerPoints(b) {
+  if (bgPrechargees.id === b.id || (navigator.connection && navigator.connection.saveData)) return;
+  const lot = bgPrechargees = { id: b.id, images: [] };
+  const file = [...new Set(bgHotspotsOf(b).map(h => h.image).filter(Boolean))];
+  const suivante = () => {
+    // Une autre carte a été ouverte entre-temps : les siennes d'abord.
+    if (bgPrechargees !== lot || !file.length) return;
+    const image = new Image();
+    image.fetchPriority = 'low';
+    image.onload = image.onerror = suivante;
+    image.src = file.shift();
+    lot.images.push(image);
+  };
+  const lancer = () => { for (let i = 0; i < 4; i++) suivante(); };
+  if (document.readyState === 'complete') lancer();
+  else window.addEventListener('load', lancer, { once: true });
 }
 
 // Les flèches du jeu, sur les bords : carte précédente et suivante, par ordre alphabétique.
