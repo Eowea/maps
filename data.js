@@ -2367,12 +2367,12 @@ const BATTLEGROUNDS = [
       "objectif": [
         {
           "value": {
-            "fr": "50 s",
-            "en": "50s"
+            "fr": "+2 %",
+            "en": "+2%"
           },
           "text": {
-            "fr": "pour capturer le point",
-            "en": "to capture the point"
+            "fr": "par seconde sur le point, 50 s en tout",
+            "en": "per second on the point, 50s in total"
           }
         },
         {
@@ -2383,6 +2383,16 @@ const BATTLEGROUNDS = [
           "text": {
             "fr": "sans personne dessus et la capture se met en pause",
             "en": "with nobody on it and the capture pauses"
+          }
+        },
+        {
+          "value": {
+            "fr": "100 %",
+            "en": "100%"
+          },
+          "text": {
+            "fr": "et le méca est à ton équipe",
+            "en": "and the mech is yours"
           }
         },
         {
