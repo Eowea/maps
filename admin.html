@@ -658,7 +658,7 @@ let dirtyMapSections = {}; // nom de la carte -> Set des sections touchées (Inf
 let dirtyMapFields = {};   // nom de la carte -> champs/actions précis touchés
 let dirtyMapImages = {};   // nom de la carte -> Set des images changées
 let dirtyConfigTouched = false;
-const TAB_LABELS = { infos: 'Informations', points: 'Points d\'intérêt', tips: 'Conseils', videos: 'Vidéos guide' };
+const TAB_LABELS = { infos: 'Informations', points: 'Points d\'intérêt', temps: 'Temps', tips: 'Conseils', videos: 'Vidéos guide' };
 
 /* Types de points posés sur la minimap. Doit rester aligné sur BG_HOTSPOT_TYPES
    dans maps.js : c'est ce fichier-là qui les affiche sur le site. */
@@ -1117,6 +1117,9 @@ function normalizeLoadedData(){
     bg.headline = bg.headline || {fr:'',en:''};
     bg.objectives = bg.objectives || {fr:'',en:''};
     if (!Array.isArray(bg.tips)) bg.tips = [];
+    bg.temps = bg.temps || {};
+    if (!Array.isArray(bg.temps.debut)) bg.temps.debut = [];
+    if (!Array.isArray(bg.temps.objectif)) bg.temps.objectif = [];
     if (!Array.isArray(bg.guideVideos)) bg.guideVideos = [];
 
     if (!Array.isArray(bg.hotspots)) bg.hotspots = [];
@@ -1483,6 +1486,7 @@ function addBattleground(){
     minimapImage: '',
     headline: { fr:'', en:'' },
     objectives: { fr:'', en:'' },
+    temps: { debut: [], objectif: [] },
     tips: [],
     hotspots: [],
     guideVideos: [],
@@ -1550,6 +1554,7 @@ function renderMapPanel(){
     <div class="tabs">
       ${onglet('infos', 'Informations', 0)}
       ${onglet('points', 'Points d\'intérêt', (bg.hotspots||[]).length)}
+      ${onglet('temps', 'Temps', bg.temps.debut.length + bg.temps.objectif.length)}
       ${onglet('tips', 'Conseils', (bg.tips||[]).length)}
       ${onglet('videos', 'Vidéos guide', (bg.guideVideos||[]).length)}
     </div>
@@ -1557,6 +1562,7 @@ function renderMapPanel(){
   `;
   const body = document.getElementById('tabBody');
   if (currentTab === 'infos') body.innerHTML = renderInfosTab(bg);
+  if (currentTab === 'temps') body.innerHTML = renderTempsTab(bg);
   if (currentTab === 'tips') body.innerHTML = renderTipsTab(bg);
   if (currentTab === 'points') body.innerHTML = renderHotspotsTab(bg);
   if (currentTab === 'videos') body.innerHTML = renderVideosTab(bg);
@@ -1606,9 +1612,66 @@ function renderInfosTab(bg){
         <div class="field"><label>Résumé (FR)</label><textarea oninput="setNested(BATTLEGROUNDS[${i}],'objectives.fr',this.value)">${escapeHtml(bg.objectives?.fr)}</textarea></div>
         <div class="field"><label>Résumé (EN)</label><textarea oninput="setNested(BATTLEGROUNDS[${i}],'objectives.en',this.value)">${escapeHtml(bg.objectives?.en)}</textarea></div>
       </div>
-      <small class="help" style="margin-top:-8px;">Contenu de la carte « Résumé de la carte » sur la fiche. Le déroulé et les chiffres — ce qui n'a pas de place sur la minimap.</small>
+      <small class="help" style="margin-top:-8px;">Contenu de la carte « Résumé de la carte » sur la fiche. Ce qu'il faut faire et comment ça se passe ; les temps se saisissent dans l'onglet « Temps ».</small>
     </div>
   `;
+}
+
+/* ---------- Onglet Temps ----------
+   La carte « Les temps à connaître », en haut de la fiche : le début de partie à gauche,
+   l'objectif étape par étape à droite. */
+function renderTempsTab(bg){
+  const i = currentMapIndex;
+  const champ = (liste, k, cle, libelle, valeur, zone) => {
+    const saisie = `oninput="setNested(BATTLEGROUNDS[${i}].temps.${liste}[${k}],'${cle}',this.value)"`;
+    return `<div class="field"><label>${libelle}</label>${zone
+      ? `<textarea ${saisie}>${escapeHtml(valeur)}</textarea>`
+      : `<input value="${escapeHtml(valeur)}" ${saisie} />`}</div>`;
+  };
+  const bloc = (liste, k, contenu) => `
+    <div class="subitem" data-drag-item data-drag-list="${liste === 'debut' ? 'tempsDebut' : 'tempsObjectif'}" data-drag-index="${k}" style="padding-left:34px;">
+      <span class="drag-handle" title="Glisser pour réordonner" style="position:absolute;left:8px;top:12px;">⠿</span>
+      <button class="ghost remove-btn" onclick="removeTemps('${liste}',${k})">✕</button>
+      ${contenu}
+    </div>`;
+  const debut = bg.temps.debut.map((r, k) => bloc('debut', k, `
+      <div class="row">
+        ${champ('debut', k, 'time', 'Heure de jeu', r.time)}
+        <div class="field"><label>Type (couleur et symbole)</label>
+          <select onchange="setNested(BATTLEGROUNDS[${i}].temps.debut[${k}],'type',this.value)">
+            ${Object.keys(HOTSPOT_TYPES).map(t => `<option value="${t}"${hotspotTypeKey(r.type) === t ? ' selected' : ''}>${escapeHtml(HOTSPOT_TYPES[t].label)}</option>`).join('')}
+          </select></div>
+      </div>
+      <div class="row">${champ('debut', k, 'name.fr', 'Nom (FR)', r.name?.fr)}${champ('debut', k, 'name.en', 'Nom (EN)', r.name?.en)}</div>
+      <div class="row">${champ('debut', k, 'note.fr', 'Précisions (FR), une par ligne', r.note?.fr, true)}${champ('debut', k, 'note.en', 'Précisions (EN), une par ligne', r.note?.en, true)}</div>`)).join('');
+  const objectif = bg.temps.objectif.map((e, k) => bloc('objectif', k, `
+      <div class="row">${champ('objectif', k, 'value.fr', 'Chiffre (FR)', e.value?.fr)}${champ('objectif', k, 'value.en', 'Chiffre (EN)', e.value?.en)}</div>
+      <div class="row">${champ('objectif', k, 'text.fr', 'Explication (FR)', e.text?.fr)}${champ('objectif', k, 'text.en', 'Explication (EN)', e.text?.en)}</div>`)).join('');
+  const vide = '<p style="color:var(--text-dim);font-size:13px;">Rien pour le moment.</p>';
+  return `
+    <div class="card">
+      <h3>Début de partie</h3>
+      <small class="help" style="margin-top:-4px;margin-bottom:10px;">Partie gauche de la carte « Les temps à connaître ». Trois repères au plus, dans l'ordre du jeu. Exemple : 3:00, « Premier tribut ».</small>
+      ${debut || vide}
+      <button class="list-add-btn" onclick="addTemps('debut')">+ Ajouter un repère</button>
+    </div>
+    <div class="card">
+      <h3>L'objectif, étape par étape</h3>
+      <small class="help" style="margin-top:-4px;margin-bottom:10px;">Partie droite. Cinq étapes au plus. Exemple : « 70 s », puis « de malédiction ».</small>
+      ${objectif || vide}
+      <button class="list-add-btn" onclick="addTemps('objectif')">+ Ajouter une étape</button>
+    </div>
+  `;
+}
+function addTemps(liste){
+  BATTLEGROUNDS[currentMapIndex].temps[liste].push(liste === 'debut'
+    ? { time:'', type:'objectif', name:{fr:'',en:''}, note:{fr:'',en:''} }
+    : { value:{fr:'',en:''}, text:{fr:'',en:''} });
+  markDirty(); renderMapPanel();
+}
+function removeTemps(liste, k){
+  BATTLEGROUNDS[currentMapIndex].temps[liste].splice(k,1);
+  markDirty(); renderMapPanel();
 }
 
 /* ---------- Onglet Conseils ---------- */
@@ -2236,7 +2299,7 @@ let dragState = null; // { listType, fromIndex, itemEl }
 
 // Les points d'intérêt n'y figurent pas : leur ordre dans la liste n'a pas de sens,
 // c'est leur position sur la carte qui les situe.
-const LISTES_CARTE = { tips: 'tips', videos: 'guideVideos' };
+const LISTES_CARTE = { tips: 'tips', videos: 'guideVideos', tempsDebut: 'temps.debut', tempsObjectif: 'temps.objectif' };
 
 function reorderList(listType, from, to){
   if (listType === 'navLinks'){
@@ -2250,7 +2313,7 @@ function reorderList(listType, from, to){
   const cle = LISTES_CARTE[listType];
   const bg = BATTLEGROUNDS[currentMapIndex];
   if (!cle || !bg) return;
-  const arr = bg[cle];
+  const arr = cle.split('.').reduce((o, c) => o[c], bg);
   const [moved] = arr.splice(from, 1);
   arr.splice(to, 0, moved);
   markDirty();

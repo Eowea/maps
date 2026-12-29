@@ -222,8 +222,78 @@ const BATTLEGROUNDS = [
       "en": "Two lanes above ground, a permanently open mine below. The first team to gather 55 Cursed Skulls down there triggers the Grave Golems."
     },
     "objectives": {
-      "fr": "À 3:00, l'armée de morts-vivants se lève dans la mine, qui reste ouverte jusqu'à la fin de la partie. Huit groupes de mineurs et un golem sépulcral y lâchent 110 crânes maudits en tout : chaque mineur en donne 2, et le golem souterrain 8 par tranche de 25 % de vie perdue, plus 6 à sa mort — 38 à lui seul. La première équipe à en ramasser 55 met fin à la phase. Les deux camps reçoivent alors leur propre golem sépulcral, qui part pousser une voie : chaque crâne récolté lui ajoute 7 % de puissance. L'armée réapparaît 2:00 après la mort des golems.",
-      "en": "At 3:00 the Undead Army rises inside the mine, which then stays open for the rest of the game. Eight groups of miners and one Grave Golem drop 110 Cursed Skulls in total: each miner gives 2, and the underground Golem gives 8 for every 25% of health it loses, plus 6 on death — 38 on its own. The first team to gather 55 ends the phase. Both sides then get their own Grave Golem, which walks down a lane to push: every skull collected adds 7% to its power. The Army returns 2:00 after the Golems die."
+      "fr": "Une armée de morts-vivants se lève dans la mine : huit groupes de mineurs et un golem sépulcral y lâchent des crânes maudits. La première équipe à en ramasser assez met fin à la phase. Les deux camps reçoivent alors leur propre golem sépulcral, qui part pousser une voie : plus tu as de crânes, plus le tien est fort.",
+      "en": "An Undead Army rises inside the mine: eight groups of miners and one Grave Golem drop Cursed Skulls. The first team to gather enough ends the phase. Both sides then get their own Grave Golem, which walks down a lane to push: the more skulls you hold, the stronger yours is."
+    },
+    "temps": {
+      "debut": [
+        {
+          "time": "0:30",
+          "type": "camp",
+          "name": {
+            "fr": "Camps",
+            "en": "Camps"
+          },
+          "note": {
+            "fr": "Sapeurs : retour en 2:30\nSiège : retour en 3:00",
+            "en": "Sappers: back in 2:30\nSiege: back in 3:00"
+          }
+        },
+        {
+          "time": "3:00",
+          "type": "objectif",
+          "name": {
+            "fr": "La mine s'ouvre",
+            "en": "The mine opens"
+          },
+          "note": {
+            "fr": "Et le reste toute la partie",
+            "en": "And stays open all game"
+          }
+        }
+      ],
+      "objectif": [
+        {
+          "value": {
+            "fr": "55 crânes",
+            "en": "55 skulls"
+          },
+          "text": {
+            "fr": "sur 110 : la phase se termine",
+            "en": "out of 110: the phase ends"
+          }
+        },
+        {
+          "value": {
+            "fr": "30 s",
+            "en": "30s"
+          },
+          "text": {
+            "fr": "environ, avant l'arrivée des golems",
+            "en": "or so before the Golems arrive"
+          }
+        },
+        {
+          "value": {
+            "fr": "+7 %",
+            "en": "+7%"
+          },
+          "text": {
+            "fr": "de puissance par crâne pour ton golem",
+            "en": "power per skull for your Golem"
+          }
+        },
+        {
+          "value": {
+            "fr": "2:00",
+            "en": "2:00"
+          },
+          "text": {
+            "fr": "après la mort des golems, l'armée revient",
+            "en": "after the Golems die, the Army returns"
+          }
+        }
+      ]
     },
     "tips": [
       {
@@ -771,8 +841,90 @@ const BATTLEGROUNDS = [
       "en": "Two Prison Camps to take and hold: each one releases a Cavalry that charges down the lanes. The Cores are replaced by Generals."
     },
     "objectives": {
-      "fr": "Premier objectif à 3:00, puis toutes les 1:50 à 2:30, deux secondes de moins par minute de jeu écoulée. Chaque équipe libère la cavalerie enfermée dans le camp adverse : trois secondes d'incantation pour lancer la capture, puis un décompte de 25 secondes — 10 de plus à chaque phase, jusqu'à 55. La première équipe à le terminer l'emporte. Les camps se reprennent, héros comme serviteurs peuvent les retourner. La cavalerie libérée descend les trois voies et donne 30 % de vitesse et 10 % de dégâts aux héros alliés proches.",
-      "en": "First objective at 3:00, then every 1:50 to 2:30, two seconds shorter per minute of game time elapsed. Each team frees the Cavalry held in the enemy camp: a three-second channel starts the capture, then a 25-second countdown — 10 more each phase, up to 55. The first team to finish it wins. Camps can be retaken, by Heroes and Minions alike. The freed Cavalry marches down all three lanes and grants nearby allied Heroes 30% Movement Speed and 10% more damage."
+      "fr": "Chaque équipe libère la cavalerie enfermée dans le camp adverse : une incantation lance la capture, puis un décompte démarre. La première équipe à le terminer l'emporte. Les camps se reprennent, héros comme serviteurs peuvent les retourner. La cavalerie libérée descend les trois voies et renforce les héros alliés proches.",
+      "en": "Each team frees the Cavalry held in the enemy camp: a channel starts the capture, then a countdown begins. The first team to finish it wins. Camps can be retaken, by Heroes and Minions alike. The freed Cavalry marches down all three lanes and empowers nearby allied Heroes."
+    },
+    "temps": {
+      "debut": [
+        {
+          "time": "0:30",
+          "type": "camp",
+          "name": {
+            "fr": "Camps",
+            "en": "Camps"
+          },
+          "note": {
+            "fr": "Siège : retour en 1:30",
+            "en": "Siege: back in 1:30"
+          }
+        },
+        {
+          "time": "3:00",
+          "type": "objectif",
+          "name": {
+            "fr": "Premier objectif",
+            "en": "First objective"
+          },
+          "note": {
+            "fr": "Un camp par équipe",
+            "en": "One camp per team"
+          }
+        },
+        {
+          "time": "5:00",
+          "type": "camp",
+          "name": {
+            "fr": "Boss",
+            "en": "Boss"
+          },
+          "note": {
+            "fr": "Retour en 5:00",
+            "en": "Back in 5:00"
+          }
+        }
+      ],
+      "objectif": [
+        {
+          "value": {
+            "fr": "3 s",
+            "en": "3s"
+          },
+          "text": {
+            "fr": "pour lancer la capture",
+            "en": "to start the capture"
+          }
+        },
+        {
+          "value": {
+            "fr": "25 s",
+            "en": "25s"
+          },
+          "text": {
+            "fr": "de décompte, 10 de plus par phase, 55 au plus",
+            "en": "countdown, 10 more each phase, up to 55"
+          }
+        },
+        {
+          "value": {
+            "fr": "+30 %",
+            "en": "+30%"
+          },
+          "text": {
+            "fr": "de vitesse et 10 % de dégâts en plus près de la cavalerie",
+            "en": "Movement Speed and 10% more damage near the Cavalry"
+          }
+        },
+        {
+          "value": {
+            "fr": "1:50–2:30",
+            "en": "1:50–2:30"
+          },
+          "text": {
+            "fr": "avant l'objectif suivant, 2 s de moins par minute de jeu",
+            "en": "before the next objective, 2s less per minute of game time"
+          }
+        }
+      ]
     },
     "tips": [
       {
@@ -1263,8 +1415,88 @@ const BATTLEGROUNDS = [
       "en": "Queen Nightshade grows Seeds guarded by Shamblers. Gather three and a Garden Terror burrows to every lane."
     },
     "objectives": {
-      "fr": "Premier objectif à 2:30. La reine Belladone fait pousser une graine, gardée par des traîne-racines qu'il faut abattre ; ramasser la graine demande six secondes d'incantation. Trois graines réunies font surgir une terreur de jardin sur chaque voie. Chacune plante une prolifération qui neutralise les structures ennemies tant qu'elle vit : elle perd 10 % de sa vie maximale par seconde, soit dix secondes au plus. Les graines suivantes arrivent 0:50 à 1:20 après une récolte, ou 1:30 à 2:00 après la mort des terreurs.",
-      "en": "First objective at 2:30. Queen Nightshade grows a Seed, guarded by Shamblers that have to be cleared; picking the Seed up takes a six-second channel. Three Seeds bring out a Garden Terror in every lane. Each plants an Overgrowth that disables enemy Structures for as long as it lives: it loses 10% of its maximum Health per second, so ten seconds at most. The next Seeds arrive 0:50 to 1:20 after a pickup, or 1:30 to 2:00 after the Terrors die."
+      "fr": "La reine Belladone fait pousser une graine, gardée par des traîne-racines qu'il faut abattre avant de la ramasser. Trois graines réunies font surgir une terreur de jardin sur chaque voie. Chacune plante une prolifération qui neutralise les structures ennemies tant qu'elle vit.",
+      "en": "Queen Nightshade grows a Seed, guarded by Shamblers that have to be cleared before you pick it up. Three Seeds bring out a Garden Terror in every lane. Each plants an Overgrowth that disables enemy Structures for as long as it lives."
+    },
+    "temps": {
+      "debut": [
+        {
+          "time": "0:30",
+          "type": "camp",
+          "name": {
+            "fr": "Camps",
+            "en": "Camps"
+          },
+          "note": {
+            "fr": "Siège : retour en 3:00\nBruisers : retour en 4:00",
+            "en": "Siege: back in 3:00\nBruisers: back in 4:00"
+          }
+        },
+        {
+          "time": "2:30",
+          "type": "objectif",
+          "name": {
+            "fr": "Première graine",
+            "en": "First Seed"
+          },
+          "note": {
+            "fr": "Gardée par des traîne-racines",
+            "en": "Guarded by Shamblers"
+          }
+        }
+      ],
+      "objectif": [
+        {
+          "value": {
+            "fr": "6 s",
+            "en": "6s"
+          },
+          "text": {
+            "fr": "pour ramasser une graine",
+            "en": "to pick up a Seed"
+          }
+        },
+        {
+          "value": {
+            "fr": "0:50–1:20",
+            "en": "0:50–1:20"
+          },
+          "text": {
+            "fr": "avant la graine suivante",
+            "en": "before the next Seed"
+          }
+        },
+        {
+          "value": {
+            "fr": "3 graines",
+            "en": "3 Seeds"
+          },
+          "text": {
+            "fr": "et les terreurs de jardin surgissent",
+            "en": "and the Garden Terrors come out"
+          }
+        },
+        {
+          "value": {
+            "fr": "10 s",
+            "en": "10s"
+          },
+          "text": {
+            "fr": "au plus de structures neutralisées",
+            "en": "at most of disabled Structures"
+          }
+        },
+        {
+          "value": {
+            "fr": "1:30–2:00",
+            "en": "1:30–2:00"
+          },
+          "text": {
+            "fr": "après la mort des terreurs, nouvelle graine",
+            "en": "after the Terrors die, a new Seed"
+          }
+        }
+      ]
     },
     "tips": [
       {
@@ -1691,8 +1923,78 @@ const BATTLEGROUNDS = [
       "en": "A single payload at the centre, contested by both teams. Escorted to its destination, it bombards the enemy forts."
     },
     "objectives": {
-      "fr": "Un convoi, et un seul, apparaît au centre à 3:00, puis trois minutes après chaque livraison. Il avance tant que des héros se tiennent à côté : un héros donne 50 % de vitesse, deux 60 %, trois 70 % — au-delà, rien de plus. Trois trajets possibles, de 16 à 36 secondes de parcours : chaque livraison fait évoluer le trajet de l'équipe qui l'a réussie. Arrivé à destination, le convoi tire 12 salves en 15 secondes, à 2 280 points de dégâts par tir sur les structures ; les idoles encaissent 20 % de moins. L'équipe victorieuse récupère des globes de régénération.",
-      "en": "One payload, and only one, spawns at the centre at 3:00, then three minutes after each delivery. It moves as long as Heroes stand beside it: one Hero gives 50% speed, two 60%, three 70% — beyond that, nothing more. Three possible routes, 16 to 36 seconds long: each delivery upgrades the route of the team that made it. On arrival the payload fires 12 shots over 15 seconds, 2,280 damage each against structures; Cores take 20% less. The winning team picks up Regeneration Globes."
+      "fr": "Un convoi, et un seul, apparaît au centre. Il avance tant que des héros se tiennent à côté : un héros donne 50 % de vitesse, deux 60 %, trois 70 % — au-delà, rien de plus. Trois trajets possibles : chaque livraison fait évoluer celui de l'équipe qui l'a réussie. Arrivé à destination, le convoi inflige 2 280 points de dégâts par tir aux structures ; les idoles encaissent 20 % de moins. L'équipe victorieuse récupère des globes de régénération.",
+      "en": "One payload, and only one, spawns at the centre. It moves as long as Heroes stand beside it: one Hero gives 50% speed, two 60%, three 70% — beyond that, nothing more. Three possible routes: each delivery upgrades the one of the team that made it. On arrival the payload deals 2,280 damage a shot to structures; Cores take 20% less. The winning team picks up Regeneration Globes."
+    },
+    "temps": {
+      "debut": [
+        {
+          "time": "0:30",
+          "type": "camp",
+          "name": {
+            "fr": "Camps",
+            "en": "Camps"
+          },
+          "note": {
+            "fr": "Fortification : retour en 2:30\nSamouraïs : retour en 2:30",
+            "en": "Fortification: back in 2:30\nSamurai: back in 2:30"
+          }
+        },
+        {
+          "time": "3:00",
+          "type": "objectif",
+          "name": {
+            "fr": "Convoi",
+            "en": "Payload"
+          },
+          "note": {
+            "fr": "Un seul pour les deux équipes",
+            "en": "Only one for both teams"
+          }
+        }
+      ],
+      "objectif": [
+        {
+          "value": {
+            "fr": "50 à 70 %",
+            "en": "50 to 70%"
+          },
+          "text": {
+            "fr": "de vitesse, selon le nombre de héros à côté",
+            "en": "speed, depending on how many Heroes escort it"
+          }
+        },
+        {
+          "value": {
+            "fr": "16 à 36 s",
+            "en": "16 to 36s"
+          },
+          "text": {
+            "fr": "de parcours, selon le trajet",
+            "en": "of travel, depending on the route"
+          }
+        },
+        {
+          "value": {
+            "fr": "12 salves",
+            "en": "12 shots"
+          },
+          "text": {
+            "fr": "en 15 s sur les structures",
+            "en": "over 15s at the structures"
+          }
+        },
+        {
+          "value": {
+            "fr": "3:00",
+            "en": "3:00"
+          },
+          "text": {
+            "fr": "après la livraison, nouveau convoi",
+            "en": "after the delivery, a new payload"
+          }
+        }
+      ]
     },
     "tips": [
       {
@@ -1984,8 +2286,78 @@ const BATTLEGROUNDS = [
       "en": "Control points that unlock a giant mech, the Triglav Protector, crewed by two players."
     },
     "objectives": {
-      "fr": "Un point de contrôle s'active à 3:00, puis toutes les trois minutes après la mort du méca, en alternant entre trois emplacements : milieu, haut, puis bas. La capture progresse de 2 % par seconde sur 45 secondes et se met en pause si le point est abandonné plus de douze secondes. L'équipe qui la termine reçoit le protecteur Triglav, un véhicule à deux places : un pilote, un artilleur. Occupées toutes les deux, ses dégâts bonus et la vitesse de recharge de ses compétences montent de 40 %. Le méca dure 50 secondes, plus 3 par minute de jeu écoulée.",
-      "en": "A control point activates at 3:00, then every three minutes after the mech dies, cycling through three locations: middle, top, then bottom. Capture builds at 2% per second over 45 seconds and pauses if the point is left for more than twelve seconds. The team that finishes it gets the Triglav Protector, a two-seat vehicle: one pilot, one gunner. With both seats filled, its bonus damage and cooldown speed rise by 40%. The mech lasts 50 seconds, plus 3 per minute of game time elapsed."
+      "fr": "Un point de contrôle s'active, en alternant entre trois emplacements : milieu, haut, puis bas. L'équipe qui le capture reçoit le protecteur Triglav, un véhicule à deux places : un pilote, un artilleur. Occupées toutes les deux, ses dégâts bonus et la vitesse de recharge de ses compétences montent de 40 %.",
+      "en": "A control point activates, cycling through three locations: middle, top, then bottom. The team that captures it gets the Triglav Protector, a two-seat vehicle: one pilot, one gunner. With both seats filled, its bonus damage and cooldown speed rise by 40%."
+    },
+    "temps": {
+      "debut": [
+        {
+          "time": "0:30",
+          "type": "camp",
+          "name": {
+            "fr": "Camps",
+            "en": "Camps"
+          },
+          "note": {
+            "fr": "Fortification : retour en 2:30\nSiège : retour en 3:00\nSoutien : retour en 3:00",
+            "en": "Fortification: back in 2:30\nSiege: back in 3:00\nSupport: back in 3:00"
+          }
+        },
+        {
+          "time": "3:00",
+          "type": "objectif",
+          "name": {
+            "fr": "Point de contrôle",
+            "en": "Control point"
+          },
+          "note": {
+            "fr": "Milieu, puis haut, puis bas",
+            "en": "Middle, then top, then bottom"
+          }
+        }
+      ],
+      "objectif": [
+        {
+          "value": {
+            "fr": "50 s",
+            "en": "50s"
+          },
+          "text": {
+            "fr": "pour capturer le point",
+            "en": "to capture the point"
+          }
+        },
+        {
+          "value": {
+            "fr": "12 s",
+            "en": "12s"
+          },
+          "text": {
+            "fr": "sans personne dessus et la capture se met en pause",
+            "en": "with nobody on it and the capture pauses"
+          }
+        },
+        {
+          "value": {
+            "fr": "50 s",
+            "en": "50s"
+          },
+          "text": {
+            "fr": "de méca, 3 s de plus par minute de jeu",
+            "en": "of mech, plus 3s per minute of game time"
+          }
+        },
+        {
+          "value": {
+            "fr": "3:00",
+            "en": "3:00"
+          },
+          "text": {
+            "fr": "après la mort du méca, point suivant",
+            "en": "after the mech dies, the next point"
+          }
+        }
+      ]
     },
     "tips": [
       {
@@ -2352,8 +2724,90 @@ const BATTLEGROUNDS = [
       "en": "The Cores cannot be touched: you win by activating Altars, and every Bell Tower you hold adds damage."
     },
     "objectives": {
-      "fr": "Les idoles ont 40 points de vie et ne peuvent pas être attaquées directement. On les entame par les autels, qui s'élèvent à partir de 3:00 : six secondes d'incantation pour en capturer un, puis 1 point de dégât à l'idole adverse quatre secondes plus tard — plus 1 par clocher que ton équipe contrôle. Les clochers sont les forts de la carte — un par voie et par équipe, devenus bastions vers 12:00 — : les détruire les fait passer chez toi. Tenir les six d'un coup déclenche un bombardement automatique.",
-      "en": "The Cores have 40 Health and cannot be attacked directly. You chip at them through the Altars, which rise from 3:00 onward: a six-second channel to capture one, then 1 damage to the enemy Core four seconds later — plus 1 for each Bell Tower your team controls. The Bell Towers are the map's Forts — one per lane for each team, upgraded to Keeps around 12:00 —: destroying them flips them to you. Holding all six at once triggers an automatic bombardment."
+      "fr": "Les idoles ne peuvent pas être attaquées directement : on les entame par les autels. Les clochers sont les forts de la carte — un par voie et par équipe, devenus bastions vers 12:00 — : les détruire les fait passer chez toi. Tenir les six d'un coup déclenche un bombardement automatique.",
+      "en": "The Cores cannot be attacked directly: you chip at them through the Altars. The Bell Towers are the map's Forts — one per lane for each team, upgraded to Keeps around 12:00 —: destroying them flips them to you. Holding all six at once triggers an automatic bombardment."
+    },
+    "temps": {
+      "debut": [
+        {
+          "time": "0:30",
+          "type": "camp",
+          "name": {
+            "fr": "Camps",
+            "en": "Camps"
+          },
+          "note": {
+            "fr": "Sapeurs : retour en 2:30",
+            "en": "Sappers: back in 2:30"
+          }
+        },
+        {
+          "time": "3:00",
+          "type": "objectif",
+          "name": {
+            "fr": "Autels",
+            "en": "Altars"
+          },
+          "note": {
+            "fr": "Les premiers de la partie",
+            "en": "The first of the game"
+          }
+        },
+        {
+          "time": "5:00",
+          "type": "camp",
+          "name": {
+            "fr": "Boss",
+            "en": "Boss"
+          },
+          "note": {
+            "fr": "4 points à l'idole\nRetour en 5:00",
+            "en": "4 damage to the Core\nBack in 5:00"
+          }
+        }
+      ],
+      "objectif": [
+        {
+          "value": {
+            "fr": "6 s",
+            "en": "6s"
+          },
+          "text": {
+            "fr": "pour capturer un autel",
+            "en": "to capture an Altar"
+          }
+        },
+        {
+          "value": {
+            "fr": "4 s",
+            "en": "4s"
+          },
+          "text": {
+            "fr": "plus tard, l'idole adverse est touchée",
+            "en": "later, the enemy Core is hit"
+          }
+        },
+        {
+          "value": {
+            "fr": "1 point",
+            "en": "1 damage"
+          },
+          "text": {
+            "fr": "et 1 de plus par clocher contrôlé",
+            "en": "plus 1 per Bell Tower you control"
+          }
+        },
+        {
+          "value": {
+            "fr": "40 points",
+            "en": "40 Health"
+          },
+          "text": {
+            "fr": "de vie pour chaque idole",
+            "en": "for each Core"
+          }
+        }
+      ]
     },
     "tips": [
       {
@@ -2769,8 +3223,68 @@ const BATTLEGROUNDS = [
       "en": "A shrine lights up, 40 Guardians to kill before the enemy, and a Punisher walks a lane."
     },
     "objectives": {
-      "fr": "Les sanctuaires s'activent à 3:00, puis trois minutes après la mort du dominateur. Une fois l'un d'eux allumé, des gardiens sortent sans discontinuer — dix au maximum en même temps, avec 20 points d'armure des sorts. La première équipe à en tuer 40 invoque un dominateur, qui part pousser une voie. Trois emplacements possibles pour le sanctuaire : au-dessus de la voie du haut, au-dessus du milieu, ou entre le milieu et le bas.",
-      "en": "The shrines activate at 3:00, then three minutes after the Punisher dies. Once one lights up, Guardians pour out without pause — ten at most at a time, with 20 Spell Armor. The first team to kill 40 summons a Punisher, which goes off to push a lane. Three possible shrine locations: above the top lane, above mid, or between mid and bottom."
+      "fr": "Une fois le sanctuaire allumé, des gardiens sortent sans discontinuer — dix au maximum en même temps, avec 20 points d'armure des sorts. La première équipe à en tuer assez invoque un dominateur, qui part pousser une voie. Trois emplacements possibles pour le sanctuaire : au-dessus de la voie du haut, au-dessus du milieu, ou entre le milieu et le bas.",
+      "en": "Once the shrine lights up, Guardians pour out without pause — ten at most at a time, with 20 Spell Armor. The first team to kill enough of them summons a Punisher, which goes off to push a lane. Three possible shrine locations: above the top lane, above mid, or between mid and bottom."
+    },
+    "temps": {
+      "debut": [
+        {
+          "time": "0:30",
+          "type": "camp",
+          "name": {
+            "fr": "Camps",
+            "en": "Camps"
+          },
+          "note": {
+            "fr": "Siège : retour en 3:00\nBruisers : retour en 4:00",
+            "en": "Siege: back in 3:00\nBruisers: back in 4:00"
+          }
+        },
+        {
+          "time": "3:00",
+          "type": "objectif",
+          "name": {
+            "fr": "Sanctuaire",
+            "en": "Shrine"
+          },
+          "note": {
+            "fr": "Trois emplacements possibles",
+            "en": "Three possible locations"
+          }
+        }
+      ],
+      "objectif": [
+        {
+          "value": {
+            "fr": "30 à 40 s",
+            "en": "30 to 40s"
+          },
+          "text": {
+            "fr": "avant l'activation, sois en place",
+            "en": "before it lights up, be in position"
+          }
+        },
+        {
+          "value": {
+            "fr": "40 gardiens",
+            "en": "40 Guardians"
+          },
+          "text": {
+            "fr": "à tuer avant l'adversaire",
+            "en": "to kill before the enemy does"
+          }
+        },
+        {
+          "value": {
+            "fr": "3:00",
+            "en": "3:00"
+          },
+          "text": {
+            "fr": "après la mort du dominateur, nouveau sanctuaire",
+            "en": "after the Punisher dies, a new shrine"
+          }
+        }
+      ]
     },
     "tips": [
       {
@@ -3156,8 +3670,68 @@ const BATTLEGROUNDS = [
       "en": "Two Immortals fight without end. Helping yours prevail releases an ally that levels the enemy forts."
     },
     "objectives": {
-      "fr": "L'ange Ilarian et le seigneur démon Beleth se livrent un combat sans fin au centre de la carte. Ils ne se font aucun dégât : c'est aux héros d'abattre celui d'en face. Le premier affrontement démarre à 3:00, et l'Immortel vainqueur part ensuite dévaster les bâtiments adverses, dans la voie la moins endommagée. L'accompagner vaut mieux que le laisser seul — sa puissance ne remplace pas une équipe.",
-      "en": "The angel Ilarian and the demon lord Beleth are locked in an endless duel at the centre of the map. They deal no damage to each other: it falls to the Heroes to bring the opposing one down. The first clash starts at 3:00, and the winning Immortal then walks into the lane with the least structural damage to wreck the enemy's buildings. Escorting it beats leaving it alone — its power does not replace a team."
+      "fr": "L'ange Ilarian et le seigneur démon Beleth se livrent un combat sans fin au centre de la carte. Ils ne se font aucun dégât : c'est aux héros d'abattre celui d'en face. L'Immortel vainqueur part ensuite dévaster les bâtiments adverses, dans la voie la moins endommagée. L'accompagner vaut mieux que le laisser seul — sa puissance ne remplace pas une équipe.",
+      "en": "The angel Ilarian and the demon lord Beleth are locked in an endless duel at the centre of the map. They deal no damage to each other: it falls to the Heroes to bring the opposing one down. The winning Immortal then walks into the lane with the least structural damage to wreck the enemy's buildings. Escorting it beats leaving it alone — its power does not replace a team."
+    },
+    "temps": {
+      "debut": [
+        {
+          "time": "0:30",
+          "type": "camp",
+          "name": {
+            "fr": "Camps",
+            "en": "Camps"
+          },
+          "note": {
+            "fr": "Siège : retour en 3:00\nBruisers : retour en 4:00",
+            "en": "Siege: back in 3:00\nBruisers: back in 4:00"
+          }
+        },
+        {
+          "time": "3:00",
+          "type": "objectif",
+          "name": {
+            "fr": "Immortels",
+            "en": "Immortals"
+          },
+          "note": {
+            "fr": "Au centre de la carte",
+            "en": "At the centre of the map"
+          }
+        }
+      ],
+      "objectif": [
+        {
+          "value": {
+            "fr": "50 %",
+            "en": "50%"
+          },
+          "text": {
+            "fr": "de vie : les Immortels échangent leurs places",
+            "en": "Health left: the Immortals swap places"
+          }
+        },
+        {
+          "value": {
+            "fr": "10 s",
+            "en": "10s"
+          },
+          "text": {
+            "fr": "pendant lesquelles ils sont intouchables",
+            "en": "during which they cannot be damaged"
+          }
+        },
+        {
+          "value": {
+            "fr": "1:45",
+            "en": "1:45"
+          },
+          "text": {
+            "fr": "après la mort du dernier Immortel, nouveau combat",
+            "en": "after the last Immortal dies, a new clash"
+          }
+        }
+      ]
     },
     "tips": [
       {
@@ -3476,8 +4050,78 @@ const BATTLEGROUNDS = [
       "en": "Gems dropped by the dead, to be handed in at the altars before you die yourself."
     },
     "objectives": {
-      "fr": "Les gemmes tombent des serviteurs et des héros abattus : un serviteur à distance en donne 1, un héros 3. On en porte 100 au maximum, et une gemme laissée au sol disparaît au bout de huit secondes. La première livraison demande 50 gemmes, puis 5 de plus à chaque fois. Le seuil atteint, trois tisserands sortent quinze secondes plus tard, un par voie, avec une vague de mort toutes les 7 secondes et deux rampe-cryptes invoqués toutes les 20.",
-      "en": "Gems drop from slain minions and Heroes: a ranged minion gives 1, a Hero 3. You can carry 100 at most, and a Gem left on the ground disappears after eight seconds. The first turn-in costs 50 Gems, then 5 more each time. Once the threshold is met, three Webweavers come out fifteen seconds later, one per lane, with a Death Wave every 7 seconds and two Cryptcrawlers summoned every 20."
+      "fr": "Les gemmes tombent des serviteurs et des héros abattus : un serviteur à distance en donne 1, un héros 3. On en porte 100 au maximum. Le seuil atteint, trois tisserands sortent, un par voie, avec une vague de mort toutes les 7 secondes et deux rampe-cryptes invoqués toutes les 20.",
+      "en": "Gems drop from slain minions and Heroes: a ranged minion gives 1, a Hero 3. You can carry 100 at most. Once the threshold is met, three Webweavers come out, one per lane, with a Death Wave every 7 seconds and two Cryptcrawlers summoned every 20."
+    },
+    "temps": {
+      "debut": [
+        {
+          "time": "0:30",
+          "type": "camp",
+          "name": {
+            "fr": "Camps",
+            "en": "Camps"
+          },
+          "note": {
+            "fr": "Siège : retour en 3:00\nBruisers : retour en 4:00",
+            "en": "Siege: back in 3:00\nBruisers: back in 4:00"
+          }
+        },
+        {
+          "time": "5:00",
+          "type": "camp",
+          "name": {
+            "fr": "Boss",
+            "en": "Boss"
+          },
+          "note": {
+            "fr": "Retour en 5:00",
+            "en": "Back in 5:00"
+          }
+        }
+      ],
+      "objectif": [
+        {
+          "value": {
+            "fr": "8 s",
+            "en": "8s"
+          },
+          "text": {
+            "fr": "avant qu'une gemme au sol disparaisse",
+            "en": "before a Gem on the ground disappears"
+          }
+        },
+        {
+          "value": {
+            "fr": "50 gemmes",
+            "en": "50 Gems"
+          },
+          "text": {
+            "fr": "pour la première livraison",
+            "en": "for the first turn-in"
+          }
+        },
+        {
+          "value": {
+            "fr": "15 s",
+            "en": "15s"
+          },
+          "text": {
+            "fr": "plus tard, un tisserand sort sur chaque voie",
+            "en": "later, a Webweaver comes out in each lane"
+          }
+        },
+        {
+          "value": {
+            "fr": "+5 gemmes",
+            "en": "+5 Gems"
+          },
+          "text": {
+            "fr": "à chaque livraison suivante",
+            "en": "for every turn-in after that"
+          }
+        }
+      ]
     },
     "tips": [
       {
@@ -3814,8 +4458,90 @@ const BATTLEGROUNDS = [
       "en": "Temples to capture and hold, under fire from Guardians trying to take them back."
     },
     "objectives": {
-      "fr": "Jusqu'à deux temples s'activent à la fois, à partir de 3:00, puis deux minutes après la fin d'une phase. Se tenir sur un temple non contesté le capture en deux secondes ; il tire ensuite une fois par seconde pendant 40 secondes, à 450 points de dégâts par tir, plus 20 par minute de jeu, puis enchaîne 5 tirs bonus pour l'équipe qui le tient. Chaque temple sort un gardien et deux défenseurs, puis deux défenseurs de plus. Le gardien projette les ennemis toutes les 12 secondes ; les défenseurs, eux, ne réapparaissent pas.",
-      "en": "Up to two Temples activate at once, from 3:00 onward, then two minutes after a phase ends. Standing on an uncontested Temple captures it in two seconds; it then fires once per second for 40 seconds, at 450 damage a shot, plus 20 per minute of game time, then fires 5 bonus shots for the team holding it. Each Temple spawns a Guardian and two Defenders, then two more Defenders. The Guardian knocks enemies back every 12 seconds; the Defenders do not respawn."
+      "fr": "Jusqu'à deux temples s'activent à la fois. Se tenir sur un temple non contesté le capture ; il tire ensuite sur les structures adverses, à 450 points de dégâts par tir, plus 20 par minute de jeu. Chaque temple sort un gardien et deux défenseurs, puis deux défenseurs de plus. Le gardien projette les ennemis toutes les 12 secondes ; les défenseurs, eux, ne réapparaissent pas.",
+      "en": "Up to two Temples activate at once. Standing on an uncontested Temple captures it; it then fires at the enemy structures for 450 damage a shot, plus 20 per minute of game time. Each Temple spawns a Guardian and two Defenders, then two more Defenders. The Guardian knocks enemies back every 12 seconds; the Defenders do not respawn."
+    },
+    "temps": {
+      "debut": [
+        {
+          "time": "0:30",
+          "type": "camp",
+          "name": {
+            "fr": "Camps",
+            "en": "Camps"
+          },
+          "note": {
+            "fr": "Siège : retour en 3:00\nBruisers : retour en 4:00",
+            "en": "Siege: back in 3:00\nBruisers: back in 4:00"
+          }
+        },
+        {
+          "time": "3:00",
+          "type": "objectif",
+          "name": {
+            "fr": "Temples",
+            "en": "Temples"
+          },
+          "note": {
+            "fr": "Haut et milieu d'abord",
+            "en": "Top and middle first"
+          }
+        },
+        {
+          "time": "5:00",
+          "type": "camp",
+          "name": {
+            "fr": "Boss",
+            "en": "Boss"
+          },
+          "note": {
+            "fr": "Retour en 5:00",
+            "en": "Back in 5:00"
+          }
+        }
+      ],
+      "objectif": [
+        {
+          "value": {
+            "fr": "2 s",
+            "en": "2s"
+          },
+          "text": {
+            "fr": "pour capturer un temple",
+            "en": "to capture a Temple"
+          }
+        },
+        {
+          "value": {
+            "fr": "40 tirs",
+            "en": "40 shots"
+          },
+          "text": {
+            "fr": "un par seconde sur les structures",
+            "en": "one per second at the structures"
+          }
+        },
+        {
+          "value": {
+            "fr": "5 tirs",
+            "en": "5 shots"
+          },
+          "text": {
+            "fr": "bonus pour l'équipe qui le tient",
+            "en": "as a bonus for the team holding it"
+          }
+        },
+        {
+          "value": {
+            "fr": "2:00",
+            "en": "2:00"
+          },
+          "text": {
+            "fr": "après la phase, nouveaux temples",
+            "en": "after the phase, new Temples"
+          }
+        }
+      ]
     },
     "tips": [
       {
@@ -4201,8 +4927,90 @@ const BATTLEGROUNDS = [
       "en": "Doubloons taken from chests and mercenaries, handed to the ghost pirate who then opens fire."
     },
     "objectives": {
-      "fr": "Le premier coffre apparaît à 1:30, les suivants par vagues, environ toutes les quatre minutes. Cœur-Noir accepte les doublons à tout moment, sauf pendant un bombardement : il faut lui livrer 8 doublons à Cœur-Noir, plus 2 de plus à chaque paiement déjà effectué par ton équipe, avec cinq secondes d'incantation. Payé, il bombarde : 12 boulets en 40 secondes, 2 875 points de dégâts chacun sur les structures, les bastions et l'idole encaissant 20 % de moins. Les doublons viennent des coffres au trésor — 5 par coffre — et des camps de mercenaires, qui en donnent 2 chacun.",
-      "en": "The first chest appears at 1:30, the next ones in waves, roughly every four minutes. Blackheart takes Doubloons at any time except during a bombardment: you hand him 8 Doubloons, plus 2 more for every payment your team has already made, with a five-second channel. Once paid, he bombards: 12 cannonballs over 40 seconds, 2,875 damage each against structures, with Keeps and the Core taking 20% less. Doubloons come from Treasure Chests — 5 apiece — and from mercenary camps, worth 2 each."
+      "fr": "Cœur-Noir accepte les doublons à tout moment, sauf pendant un bombardement. Payé, il bombarde l'adversaire : 2 875 points de dégâts par boulet sur les structures, les bastions et l'idole encaissant 20 % de moins. Les doublons viennent des coffres au trésor — 5 par coffre — et des camps de mercenaires, qui en donnent 2 chacun.",
+      "en": "Blackheart takes Doubloons at any time except during a bombardment. Once paid, he bombards the enemy: 2,875 damage per cannonball against structures, with Keeps and the Core taking 20% less. Doubloons come from Treasure Chests — 5 apiece — and from mercenary camps, worth 2 each."
+    },
+    "temps": {
+      "debut": [
+        {
+          "time": "0:30",
+          "type": "camp",
+          "name": {
+            "fr": "Camps",
+            "en": "Camps"
+          },
+          "note": {
+            "fr": "Doublons : retour en 2:30\nSiège : retour en 3:00\nBruisers : retour en 4:00",
+            "en": "Doubloons: back in 2:30\nSiege: back in 3:00\nBruisers: back in 4:00"
+          }
+        },
+        {
+          "time": "1:30",
+          "type": "objectif",
+          "name": {
+            "fr": "Premier coffre",
+            "en": "First chest"
+          },
+          "note": {
+            "fr": "Voie du haut",
+            "en": "Top lane"
+          }
+        },
+        {
+          "time": "5:00",
+          "type": "camp",
+          "name": {
+            "fr": "Boss",
+            "en": "Boss"
+          },
+          "note": {
+            "fr": "Retour en 5:00",
+            "en": "Back in 5:00"
+          }
+        }
+      ],
+      "objectif": [
+        {
+          "value": {
+            "fr": "4:00",
+            "en": "4:00"
+          },
+          "text": {
+            "fr": "environ entre deux vagues de coffres",
+            "en": "or so between two waves of chests"
+          }
+        },
+        {
+          "value": {
+            "fr": "8 doublons",
+            "en": "8 Doubloons"
+          },
+          "text": {
+            "fr": "à livrer, 2 de plus à chaque paiement déjà fait",
+            "en": "to hand in, 2 more per payment already made"
+          }
+        },
+        {
+          "value": {
+            "fr": "5 s",
+            "en": "5s"
+          },
+          "text": {
+            "fr": "pour payer Cœur-Noir",
+            "en": "to pay Blackheart"
+          }
+        },
+        {
+          "value": {
+            "fr": "40 s",
+            "en": "40s"
+          },
+          "text": {
+            "fr": "de bombardement, 12 boulets",
+            "en": "of bombardment, 12 cannonballs"
+          }
+        }
+      ]
     },
     "tips": [
       {
@@ -4693,8 +5501,78 @@ const BATTLEGROUNDS = [
       "en": "Two shrines to hold at once, then a Hero sent into the statue to become the Dragon Knight."
     },
     "objectives": {
-      "fr": "Deux sanctuaires apparaissent à 1:30, puis deux minutes après la mort du chevalier dragon. Il faut tenir les deux en même temps pour activer la statue de la voie du milieu : quatre secondes pour capturer un sanctuaire neutre, huit s'il est à l'adversaire. La statue active, un héros s'y rend et incarne le chevalier dragon au bout de trois secondes d'incantation. Il tient 55 secondes, plus 2 par minute de jeu écoulée.",
-      "en": "Two Shrines appear at 1:30, then two minutes after the Dragon Knight dies. You have to hold both at once to activate the statue in the middle lane: four seconds to capture a neutral Shrine, eight if the enemy holds it. With the statue active, a Hero walks up and becomes the Dragon Knight over a three-second channel. It lasts 55 seconds, plus 2 per minute of game time elapsed."
+      "fr": "Il faut tenir les deux sanctuaires en même temps pour activer la statue de la voie du milieu. La statue active, un héros s'y rend et incarne le chevalier dragon.",
+      "en": "You have to hold both Shrines at once to activate the statue in the middle lane. With the statue active, a Hero walks up and becomes the Dragon Knight."
+    },
+    "temps": {
+      "debut": [
+        {
+          "time": "0:30",
+          "type": "camp",
+          "name": {
+            "fr": "Camps",
+            "en": "Camps"
+          },
+          "note": {
+            "fr": "Siège : retour en 3:00\nBruisers : retour en 4:00",
+            "en": "Siege: back in 3:00\nBruisers: back in 4:00"
+          }
+        },
+        {
+          "time": "1:30",
+          "type": "objectif",
+          "name": {
+            "fr": "Sanctuaires",
+            "en": "Shrines"
+          },
+          "note": {
+            "fr": "À tenir en même temps",
+            "en": "Hold both at once"
+          }
+        }
+      ],
+      "objectif": [
+        {
+          "value": {
+            "fr": "4 ou 8 s",
+            "en": "4 or 8s"
+          },
+          "text": {
+            "fr": "par sanctuaire, neutre ou adverse",
+            "en": "per Shrine, neutral or enemy"
+          }
+        },
+        {
+          "value": {
+            "fr": "3 s",
+            "en": "3s"
+          },
+          "text": {
+            "fr": "pour incarner le chevalier dragon",
+            "en": "to become the Dragon Knight"
+          }
+        },
+        {
+          "value": {
+            "fr": "55 s",
+            "en": "55s"
+          },
+          "text": {
+            "fr": "de dragon, 2 s de plus par minute de jeu",
+            "en": "of Dragon Knight, plus 2s per minute of game time"
+          }
+        },
+        {
+          "value": {
+            "fr": "2:00",
+            "en": "2:00"
+          },
+          "text": {
+            "fr": "après sa mort, les sanctuaires reviennent",
+            "en": "after it dies, the Shrines return"
+          }
+        }
+      ]
     },
     "tips": [
       {
@@ -5072,8 +5950,100 @@ const BATTLEGROUNDS = [
       "en": "Three of the Raven Lord's Tributes, and the enemy team is cursed: silent forts, Minions on one Health."
     },
     "objectives": {
-      "fr": "Le premier tribut apparaît à 3:00, les suivants 0:50 à 1:30 après une récolte, ou 2:00 à 2:40 après la fin d'une malédiction. Il faut six secondes d'incantation pour s'en emparer, et trois tributs pour maudire l'équipe adverse pendant 70 secondes : ses serviteurs tombent à un point de vie et ses forts cessent de tirer.",
-      "en": "The first Tribute appears at 3:00, the next ones 0:50 to 1:30 after a pickup, or 2:00 to 2:40 after a Curse ends. It takes a six-second channel to claim one, and three Tributes to curse the enemy team for 70 seconds: their Minions drop to one Health and their Forts stop firing."
+      "fr": "Récupère trois tributs avant l'équipe adverse pour la maudire : ses serviteurs tombent à un point de vie et ses forts cessent de tirer.",
+      "en": "Claim three Tributes before the enemy team to curse them: their Minions drop to one Health and their Forts stop firing."
+    },
+    "temps": {
+      "debut": [
+        {
+          "time": "0:30",
+          "type": "camp",
+          "name": {
+            "fr": "Camps",
+            "en": "Camps"
+          },
+          "note": {
+            "fr": "Siège : retour en 3:00\nBruisers : retour en 4:00",
+            "en": "Siege: back in 3:00\nBruisers: back in 4:00"
+          }
+        },
+        {
+          "time": "3:00",
+          "type": "objectif",
+          "name": {
+            "fr": "Premier tribut",
+            "en": "First Tribute"
+          },
+          "note": {
+            "fr": "Au milieu, haut ou bas",
+            "en": "Middle, top or bottom"
+          }
+        },
+        {
+          "time": "5:00",
+          "type": "camp",
+          "name": {
+            "fr": "Boss",
+            "en": "Boss"
+          },
+          "note": {
+            "fr": "Retour en 5:00",
+            "en": "Back in 5:00"
+          }
+        }
+      ],
+      "objectif": [
+        {
+          "value": {
+            "fr": "6 s",
+            "en": "6s"
+          },
+          "text": {
+            "fr": "pour prendre un tribut",
+            "en": "to claim a Tribute"
+          }
+        },
+        {
+          "value": {
+            "fr": "0:50–1:30",
+            "en": "0:50–1:30"
+          },
+          "text": {
+            "fr": "avant le tribut suivant",
+            "en": "before the next Tribute"
+          }
+        },
+        {
+          "value": {
+            "fr": "3 tributs",
+            "en": "3 Tributes"
+          },
+          "text": {
+            "fr": "et la malédiction tombe",
+            "en": "and the Curse falls"
+          }
+        },
+        {
+          "value": {
+            "fr": "70 s",
+            "en": "70s"
+          },
+          "text": {
+            "fr": "de malédiction",
+            "en": "of Curse"
+          }
+        },
+        {
+          "value": {
+            "fr": "2:00–2:40",
+            "en": "2:00–2:40"
+          },
+          "text": {
+            "fr": "puis un nouveau tribut",
+            "en": "then a new Tribute"
+          }
+        }
+      ]
     },
     "tips": [
       {
@@ -5530,8 +6500,90 @@ const BATTLEGROUNDS = [
       "en": "Two beacons to capture to fill your cell with Zerg — and the waves go out on both sides at once."
     },
     "objectives": {
-      "fr": "Deux balises s'activent à 1:30, puis 2:10 après la mort des vagues précédentes. Capturer une balise prend trois secondes si elle est neutre, six si elle appartient à l'adversaire ; la progression monte de 2 % toutes les 0,75 seconde, soit environ 40 secondes pour la remplir. Dès qu'une des deux cellules est pleine, les deux s'ouvrent et lâchent leur vague dans la voie opposée. À 100 %, la vague compte 6 zerglings, 10 banelings, 4 hydralisks, 3 gardiens et 3 ultralisks.",
-      "en": "Two Beacons activate at 1:30, then 2:10 after the previous waves die. Capturing a Beacon takes three seconds if neutral, six if the enemy holds it; progress climbs 2% every 0.75 seconds, about 40 seconds to fill. As soon as either cell is full, both open and send their wave into the opposite lane. At 100%, the wave holds 6 Zerglings, 10 Banelings, 4 Hydralisks, 3 Guardians and 3 Ultralisks."
+      "fr": "Tiens les deux balises pour remplir ta cellule de zergs. Dès qu'une des deux cellules est pleine, les deux s'ouvrent et lâchent leur vague dans la voie opposée. À 100 %, la vague compte 6 zerglings, 10 banelings, 4 hydralisks, 3 gardiens et 3 ultralisks.",
+      "en": "Hold both Beacons to fill your cell with Zerg. As soon as either cell is full, both open and send their wave into the opposite lane. At 100%, the wave holds 6 Zerglings, 10 Banelings, 4 Hydralisks, 3 Guardians and 3 Ultralisks."
+    },
+    "temps": {
+      "debut": [
+        {
+          "time": "0:30",
+          "type": "camp",
+          "name": {
+            "fr": "Camps",
+            "en": "Camps"
+          },
+          "note": {
+            "fr": "Siège : retour en 3:00\nBruisers : retour en 4:00",
+            "en": "Siege: back in 3:00\nBruisers: back in 4:00"
+          }
+        },
+        {
+          "time": "1:30",
+          "type": "objectif",
+          "name": {
+            "fr": "Balises",
+            "en": "Beacons"
+          },
+          "note": {
+            "fr": "À tenir en même temps",
+            "en": "Hold both at once"
+          }
+        },
+        {
+          "time": "5:00",
+          "type": "camp",
+          "name": {
+            "fr": "Boss",
+            "en": "Boss"
+          },
+          "note": {
+            "fr": "Retour en 5:00",
+            "en": "Back in 5:00"
+          }
+        }
+      ],
+      "objectif": [
+        {
+          "value": {
+            "fr": "3 ou 6 s",
+            "en": "3 or 6s"
+          },
+          "text": {
+            "fr": "par balise, neutre ou adverse",
+            "en": "per Beacon, neutral or enemy"
+          }
+        },
+        {
+          "value": {
+            "fr": "40 s",
+            "en": "40s"
+          },
+          "text": {
+            "fr": "environ pour remplir ta cellule",
+            "en": "or so to fill your cell"
+          }
+        },
+        {
+          "value": {
+            "fr": "100 %",
+            "en": "100%"
+          },
+          "text": {
+            "fr": "dans une cellule, et les deux s'ouvrent",
+            "en": "in one cell, and both open"
+          }
+        },
+        {
+          "value": {
+            "fr": "2:10",
+            "en": "2:10"
+          },
+          "text": {
+            "fr": "après la mort des vagues, nouvelles balises",
+            "en": "after the waves die, new Beacons"
+          }
+        }
+      ]
     },
     "tips": [
       {
@@ -5939,8 +6991,90 @@ const BATTLEGROUNDS = [
       "en": "Warheads scattered across the map: picking one up arms a nuke, dying with it loses it."
     },
     "objectives": {
-      "fr": "Les ogives apparaissent à partir de 3:00, deux à la fois le plus souvent — trois possibles à la première phase, trois ou quatre à la quatrième —, réparties sur les trois voies ; elles reviennent 2:55 après que toutes ont été ramassées. Cinq secondes d'incantation pour en prendre une, puis trois secondes d'incantation et quatre de délai avant l'explosion. L'impact inflige 1 750 points, plus 70 par minute pendant 25 minutes, et enflamme les structures dix secondes. Forts, bastions et idoles encaissent 125 % de dégâts en plus.",
-      "en": "Warheads appear from 3:00 onward, usually two at a time — up to three in the first phase, three or four in the fourth —, spread across the three lanes; they come back 2:55 after all of them are picked up. A five-second channel to take one, then a three-second channel and a four-second delay before it detonates. Impact deals 1,750 damage, plus 70 per minute for 25 minutes, and sets structures alight for ten seconds. Forts, Keeps and Cores take 125% more damage."
+      "fr": "Les ogives apparaissent sur les trois voies, deux à la fois le plus souvent — trois possibles à la première phase, trois ou quatre à la quatrième. L'impact inflige 1 750 points, plus 70 par minute pendant 25 minutes, et enflamme les structures dix secondes. Forts, bastions et idoles encaissent 125 % de dégâts en plus.",
+      "en": "Warheads appear across the three lanes, usually two at a time — up to three in the first phase, three or four in the fourth. Impact deals 1,750 damage, plus 70 per minute for 25 minutes, and sets structures alight for ten seconds. Forts, Keeps and Cores take 125% more damage."
+    },
+    "temps": {
+      "debut": [
+        {
+          "time": "0:30",
+          "type": "camp",
+          "name": {
+            "fr": "Camps",
+            "en": "Camps"
+          },
+          "note": {
+            "fr": "Siège : retour en 3:00\nBruisers : retour en 4:00",
+            "en": "Siege: back in 3:00\nBruisers: back in 4:00"
+          }
+        },
+        {
+          "time": "3:00",
+          "type": "objectif",
+          "name": {
+            "fr": "Ogives",
+            "en": "Warheads"
+          },
+          "note": {
+            "fr": "Deux à la fois, parfois plus",
+            "en": "Two at a time, sometimes more"
+          }
+        },
+        {
+          "time": "5:00",
+          "type": "camp",
+          "name": {
+            "fr": "Boss",
+            "en": "Boss"
+          },
+          "note": {
+            "fr": "Retour en 5:00",
+            "en": "Back in 5:00"
+          }
+        }
+      ],
+      "objectif": [
+        {
+          "value": {
+            "fr": "5 s",
+            "en": "5s"
+          },
+          "text": {
+            "fr": "pour prendre une ogive",
+            "en": "to pick up a Warhead"
+          }
+        },
+        {
+          "value": {
+            "fr": "3 s",
+            "en": "3s"
+          },
+          "text": {
+            "fr": "pour la lancer",
+            "en": "to launch it"
+          }
+        },
+        {
+          "value": {
+            "fr": "4 s",
+            "en": "4s"
+          },
+          "text": {
+            "fr": "avant l'explosion",
+            "en": "before it detonates"
+          }
+        },
+        {
+          "value": {
+            "fr": "2:55",
+            "en": "2:55"
+          },
+          "text": {
+            "fr": "après la dernière ramassée, nouvelles ogives",
+            "en": "after the last one is picked up, new Warheads"
+          }
+        }
+      ]
     },
     "tips": [
       {

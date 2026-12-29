@@ -11,6 +11,9 @@ const BG_DICT = {
   emptyList: { fr: "Aucune carte trouvée.", en: "No maps found." },
   bgTitle: { fr: "Cartes", en: "Battlegrounds" },
   objectives: { fr: "Résumé de la carte", en: "Map Summary" },
+  temps: { fr: "Les temps à connaître", en: "Timings to know" },
+  tempsDebut: { fr: "Début de partie", en: "Early game" },
+  tempsObjectif: { fr: "L'objectif, étape par étape", en: "The objective, step by step" },
   tips: { fr: "Conseils", en: "Tips" },
   guideVideos: { fr: "Vidéos guide", en: "Guide Videos" },
   minimap: { fr: "Minimap", en: "Minimap" },
@@ -563,6 +566,21 @@ function bgPointsListHtml(b) {
     </details>`).join('')}</div>`;
 }
 
+/* « Les temps à connaître », en tête de fiche : à gauche ce qui apparaît en début de partie, à
+   droite l'objectif étape par étape. Saisis dans l'onglet « Temps » de l'admin (b.temps). Une
+   ligne sans temps ni valeur est ignorée, et la carte disparaît s'il n'y a rien à montrer. */
+function bgTempsHtml(b) {
+  const debut = (b.temps?.debut || []).filter(r => r.time);
+  const etapes = (b.temps?.objectif || []).filter(e => bgLoc(e.value));
+  if (!debut.length && !etapes.length) return '';
+  const reperes = debut.map(r => `<li class="repere" data-type="${bgHotspotTypeKey(r.type)}"><span class="point-badge" aria-hidden="true">${bgHotspotType(r.type).icon}</span>
+      <b>${bgEsc(r.time)}</b><strong>${bgEsc(bgLoc(r.name))}</strong>${bgLoc(r.note).split('\n').filter(Boolean).map(l => `<small>${bgEsc(l)}</small>`).join('')}</li>`).join('');
+  return `<article class="carte carte-temps"><h3 class="carte-titre">${bgT('temps')}</h3><div class="temps">
+      ${debut.length ? `<div><h4>${bgT('tempsDebut')}</h4><ul class="temps-debut">${reperes}</ul></div>` : ''}
+      ${etapes.length ? `<div><h4>${bgT('tempsObjectif')}</h4><ol class="temps-etapes">${etapes.map(e => `<li><b>${bgEsc(bgLoc(e.value))}</b><span>${bgEsc(bgLoc(e.text))}</span></li>`).join('')}</ol></div>` : ''}
+    </div></article>`;
+}
+
 function renderBgDetail() {
   // La liste est reconstruite avec toutes ses familles repliées : plus rien à filtrer.
   bgTypesFiltres.clear();
@@ -591,6 +609,7 @@ function renderBgDetail() {
     <div class="fiche-art" aria-hidden="true">${bgImage(b, 'art')}</div>
     <div class="bloc">
       <section class="banniere">${bgTeteHtml(b)}</section>
+      ${bgTempsHtml(b)}
       <section class="rangee-carte${minimap ? '' : ' sans-minimap'}">
         <div class="pile">
           ${resumeDessous ? '' : resume}

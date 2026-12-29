@@ -157,6 +157,39 @@ body:has(.est-accueil) .retour { display: none; }
 .fleche-carte > span { position: absolute; inset: auto 0 12px; font-size: 13px; font-weight: 700; line-height: 1.15; text-align: center; color: #a9cbff; opacity: 0; }
 .fleche-carte:is(:hover, :focus-visible) > span { opacity: 1; }
 
+/* ── Les temps à connaître ── */
+.carte-temps { margin-bottom: 20px; container-type: inline-size; }
+.temps { display: flex; margin: -20px -24px -22px; }
+.temps > div { flex: 1 1 0; min-width: 0; padding: 16px 24px 18px; }
+.temps > div + div { flex-grow: 1.3; border-left: 1px solid var(--cadre); }
+.temps h4 { margin-bottom: 12px; font-size: 15px; color: var(--doux); }
+.temps ol { list-style: none; padding: 0; }
+.temps b { font-size: 21px; line-height: 1.25; color: #fff; white-space: nowrap; }
+.temps :is(small, li > span:not(.point-badge)) { display: block; font-size: 14px; line-height: 1.4; color: var(--doux); }
+.temps-debut { position: relative; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 14px; }
+.temps-debut::before { content: ''; position: absolute; left: 0; right: 0; top: 12px; height: 3px; border-radius: 2px; background: linear-gradient(90deg, #6f55d8 80%, transparent); }
+.repere { position: relative; }
+.repere .point-badge { margin-bottom: 8px; }
+.repere strong { margin-left: 7px; font-size: 15px; color: #a9cbff; }
+.temps-etapes { display: flex; }
+.temps-etapes li { position: relative; flex: 1; padding: 0 10px 0 20px; }
+.temps-etapes li:first-child { padding-left: 0; }
+.temps-etapes li + li::before { content: ''; position: absolute; left: 4px; top: 6px; width: 7px; height: 15px; background: #8c80dc; clip-path: var(--chevron); }
+.temps-etapes span { margin-top: 3px; }
+/* À l'étroit, le nom passe sous l'heure ; encore plus étroit, l'objectif passe dessous. */
+@container (max-width: 1240px) {
+  .repere strong { display: block; margin: 0; }
+  .temps > div { padding-inline: 20px 8px; }
+  .temps-debut { gap: 10px; }
+  .temps .temps-debut li small { font-size: 13px; text-wrap: balance; }
+  .temps b { font-size: 19px; }
+  .temps-etapes li { padding: 0 6px 0 17px; }
+}
+@container (max-width: 940px) {
+  .temps { flex-direction: column; }
+  .temps > div + div { border-left: 0; border-top: 1px solid var(--cadre); }
+}
+
 /* ── Le résumé et les points à gauche, la minimap à droite ──
    Survoler un point allume son marqueur : la minimap reste donc en vue pendant qu'on
    descend dans la liste. */
