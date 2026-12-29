@@ -1159,7 +1159,7 @@ const BATTLEGROUNDS = [
           "en": "Boss Camp — Ice Giant, top"
         },
         "description": {
-          "fr": "Un de chaque côté, sur les voies du haut et du bas. Disponible à 5:00, réapparaît 5:00 après avoir été pris. Immunisé contre la corruption.",
+          "fr": "Un de chaque côté, sur les voies du haut et du bas. Disponible à 5:00, réapparaît 5:00 après avoir été pris. Immunisé contre Bribe.",
           "en": "One on each side, on the top and bottom lanes. Available at 5:00, back 5:00 after being taken. Immune to Bribe."
         },
         "image": "assets/maps/passe-alterac/points/9.jpg"
@@ -1174,7 +1174,7 @@ const BATTLEGROUNDS = [
           "en": "Boss Camp — Ice Giant, bottom"
         },
         "description": {
-          "fr": "Un de chaque côté, sur les voies du haut et du bas. Disponible à 5:00, réapparaît 5:00 après avoir été pris. Immunisé contre la corruption.",
+          "fr": "Un de chaque côté, sur les voies du haut et du bas. Disponible à 5:00, réapparaît 5:00 après avoir été pris. Immunisé contre Bribe.",
           "en": "One on each side, on the top and bottom lanes. Available at 5:00, back 5:00 after being taken. Immune to Bribe."
         },
         "image": "assets/maps/passe-alterac/points/10.jpg"
@@ -2651,7 +2651,7 @@ const BATTLEGROUNDS = [
           "en": "Support Camp"
         },
         "description": {
-          "fr": "Un seul camp, au centre entre la voie du haut et celle du milieu. Il laisse un émetteur biotique qui rend 40 % de vie et de mana aux alliés proches en 10 secondes. Immunisé contre la corruption. Disponible à 0:30, il réapparaît 3:00 après.",
+          "fr": "Un seul camp, au centre entre la voie du haut et celle du milieu. Il laisse un émetteur biotique qui rend 40 % de vie et de mana aux alliés proches en 10 secondes. Immunisé contre Bribe. Disponible à 0:30, il réapparaît 3:00 après.",
           "en": "A single camp, at the centre between the top and middle lanes. It drops a Biotic Emitter that restores 40% Health and Mana to nearby allies over 10 seconds. Immune to Bribe. Available at 0:30, back 3:00 after."
         },
         "image": "assets/maps/fonderie-volskaya/points/8.jpg"
@@ -3222,7 +3222,7 @@ const BATTLEGROUNDS = [
           "en": "Boss Camp — Headless Horseman"
         },
         "description": {
-          "fr": "Un seul camp, entre les voies du haut et du milieu. Pris, il disparaît et inflige 4 points à l'idole adverse cinq secondes plus tard. Immunisé contre la corruption. Disponible à 5:00, il réapparaît 5:00 après.",
+          "fr": "Un seul camp, entre les voies du haut et du milieu. Pris, il disparaît et inflige 4 points à l'idole adverse cinq secondes plus tard. Immunisé contre Bribe. Disponible à 5:00, il réapparaît 5:00 après.",
           "en": "A single camp, between the top and middle lanes. Once taken it vanishes and deals 4 damage to the enemy Core five seconds later. Immune to Bribe. Available at 5:00, back 5:00 after."
         },
         "image": "assets/maps/tours-du-destin/points/14.jpg"
@@ -4483,7 +4483,7 @@ const BATTLEGROUNDS = [
           "en": "Boss Camp — Sand Golem"
         },
         "description": {
-          "fr": "En haut au centre de la carte. Disponible à 5:00, il réapparaît 5:00 après avoir été pris. Immunisé contre la corruption. Le garder en combat empêche le camp de disparaître pendant la phase des tisserands.",
+          "fr": "En haut au centre de la carte. Disponible à 5:00, il réapparaît 5:00 après avoir été pris. Immunisé contre Bribe. Le garder en combat empêche le camp de disparaître pendant la phase des tisserands.",
           "en": "At the top centre of the map. Available at 5:00, back 5:00 after being taken. Immune to Bribe. Keeping it engaged stops the camp vanishing during the Webweaver phase."
         },
         "image": "assets/maps/tombe-reine-araignee/points/6.jpg"
@@ -4980,7 +4980,7 @@ const BATTLEGROUNDS = [
           "en": "Boss Camp — Sand Golem"
         },
         "description": {
-          "fr": "Au centre, entre la voie du milieu et celle du bas. Écrasement toutes les 10 secondes, tourbillon de sable toutes les 15. Immunisé contre la corruption. Disponible à 5:00, il réapparaît 5:00 après.",
+          "fr": "Au centre, entre la voie du milieu et celle du bas. Écrasement toutes les 10 secondes, tourbillon de sable toutes les 15. Immunisé contre Bribe. Disponible à 5:00, il réapparaît 5:00 après.",
           "en": "At the centre, between the middle and bottom lanes. Mega Smash every 10 seconds, Whirling Sands every 15. Immune to Bribe. Available at 5:00, back 5:00 after."
         },
         "image": "assets/maps/temple-celeste/points/9.jpg"
@@ -5507,7 +5507,7 @@ const BATTLEGROUNDS = [
           "en": "Boss Camp — Grave Golem"
         },
         "description": {
-          "fr": "Sur la voie du haut. Immunisé contre la corruption, il rapporte lui aussi deux doublons. Disponible à 5:00, il réapparaît 5:00 après.",
+          "fr": "Sur la voie du haut. Immunisé contre Bribe, il rapporte lui aussi deux doublons. Disponible à 5:00, il réapparaît 5:00 après.",
           "en": "On the top lane. Immune to Bribe, it also pays two Doubloons. Available at 5:00, back 5:00 after."
         },
         "image": "assets/maps/baie-coeur-noir/points/11.jpg"
@@ -6588,7 +6588,7 @@ const BATTLEGROUNDS = [
           "en": "Boss Camp — Grave Golem, top right"
         },
         "description": {
-          "fr": "Deux camps sur cette carte. Écrasement toutes les 10 secondes, root toutes les 15. Immunisés contre la corruption. Disponibles à 5:00, ils réapparaissent 5:00 après.",
+          "fr": "Deux camps sur cette carte. Écrasement toutes les 10 secondes, root toutes les 15. Immunisés contre Bribe. Disponibles à 5:00, ils réapparaissent 5:00 après.",
           "en": "Two camps on this map. Mega Smash every 10 seconds, Binding Roots every 15. Immune to Bribe. Available at 5:00, back 5:00 after."
         },
         "image": "assets/maps/val-maudit/points/11.jpg"
@@ -6603,7 +6603,7 @@ const BATTLEGROUNDS = [
           "en": "Boss Camp — Grave Golem, bottom left"
         },
         "description": {
-          "fr": "Deux camps sur cette carte. Écrasement toutes les 10 secondes, root toutes les 15. Immunisés contre la corruption. Disponibles à 5:00, ils réapparaissent 5:00 après.",
+          "fr": "Deux camps sur cette carte. Écrasement toutes les 10 secondes, root toutes les 15. Immunisés contre Bribe. Disponibles à 5:00, ils réapparaissent 5:00 après.",
           "en": "Two camps on this map. Mega Smash every 10 seconds, Binding Roots every 15. Immune to Bribe. Available at 5:00, back 5:00 after."
         },
         "image": "assets/maps/val-maudit/points/12.jpg"
@@ -7152,7 +7152,7 @@ const BATTLEGROUNDS = [
           "en": "Boss Camp — Archangel"
         },
         "description": {
-          "fr": "Au centre de la carte. Une fois pris, il part dans la voie où les structures adverses sont les moins entamées. Immunisé contre la corruption. Disponible à 5:00, il réapparaît 5:00 après. Le prendre tôt demande une composition faite pour ça.",
+          "fr": "Au centre de la carte. Une fois pris, il part dans la voie où les structures adverses sont les moins entamées. Immunisé contre Bribe. Disponible à 5:00, il réapparaît 5:00 après. Le prendre tôt demande une composition faite pour ça.",
           "en": "At the centre of the map. Once taken, it heads for the lane where enemy structures are least damaged. Immune to Bribe. Available at 5:00, back 5:00 after. Taking it early asks for a composition built for it."
         },
         "image": "assets/maps/laboratoire-braxis/points/11.jpg"
@@ -7784,7 +7784,7 @@ const BATTLEGROUNDS = [
           "en": "Boss Camp — top"
         },
         "description": {
-          "fr": "Sur la voie du haut. Un boss gluant qui crache une flaque de vase à esquiver toutes les 14 secondes, puis fait éclore des larves quelques secondes après. Immunisé contre la corruption. Disponible à 5:00, il réapparaît 5:00 après avoir été pris.",
+          "fr": "Sur la voie du haut. Un boss gluant qui crache une flaque de vase à esquiver toutes les 14 secondes, puis fait éclore des larves quelques secondes après. Immunisé contre Bribe. Disponible à 5:00, il réapparaît 5:00 après avoir été pris.",
           "en": "On the top lane. A Slime Boss that spits a slime pool to dodge every 14 seconds, then hatches spawn pods a few seconds later. Immune to Bribe. Available at 5:00, back 5:00 after being taken."
         },
         "image": "assets/maps/menace-nucleaire/points/18.jpg"
