@@ -16,6 +16,8 @@ const BG_DICT = {
   tempsObjectif: { fr: "L'objectif, étape par étape", en: "The objective, step by step" },
   tempsRetour: { fr: "Temps de réapparition", en: "Respawn time" },
   tips: { fr: "Conseils", en: "Tips" },
+  topTips: { fr: "Les 3 à retenir", en: "3 things to remember" },
+  otherTips: { fr: "Autres conseils", en: "More tips" },
   guideVideos: { fr: "Vidéos guide", en: "Guide Videos" },
   minimap: { fr: "Minimap", en: "Minimap" },
   noVideosYet: { fr: "Aucune vidéo pour le moment.", en: "No videos yet." },
@@ -591,6 +593,14 @@ function bgTempsHtml(b) {
     </div></article>`;
 }
 
+// La fiche montre une version allégée de la minimap (minimap.webp, à côté de l'originale) :
+// celle-ci pèse plusieurs Mo et ne sert qu'à l'agrandissement et à la vue 3D. Sans version
+// allégée, on retombe sur l'originale.
+const bgMinimapLegere = (b) => b.minimapImage.replace(/\/minimap\.(jpe?g|png)$/i, '/minimap.webp');
+function bgMinimapHtml(b) {
+  return `<img src="${bgEsc(bgMinimapLegere(b))}" onerror="this.onerror=null;this.src='${bgEsc(b.minimapImage)}'" alt="${bgEsc(bgT('minimap'))} — ${bgEsc(bgLoc(b.name))}" />`;
+}
+
 function renderBgDetail() {
   // La liste est reconstruite avec toutes ses familles repliées : plus rien à filtrer.
   bgTypesFiltres.clear();
@@ -599,14 +609,19 @@ function renderBgDetail() {
   bgLayout.classList.toggle('est-accueil', !b);
   if (!b) { renderBgAccueil(); return; }
   const cadre = (classe, titre, contenu) => `<article class="carte ${classe}"><h3 class="carte-titre">${titre}</h3>${contenu}</article>`;
-  const points = bgHotspotsOf(b), tips = b.tips || [];
+  const points = bgHotspotsOf(b);
+  // Les conseils mis en avant : `retenir` = { ordre: 1 à 3, fr, en } (titre court), réglé dans l'admin.
+  // ordre 0 : plus mis en avant, seul son titre est gardé.
+  const retenus = (b.tips || []).filter(t => t.retenir?.ordre).sort((x, y) => x.retenir.ordre - y.retenir.ordre);
+  const tips = (b.tips || []).filter(t => !t.retenir?.ordre);
+  const aRetenir = retenus.length ? cadre('carte-retenir', bgT('topTips'), `<ol class="retenir">${retenus.map(t => `<li><strong>${bgEsc(bgLoc(t.retenir))}</strong><p>${bgEsc(bgLoc(t))}</p></li>`).join('')}</ol>`) : '';
   const resume = cadre('', bgT('objectives'), `<p>${bgEsc(bgLoc(b.objectives))}</p>`);
   const resumeDessous = !!(b.minimapImage && bgHabillage(b).large);
   const videos = bgCarrouselVideos(b.guideVideos, 'carte/' + b.id);
   const minimap = b.minimapImage
     ? `<section class="carte">
         <div class="minimap is-zoomable">
-          <img src="${bgEsc(b.minimapImage)}" alt="${bgEsc(bgT('minimap'))} — ${bgEsc(bgLoc(b.name))}" />
+          ${bgMinimapHtml(b)}
           ${bgMarqueursHtml(b)}
           ${bgBoutonVue3dHtml(b)}
         </div>
@@ -620,6 +635,7 @@ function renderBgDetail() {
     <div class="bloc">
       <section class="banniere">${bgTeteHtml(b)}</section>
       ${bgTempsHtml(b)}
+      ${aRetenir}
       <section class="rangee-carte${minimap ? '' : ' sans-minimap'}">
         <div class="pile">
           ${resumeDessous ? '' : resume}
@@ -627,7 +643,7 @@ function renderBgDetail() {
         </div>
         ${minimap ? `<div class="pile colonne-minimap">${minimap}${resumeDessous ? resume : ''}</div>` : ''}
       </section>
-      ${cadre('carte-conseils', bgT('tips'), tips.length ? `<ul class="bullet-list">${tips.map(tip => `<li>${bgEsc(bgLoc(tip))}</li>`).join('')}</ul>` : `<p>${bgEsc(bgT('noTipsYet'))}</p>`)}
+      ${cadre('carte-conseils', bgT(retenus.length ? 'otherTips' : 'tips'), tips.length ? `<ul class="bullet-list">${tips.map(tip => `<li>${bgEsc(bgLoc(tip))}</li>`).join('')}</ul>` : `<p>${bgEsc(bgT('noTipsYet'))}</p>`)}
       ${videos ? cadre('', bgT('guideVideos'), videos) : ''}
     </div>${bgFlechesHtml(b)}</div>`;
   bindBgCarousel();
@@ -902,12 +918,22 @@ function bgOpenMapZoom() {
     <div class="map-zoom-inner">
       <h2 class="map-zoom-titre">${bgEsc(bgLoc(b.name))}</h2>
       <div class="minimap map-zoom-stage">
-        <img src="${bgEsc(b.minimapImage)}" alt="${bgEsc(bgT('minimap'))} — ${bgEsc(bgLoc(b.name))}" />
+        ${bgMinimapHtml(b)}
         ${bgMarqueursHtml(b)}
       </div>
       ${bgLegendeHtml(b)}
       ${bgAideMinimapHtml(bgHotspotsOf(b).length ? ['point', 'legend', 'close'] : ['close'])}
     </div>`;
+  // La version allégée s'affiche aussitôt, l'originale la remplace une fois prête. La taille est
+  // fixée sur les proportions : sinon la carte grandirait d'un coup au remplacement.
+  const image = overlay.querySelector('.map-zoom-stage > img');
+  const fixer = () => { image.style.width = `min(96vw, calc((100vh - 210px) * ${image.naturalWidth / image.naturalHeight}))`; };
+  if (image.complete && image.naturalWidth) fixer(); else image.addEventListener('load', fixer, { once: true });
+  if (bgMinimapLegere(b) !== b.minimapImage) {
+    const originale = new Image();
+    originale.src = b.minimapImage;
+    originale.decode().then(() => { if (image.isConnected) image.src = originale.src; }).catch(() => {});
+  }
   overlay.classList.add('active');
   bgAppliquerFiltre();   // l'agrandissement montre la même sélection que la fiche
   overlay.querySelector('.close-overlay').focus();

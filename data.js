@@ -307,7 +307,12 @@ const BATTLEGROUNDS = [
     "tips": [
       {
         "fr": "Les groupes de mineurs en haut à droite et en bas à gauche rapportent 10 crânes au lieu de 8. Commence toujours par eux, puis enchaîne sur les groupes voisins encore debout.",
-        "en": "The miner groups in the top-right and bottom-left drop 10 skulls instead of 8. Always start there, then move on to the nearest groups still standing."
+        "en": "The miner groups in the top-right and bottom-left drop 10 skulls instead of 8. Always start there, then move on to the nearest groups still standing.",
+        "retenir": {
+          "fr": "Commence par les groupes à 10 crânes",
+          "en": "Start with the 10-Skull groups",
+          "ordre": 1
+        }
       },
       {
         "fr": "Sous terre, la vision des héros tombe de 12 à 6,5 : on ne voit plus arriver l'équipe adverse, et certaines compétences perdent de la portée. Reste près d'un allié ou d'une unité qui donne de la vision avant d'engager.",
@@ -323,7 +328,12 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "Enchaîne sur le camp de géants de siège vers 2:20–2:40, juste avant l'apparition de l'armée : les géants poussent pendant que les dix héros sont sous terre.",
-        "en": "Follow up with the Siege Camp around 2:20–2:40, right before the Army spawns: the giants push while all ten Heroes are underground."
+        "en": "Follow up with the Siege Camp around 2:20–2:40, right before the Army spawns: the giants push while all ten Heroes are underground.",
+        "retenir": {
+          "fr": "Lance tes géants avant la phase",
+          "en": "Send your Giants before the phase",
+          "ordre": 2
+        }
       },
       {
         "fr": "Descendre à cinq n'a rien d'obligatoire. Si ton équipe pousse mieux qu'elle ne se bat, laisser quelqu'un travailler une voie pendant que les autres ramassent rapporte parfois plus que les crânes eux-mêmes.",
@@ -331,7 +341,12 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "Entre la fin de la phase et l'arrivée des golems, il reste une trentaine de secondes : c'est le moment de prendre le camp de siège de ton côté pour accompagner ton golem.",
-        "en": "There is about half a minute between the end of the phase and the Golems arriving: that is the window to take the Siege Camp on your side and escort your Golem."
+        "en": "There is about half a minute between the end of the phase and the Golems arriving: that is the window to take the Siege Camp on your side and escort your Golem.",
+        "retenir": {
+          "fr": "Accompagne ton golem",
+          "en": "Back up your Golem",
+          "ordre": 3
+        }
       },
       {
         "fr": "La mine est pleine de murs infranchissables. Les compétences de contrôle et de déplacement y valent bien plus qu'en surface, dans un sens comme dans l'autre.",
@@ -955,15 +970,30 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "Un général gagne 20 points d'armure par voie où un fort ou un bastion tient encore. Abattre les bastions, c'est le déshabiller avant de l'attaquer.",
-        "en": "A General gains 20 Armor for each lane where a Fort or Keep still stands. Taking down Keeps strips him before you attack."
+        "en": "A General gains 20 Armor for each lane where a Fort or Keep still stands. Taking down Keeps strips him before you attack.",
+        "retenir": {
+          "fr": "Les bastions avant le général",
+          "en": "Keeps before the General",
+          "ordre": 1
+        }
       },
       {
         "fr": "Avant de plonger sur le général : descends un bastion sous 50 % de vie s'il en reste deux, sous 30 % s'il n'en reste qu'un.",
-        "en": "Before diving the General: bring a Keep below 50% Health if two remain, below 30% if only one does."
+        "en": "Before diving the General: bring a Keep below 50% Health if two remain, below 30% if only one does.",
+        "retenir": {
+          "fr": "Ne plonge pas trop tôt",
+          "en": "Don't dive too early",
+          "ordre": 2
+        }
       },
       {
         "fr": "Le premier objectif rapporte peu. Rester dans les voies pour récupérer l'expérience pendant qu'il se joue vaut souvent mieux que de le contester à cinq.",
-        "en": "The first objective pays little. Soaking the lanes while it plays out often beats contesting it five-strong."
+        "en": "The first objective pays little. Soaking the lanes while it plays out often beats contesting it five-strong.",
+        "retenir": {
+          "fr": "Le premier objectif peut attendre",
+          "en": "The first objective can wait",
+          "ordre": 3
+        }
       },
       {
         "fr": "Utilise la fontaine avant 1:00 : elle sera de nouveau disponible pour le premier objectif à 3:00.",
@@ -1540,7 +1570,12 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "Conteste l'objectif à quatre et laisse le cinquième défendre contre les mercenaires adverses — c'est le moment où ils poussent.",
-        "en": "Contest the objective four-strong and leave the fifth to defend against enemy mercenaries — that is when they push."
+        "en": "Contest the objective four-strong and leave the fifth to defend against enemy mercenaries — that is when they push.",
+        "retenir": {
+          "fr": "À quatre sur l'objectif",
+          "en": "Four on the objective",
+          "ordre": 2
+        }
       },
       {
         "fr": "Une terreur de jardin qui neutralise les structures ouvre la porte : plonge pendant que la prolifération tient.",
@@ -1548,7 +1583,12 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "En défense, détruis la prolifération en priorité. Tant qu'elle tient, tes tours ne tirent pas.",
-        "en": "On defence, destroy the Overgrowth first. While it stands, your towers do not fire."
+        "en": "On defence, destroy the Overgrowth first. While it stands, your towers do not fire.",
+        "retenir": {
+          "fr": "En défense, vise la prolifération",
+          "en": "On defence, hit the Overgrowth",
+          "ordre": 3
+        }
       },
       {
         "fr": "Les traîne-racines qui gardent la graine se tuent vite à plusieurs. Seul, l'incantation de six secondes sera interrompue.",
@@ -1556,7 +1596,12 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "La première graine apparaît toujours en bas à gauche ou en bas à droite. Une graine n'est jamais sur la même rangée que la précédente, et trois graines de suite occupent trois colonnes différentes : dès la deuxième, toute la suite est prévisible.",
-        "en": "The first Seed always appears bottom left or bottom right. A Seed is never in the same row as the previous one, and three Seeds in a row take three different columns: from the second one on, the whole sequence is predictable."
+        "en": "The first Seed always appears bottom left or bottom right. A Seed is never in the same row as the previous one, and three Seeds in a row take three different columns: from the second one on, the whole sequence is predictable.",
+        "retenir": {
+          "fr": "Anticipe la prochaine graine",
+          "en": "Predict the next Seed",
+          "ordre": 1
+        }
       },
       {
         "fr": "Pas prêt à contester ? Ne tue pas les traîne-racines : ils ralentiront l'adversaire pendant que ton équipe se regroupe.",
@@ -2043,7 +2088,12 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "Les camps de reconnaissance réapparaissent une seconde après avoir été pris. Repasse dessus dès que tu passes à côté.",
-        "en": "Recon Camps come back one second after being taken. Retake them every time you walk past."
+        "en": "Recon Camps come back one second after being taken. Retake them every time you walk past.",
+        "retenir": {
+          "fr": "Reprends la vision sans arrêt",
+          "en": "Keep retaking vision",
+          "ordre": 2
+        }
       },
       {
         "fr": "Garde les tourelles du camp de fortification pour la fin de partie plutôt que de les poser tôt : 90 dégâts par seconde pendant 45 secondes pèsent plus lourd sur une base entamée.",
@@ -2051,23 +2101,24 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "Un seul héros suffit à faire avancer le convoi. Les quatre autres valent mieux ailleurs — sauf si la course est serrée.",
-        "en": "One Hero is enough to move the payload. The other four are worth more elsewhere — unless the race is close."
+        "en": "One Hero is enough to move the payload. The other four are worth more elsewhere — unless the race is close.",
+        "retenir": {
+          "fr": "Un seul héros sur le convoi",
+          "en": "One Hero on the Payload",
+          "ordre": 1
+        }
       },
       {
         "fr": "À haut niveau, il est courant d'ignorer complètement la zone d'objectif et de pousser ailleurs pendant que l'adversaire escorte.",
         "en": "At a high level it is common to ignore the objective area entirely and push elsewhere while the enemy escorts."
       },
       {
-        "fr": "Tant que le convoi n'est pas apparu, son emplacement au centre est un trou : on ne passe pas par le milieu. L'équipe qui tient les deux camps de reconnaissance voit alors chaque passage d'un côté à l'autre.",
-        "en": "Until the Payload spawns, its spot in the centre is a hole: you cannot cut through the middle. The team holding both Recon Camps then sees every crossing from one side to the other."
+        "fr": "Tant que le convoi n'est pas là, la plateforme centrale est infranchissable : il faut la contourner. Avec les deux camps de reconnaissance, ton équipe voit les passages de chaque côté.",
+        "en": "Until the Payload arrives, the central platform is impassable: you have to go around it. With both Recon Camps, your team sees the paths on either side."
       },
       {
         "fr": "Le samouraï vise le héros le plus proche : attire sa taillade vers un mur pour épargner tes alliés.",
         "en": "The Samurai targets the closest Hero: bait its slash towards a wall to spare your allies."
-      },
-      {
-        "fr": "Si les deux camps sont disponibles, commence par celui du samouraï : il réapparaîtra plus tôt.",
-        "en": "If both camps are up, start with the Samurai: it will respawn sooner."
       },
       {
         "fr": "Chaque capture d'un camp de reconnaissance rapporte de l'expérience : laisse l'adversaire le nettoyer et vole-le à la dernière seconde.",
@@ -2075,7 +2126,12 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "Même près de livrer le convoi, recule si l'adversaire a l'avantage — sauf si sa propre livraison lui offrirait la victoire.",
-        "en": "Even close to delivering the Payload, back off if the enemy has the advantage — unless their own delivery would win them the game."
+        "en": "Even close to delivering the Payload, back off if the enemy has the advantage — unless their own delivery would win them the game.",
+        "retenir": {
+          "fr": "Ne meurs pas pour livrer",
+          "en": "Don't die for a delivery",
+          "ordre": 3
+        }
       },
       {
         "fr": "Les tirs du convoi visent la voie la moins entamée. Forts et bastions ne sont visés qu'une fois leurs tours et leurs portes tombées.",
@@ -2421,7 +2477,12 @@ const BATTLEGROUNDS = [
     "tips": [
       {
         "fr": "Si personne ne conteste, sortir du point à 74 % suffit : il gagne encore 26 % tout seul et le méca est à toi. Pour attendre tes alliés avant de le lancer, sors avant 74 %.",
-        "en": "If nobody contests, stepping off the point at 74% is enough: it gains another 26% on its own and the mech is yours. To wait for your allies before triggering it, step off before 74%."
+        "en": "If nobody contests, stepping off the point at 74% is enough: it gains another 26% on its own and the mech is yours. To wait for your allies before triggering it, step off before 74%.",
+        "retenir": {
+          "fr": "74 % suffisent",
+          "en": "74% is enough",
+          "ordre": 1
+        }
       },
       {
         "fr": "Le poing-fusée du pilote neutralise une structure pendant 4 secondes et tue les serviteurs d'un coup. La charge inflige 500 % de dégâts supplémentaires aux bâtiments.",
@@ -2437,7 +2498,12 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "Place les héros les plus résistants sur le point : la capture demande d'y rester, pas d'y gagner un combat.",
-        "en": "Put your most durable Heroes on the point: capturing asks you to stay, not to win a fight there."
+        "en": "Put your most durable Heroes on the point: capturing asks you to stay, not to win a fight there.",
+        "retenir": {
+          "fr": "Les plus résistants sur le point",
+          "en": "Tanky Heroes on the point",
+          "ordre": 2
+        }
       },
       {
         "fr": "À haut niveau, beaucoup d'équipes ignorent l'objectif et vont chercher la valeur ailleurs, en défendant contre le véhicule par le placement.",
@@ -2461,7 +2527,12 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "Un véhicule a deux ressources, sa vie et sa durée. S'il expire avec beaucoup de vie, tu as joué trop prudemment ; s'il meurt tôt, trop agressivement.",
-        "en": "A vehicle has two resources, its Health and its duration. If it times out with lots of Health, you played too safe; if it dies early, too aggressively."
+        "en": "A vehicle has two resources, its Health and its duration. If it times out with lots of Health, you played too safe; if it dies early, too aggressively.",
+        "retenir": {
+          "fr": "Use le méca jusqu'au bout",
+          "en": "Get full value from the mech",
+          "ordre": 3
+        }
       }
     ],
     "hotspots": [
@@ -2887,11 +2958,21 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "Détruis les clochers adverses avant une phase d'autels : chaque clocher tenu ajoute un point de dégât par autel capturé.",
-        "en": "Destroy enemy Bell Towers before an Altar phase: each tower held adds one damage per Altar captured."
+        "en": "Destroy enemy Bell Towers before an Altar phase: each tower held adds one damage per Altar captured.",
+        "retenir": {
+          "fr": "Les clochers avant les autels",
+          "en": "Bell Towers before Altars",
+          "ordre": 1
+        }
       },
       {
         "fr": "Le six-cap se tente quand trois adversaires ou plus sont morts : capturer tous les clochers restants en même temps lance un bombardement qui ne s'arrête qu'à la perte d'une tour.",
-        "en": "Go for the six-cap when three or more enemies are dead: capturing every remaining tower at once starts a bombardment that only stops when you lose one."
+        "en": "Go for the six-cap when three or more enemies are dead: capturing every remaining tower at once starts a bombardment that only stops when you lose one.",
+        "retenir": {
+          "fr": "Le six-cap à trois morts",
+          "en": "Six-cap on three kills",
+          "ordre": 2
+        }
       },
       {
         "fr": "Les sapeurs escortés jusqu'à la zone mortelle adverse lancent leur tête sur l'idole : 1 point chacun, 3 en tout, quel que soit le nombre de clochers tenus.",
@@ -2915,7 +2996,12 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "Ne prends le cavalier sans tête que si l'idole adverse a 4 points de vie ou moins, ou si l'adversaire pourrait s'en servir pour gagner. Le reste du temps, frapper les structures rapporte plus.",
-        "en": "Only take the Headless Horseman if the enemy Core has 4 Health or less, or if the enemy could use it to win. The rest of the time, hitting structures pays more."
+        "en": "Only take the Headless Horseman if the enemy Core has 4 Health or less, or if the enemy could use it to win. The rest of the time, hitting structures pays more.",
+        "retenir": {
+          "fr": "Le cavalier, seulement pour finir",
+          "en": "The Horseman, only to finish",
+          "ordre": 3
+        }
       },
       {
         "fr": "Si tu reprends le clocher du bas, défends-le : l'adversaire ne doit pas le récupérer gratuitement avant la phase suivante.",
@@ -3369,7 +3455,12 @@ const BATTLEGROUNDS = [
     "tips": [
       {
         "fr": "Sois en place 30 à 40 secondes avant l'activation. Cinq secondes de retard offrent 10 gardiens à l'adversaire ; dix secondes, 20 — soit un dominateur presque gratuit.",
-        "en": "Be in place 30 to 40 seconds before activation. Five seconds late gifts the enemy 10 Guardians; ten seconds, 20 — very nearly a free Punisher."
+        "en": "Be in place 30 to 40 seconds before activation. Five seconds late gifts the enemy 10 Guardians; ten seconds, 20 — very nearly a free Punisher.",
+        "retenir": {
+          "fr": "Sois en avance",
+          "en": "Be early",
+          "ordre": 1
+        }
       },
       {
         "fr": "Trois dominateurs possibles : l'arcanique et ses rayons tournants, le glacial et ses bombes qui immobilisent et neutralisent les structures, le mortier et ses bombes incendiaires.",
@@ -3405,11 +3496,21 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "Les gardiens te suivent : regroupe-les en te déplaçant, puis achève-les avec des zones. L'adversaire essaiera de te voler les derniers coups — fais de même.",
-        "en": "Guardians follow you: group them up by moving around, then finish them with area damage. The enemy will try to steal last hits — do the same."
+        "en": "Guardians follow you: group them up by moving around, then finish them with area damage. The enemy will try to steal last hits — do the same.",
+        "retenir": {
+          "fr": "Regroupe les gardiens",
+          "en": "Group the Guardians",
+          "ordre": 2
+        }
       },
       {
         "fr": "Objectif perdu : recule et tue le dominateur vite, sans mourir. Ne t'acharne pas à sauver une structure presque détruite.",
-        "en": "Objective lost: fall back and kill the Punisher quickly, without dying. Do not fight to save a structure that is nearly gone."
+        "en": "Objective lost: fall back and kill the Punisher quickly, without dying. Do not fight to save a structure that is nearly gone.",
+        "retenir": {
+          "fr": "Objectif perdu : ne meurs pas",
+          "en": "Lost objective: don't die",
+          "ordre": 3
+        }
       },
       {
         "fr": "Utilise la fontaine avant 1:00 : elle sera de nouveau prête pour le premier sanctuaire à 3:00.",
@@ -3825,7 +3926,12 @@ const BATTLEGROUNDS = [
     "tips": [
       {
         "fr": "L'objectif tombe à 3:00, puis 1:45 après la mort du dernier Immortel parti dans une voie. Arriver cinq secondes en retard offre 25 % d'avance à l'adversaire ; dix secondes, 50 %.",
-        "en": "The objective starts at 3:00, then 1:45 after the last laning Immortal dies. Showing up five seconds late hands the enemy a 25% lead; ten seconds, 50%."
+        "en": "The objective starts at 3:00, then 1:45 after the last laning Immortal dies. Showing up five seconds late hands the enemy a 25% lead; ten seconds, 50%.",
+        "retenir": {
+          "fr": "Sois à l'heure",
+          "en": "Be on time",
+          "ordre": 1
+        }
       },
       {
         "fr": "Les deux Immortels ne se blessent pas entre eux. Seuls les héros peuvent entamer celui d'en face — frapper le tien ne sert à rien.",
@@ -3837,7 +3943,12 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "À 50 % de vie, les Immortels mettent dix secondes à échanger leurs places, et sont intouchables pendant ce temps. C'est la fenêtre pour se replacer, se soigner ou prendre un camp.",
-        "en": "At 50% health the Immortals take ten seconds to swap places, and cannot be damaged meanwhile. That is the window to reposition, heal, or take a camp."
+        "en": "At 50% health the Immortals take ten seconds to swap places, and cannot be damaged meanwhile. That is the window to reposition, heal, or take a camp.",
+        "retenir": {
+          "fr": "Profite de l'échange de places",
+          "en": "Use the swap",
+          "ordre": 3
+        }
       },
       {
         "fr": "Leurs deux attaques ont 14 secondes de recharge, 16 une fois dans une voie : l'une projette et étourdit une demi-seconde, l'autre frappe une zone après deux secondes et étourdit deux secondes. Les deux tuent un serviteur d'un seul coup.",
@@ -3865,7 +3976,12 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "Les icônes de la minicarte, visibles bien avant la phase, désignent l'Immortel à attaquer (haches croisées) et celui à défendre (bouclier).",
-        "en": "The minimap icons, visible well before the phase, mark the Immortal to attack (crossed axes) and the one to defend (shield)."
+        "en": "The minimap icons, visible well before the phase, mark the Immortal to attack (crossed axes) and the one to defend (shield).",
+        "retenir": {
+          "fr": "Repère le bon Immortel",
+          "en": "Find the right Immortal",
+          "ordre": 2
+        }
       },
       {
         "fr": "Les buissons aident à choisir : près de buissons de leur couleur, les Immortels se défendent mieux ; près de buissons de la couleur opposée, la course est plus facile.",
@@ -4223,7 +4339,12 @@ const BATTLEGROUNDS = [
     "tips": [
       {
         "fr": "Dès que tu portes 10 gemmes ou plus, va payer. Mourir avec, c'est tout perdre d'un coup.",
-        "en": "As soon as you carry 10 Gems or more, go and pay. Dying with them loses the lot at once."
+        "en": "As soon as you carry 10 Gems or more, go and pay. Dying with them loses the lot at once.",
+        "retenir": {
+          "fr": "Paie dès 10 gemmes",
+          "en": "Pay at 10 Gems",
+          "ordre": 1
+        }
       },
       {
         "fr": "Prends les camps à 1:05, ou cinq secondes après l'apparition d'une vague : les mercenaires arrivent alors devant tes serviteurs.",
@@ -4251,11 +4372,21 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "Appuie sur Tab pour voir quel adversaire porte le plus de gemmes : empêche-le de payer, ou tue-le quand personne n'est là pour les ramasser.",
-        "en": "Press Tab to see which enemy carries the most Gems: stop them from paying, or kill them when nobody is around to pick them up."
+        "en": "Press Tab to see which enemy carries the most Gems: stop them from paying, or kill them when nobody is around to pick them up.",
+        "retenir": {
+          "fr": "Surveille le porteur adverse",
+          "en": "Watch the enemy carrier",
+          "ordre": 2
+        }
       },
       {
         "fr": "Quand ton équipe paie, donne de la vision dans les buissons proches : une embuscade fait tout perdre.",
-        "en": "When your team pays, get vision in the nearby bushes: an ambush costs everything."
+        "en": "When your team pays, get vision in the nearby bushes: an ambush costs everything.",
+        "retenir": {
+          "fr": "Éclaire les buissons avant de payer",
+          "en": "Check the bushes before paying",
+          "ordre": 3
+        }
       },
       {
         "fr": "Entre la voie du milieu et celle du haut, pas besoin de monture : elles sont toutes proches.",
@@ -4656,7 +4787,12 @@ const BATTLEGROUNDS = [
     "tips": [
       {
         "fr": "Pendant une phase, place au moins un héros sur chaque temple : il commence à tirer tout de suite au lieu d'attendre le regroupement.",
-        "en": "During a phase, put at least one Hero on each Temple: it starts firing immediately instead of waiting for the team to gather."
+        "en": "During a phase, put at least one Hero on each Temple: it starts firing immediately instead of waiting for the team to gather.",
+        "retenir": {
+          "fr": "Un héros sur chaque temple",
+          "en": "One Hero per Temple",
+          "ordre": 1
+        }
       },
       {
         "fr": "Un temple abandonné tire encore deux fois avant de s'éteindre. Lâcher au dernier moment coûte moins cher qu'on ne croit.",
@@ -4664,7 +4800,12 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "Devant en structures, échange les temples et évite les combats d'équipe. Derrière, provoque-les : laisser passer une phase entière creuse l'écart.",
-        "en": "Ahead on structures, trade Temples and avoid team fights. Behind, start them: letting a whole phase through widens the gap."
+        "en": "Ahead on structures, trade Temples and avoid team fights. Behind, start them: letting a whole phase through widens the gap.",
+        "retenir": {
+          "fr": "Devant, évite les combats",
+          "en": "When ahead, avoid fights",
+          "ordre": 3
+        }
       },
       {
         "fr": "La tour de guet entre le milieu et le haut donne la vision sur le temple du milieu. C'est elle qui dit si la phase est contestée.",
@@ -4692,7 +4833,12 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "La deuxième phase n'a qu'un temple : c'est celle qu'il faut gagner. Abîmer les structures du haut avant la première aide à y abattre le fort avec le temple du haut.",
-        "en": "The second phase has only one Temple: that is the one to win. Damaging top structures before the first phase helps take the top Fort with the top Temple."
+        "en": "The second phase has only one Temple: that is the one to win. Damaging top structures before the first phase helps take the top Fort with the top Temple.",
+        "retenir": {
+          "fr": "Gagne la deuxième phase",
+          "en": "Win the second phase",
+          "ordre": 2
+        }
       },
       {
         "fr": "Tue d'abord les défenseurs de ton côté du temple : tu prendras moins de dégâts quand l'adversaire arrivera.",
@@ -5138,7 +5284,12 @@ const BATTLEGROUNDS = [
     "tips": [
       {
         "fr": "Va payer dès que tu portes 5 doublons ou plus. Mourir avec, c'est en semer la moitié sur place.",
-        "en": "Go and pay as soon as you carry 5 Doubloons or more. Dying with them scatters half of them."
+        "en": "Go and pay as soon as you carry 5 Doubloons or more. Dying with them scatters half of them.",
+        "retenir": {
+          "fr": "Paie dès 5 doublons",
+          "en": "Pay at 5 Doubloons",
+          "ordre": 1
+        }
       },
       {
         "fr": "Le premier bombardement fait presque tomber deux tours, une porte et un fort. Casse une tour avant, et le fort tombe pour de bon.",
@@ -5162,7 +5313,12 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "Prends les camps à doublons dès qu'ils réapparaissent : ils se font seul et rapportent 2 doublons chacun.",
-        "en": "Take the Doubloon Camps whenever they respawn: anyone can solo them and they are worth 2 Doubloons each."
+        "en": "Take the Doubloon Camps whenever they respawn: anyone can solo them and they are worth 2 Doubloons each.",
+        "retenir": {
+          "fr": "Prends les camps à doublons",
+          "en": "Take the Doubloon Camps",
+          "ordre": 2
+        }
       },
       {
         "fr": "Confie les doublons aux héros mobiles : ils échappent plus facilement aux combats et évitent d'en semer la moitié en mourant.",
@@ -5170,7 +5326,12 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "Les doublons tombés au sol ne disparaissent pas : l'adversaire peut les ramasser. Appuie sur Tab pour voir qui en porte le plus en face.",
-        "en": "Doubloons dropped on the ground do not disappear: the enemy can pick them up. Press Tab to see who carries the most on their side."
+        "en": "Doubloons dropped on the ground do not disappear: the enemy can pick them up. Press Tab to see who carries the most on their side.",
+        "retenir": {
+          "fr": "Surveille le porteur adverse",
+          "en": "Watch the enemy carrier",
+          "ordre": 3
+        }
       },
       {
         "fr": "Profite d'un bombardement pour prendre des camps : la pression sur les voies latérales aidera à payer le suivant.",
@@ -5717,15 +5878,30 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "Premier dragon : vise deux tours et si possible un fort dans une voie latérale. Deuxième dragon : va chercher un fort dans l'autre.",
-        "en": "First Dragon: aim for two Towers and if possible a Fort in a side lane. Second Dragon: go for a Fort in the other one."
+        "en": "First Dragon: aim for two Towers and if possible a Fort in a side lane. Second Dragon: go for a Fort in the other one.",
+        "retenir": {
+          "fr": "Choisis tes cibles",
+          "en": "Pick your targets",
+          "ordre": 2
+        }
       },
       {
         "fr": "Prends le camp de siège à 0:42 et le camp de bruisers à 1:30 pour qu'ils arrivent avec les vagues.",
-        "en": "Take the Siege Camp at 0:42 and the Bruiser Camp at 1:30 so they arrive with the waves."
+        "en": "Take the Siege Camp at 0:42 and the Bruiser Camp at 1:30 so they arrive with the waves.",
+        "retenir": {
+          "fr": "Cale tes camps sur les vagues",
+          "en": "Time camps with the waves",
+          "ordre": 3
+        }
       },
       {
         "fr": "À l'apparition des sanctuaires, place un héros résistant sur chacun : la capture demande de tenir, pas de gagner un duel.",
-        "en": "When the Shrines appear, put a durable Hero on each: capturing asks you to hold, not to win a duel."
+        "en": "When the Shrines appear, put a durable Hero on each: capturing asks you to hold, not to win a duel.",
+        "retenir": {
+          "fr": "Un résistant par sanctuaire",
+          "en": "One tanky Hero per Shrine",
+          "ordre": 1
+        }
       },
       {
         "fr": "La fontaine s'utilise dès qu'elle est prête plutôt que d'être gardée pour l'objectif : celui-ci revient trop souvent pour qu'on l'attende.",
@@ -6193,7 +6369,12 @@ const BATTLEGROUNDS = [
     "tips": [
       {
         "fr": "Soixante-dix secondes de malédiction, c'est long. Pousse les voies latérales pendant qu'elle tient plutôt que de chercher le combat au centre.",
-        "en": "Seventy seconds of Curse is a long time. Push the side lanes while it holds rather than looking for a fight at the centre."
+        "en": "Seventy seconds of Curse is a long time. Push the side lanes while it holds rather than looking for a fight at the centre.",
+        "retenir": {
+          "fr": "Adversaire maudit : pousse les côtés",
+          "en": "Enemy cursed: push the sides",
+          "ordre": 2
+        }
       },
       {
         "fr": "Des forts qui ne tirent pas, c'est l'occasion de plonger : ce qui est suicidaire le reste du temps devient gratuit.",
@@ -6201,7 +6382,12 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "Conteste les tributs à quatre et laisse le cinquième défendre contre les mercenaires adverses.",
-        "en": "Contest Tributes four-strong and leave the fifth to defend against enemy mercenaries."
+        "en": "Contest Tributes four-strong and leave the fifth to defend against enemy mercenaries.",
+        "retenir": {
+          "fr": "À quatre sur les tributs",
+          "en": "Four on the Tributes",
+          "ordre": 1
+        }
       },
       {
         "fr": "Nettoie un camp dès 0:30, en fonction du prochain tribut. S'il est du côté de ton camp de siège, prends le camp de bruisers et capture-le à 1:00 : il part devant tes serviteurs. Sinon, prends le camp de siège et capture-le à 1:05 : il part derrière eux.",
@@ -6217,7 +6403,12 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "À deux tributs, si tu viens d'éliminer l'équipe adverse sur le troisième, ne le ramasse pas tout de suite : prends d'abord un camp de boss, puis le tribut. La malédiction tombera avec le golem en voie.",
-        "en": "On two Tributes, if you have just wiped the enemy team at the third, do not collect it straight away: take a Boss Camp first, then the Tribute. The Curse lands with the Golem in lane."
+        "en": "On two Tributes, if you have just wiped the enemy team at the third, do not collect it straight away: take a Boss Camp first, then the Tribute. The Curse lands with the Golem in lane.",
+        "retenir": {
+          "fr": "Le boss avant le troisième tribut",
+          "en": "Boss before the third Tribute",
+          "ordre": 3
+        }
       },
       {
         "fr": "Les deux tours de guet, près des camps de siège, donnent la vision sur les chemins qui mènent aux tributs. On les capture en restant dans la zone ; elles redeviennent neutres après 45 secondes sans personne.",
@@ -6750,11 +6941,21 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "Tiens au moins une balise, et tiens-la longtemps sans mourir. Contester les deux à cinq revient souvent à n'en garder aucune.",
-        "en": "Hold at least one Beacon, and hold it a long time without dying. Contesting both five-strong often means keeping neither."
+        "en": "Hold at least one Beacon, and hold it a long time without dying. Contesting both five-strong often means keeping neither.",
+        "retenir": {
+          "fr": "Une balise, mais longtemps",
+          "en": "One Beacon, held long",
+          "ordre": 1
+        }
       },
       {
         "fr": "Si l'adversaire s'engage en haut, va prendre celle du bas plutôt que de suivre.",
-        "en": "If the enemy commits at the top, go and take the bottom one rather than following."
+        "en": "If the enemy commits at the top, go and take the bottom one rather than following.",
+        "retenir": {
+          "fr": "Ils vont en haut ? Va en bas",
+          "en": "They go top? Go bottom",
+          "ordre": 2
+        }
       },
       {
         "fr": "À 0:30, ou juste après la mort des vagues, nettoie le camp de bruisers allié. Le camp de siège se prend à 1:10 pour arriver avec la vague.",
@@ -6774,7 +6975,12 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "Objectif gagné de loin (100 % contre 25 %) : pousse avec ta vague. Gagné de peu (100 % contre 75 %) : défends contre celle d'en face, sauf si la tienne peut finir l'idole.",
-        "en": "Objective won by a lot (100% against 25%): push with your wave. Won narrowly (100% against 75%): defend against theirs, unless yours can finish the Core."
+        "en": "Objective won by a lot (100% against 25%): push with your wave. Won narrowly (100% against 75%): defend against theirs, unless yours can finish the Core.",
+        "retenir": {
+          "fr": "Pousse ou défends selon le score",
+          "en": "Push or defend by the score",
+          "ordre": 3
+        }
       },
       {
         "fr": "Les zergs résistent à 50 % aux contrôles. Les gardiens et les ultralisks larguent des capsules avec 3 zerglings et 1 hydralisk : envoie tes meilleurs nettoyeurs de vague contre la vague adverse.",
@@ -7250,11 +7456,21 @@ const BATTLEGROUNDS = [
     "tips": [
       {
         "fr": "Vise au moins la moitié des ogives disponibles. Le reste du travail consiste à harceler ceux qui ramassent et à interrompre ceux qui lancent.",
-        "en": "Aim for at least half the available Warheads. The rest of the job is harassing whoever is picking up and interrupting whoever is launching."
+        "en": "Aim for at least half the available Warheads. The rest of the job is harassing whoever is picking up and interrupting whoever is launching.",
+        "retenir": {
+          "fr": "La moitié des ogives, au moins",
+          "en": "At least half the Warheads",
+          "ordre": 1
+        }
       },
       {
         "fr": "Garde les ogives pour la fin : trois d'entre elles font environ 110 % de la vie d'une idole, bouclier de 50 % compris.",
-        "en": "Save Warheads for the endgame: three of them deal roughly 110% of a Core's health, 50% shield included."
+        "en": "Save Warheads for the endgame: three of them deal roughly 110% of a Core's health, 50% shield included.",
+        "retenir": {
+          "fr": "Garde des ogives pour la fin",
+          "en": "Save Warheads for the end",
+          "ordre": 3
+        }
       },
       {
         "fr": "Les fenêtres de tir suivent les vagues. Pour un fort ou une tour : :09 et :39 au milieu, :16 et :46 en haut, :17 et :57 en bas.",
@@ -7274,7 +7490,12 @@ const BATTLEGROUNDS = [
       },
       {
         "fr": "Une ogive non lancée est perdue à la mort. Entre la garder et la tirer sur une tour, tirer vaut toujours mieux que mourir avec.",
-        "en": "An unlaunched Warhead is lost on death. Between holding it and firing it at a Tower, firing always beats dying with it."
+        "en": "An unlaunched Warhead is lost on death. Between holding it and firing it at a Tower, firing always beats dying with it.",
+        "retenir": {
+          "fr": "Tire plutôt que de mourir avec",
+          "en": "Fire rather than die with it",
+          "ordre": 2
+        }
       },
       {
         "fr": "Une ogive cesse de monter en puissance dès qu'elle est ramassée : celle prise à 3:05 frappe environ 700 points de moins que celle prise à 13:05.",

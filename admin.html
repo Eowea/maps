@@ -1690,16 +1690,35 @@ function renderTipsTab(bg){
         <div class="field"><label>Conseil (FR)</label><textarea oninput="setNested(BATTLEGROUNDS[${i}].tips[${ti}],'fr',this.value)">${escapeHtml(tip.fr)}</textarea></div>
         <div class="field"><label>Conseil (EN)</label><textarea oninput="setNested(BATTLEGROUNDS[${i}].tips[${ti}],'en',this.value)">${escapeHtml(tip.en)}</textarea></div>
       </div>
+      <div class="field"><label>Les 3 à retenir</label>
+        <select onchange="setTipRetenir(${ti}, Number(this.value))">
+          ${['Non', 'Numéro 1', 'Numéro 2', 'Numéro 3'].map((nom, n) => `<option value="${n}" ${(tip.retenir?.ordre || 0) === n ? 'selected' : ''}>${nom}</option>`).join('')}
+        </select>
+      </div>
+      ${tip.retenir?.ordre ? `<div class="row">
+        <div class="field"><label>Titre court (FR)</label><input value="${escapeHtml(tip.retenir.fr)}" oninput="setNested(BATTLEGROUNDS[${i}].tips[${ti}],'retenir.fr',this.value)" /></div>
+        <div class="field"><label>Titre court (EN)</label><input value="${escapeHtml(tip.retenir.en)}" oninput="setNested(BATTLEGROUNDS[${i}].tips[${ti}],'retenir.en',this.value)" /></div>
+      </div>` : ''}
     </div>
   `).join('');
   return `
     <div class="card">
       <h3>Conseils</h3>
-      <small class="help" style="margin-top:-4px;margin-bottom:10px;">Liste à puces affichée dans la carte « Conseils » de la fiche. Glisse la poignée ⠿ pour changer l'ordre.</small>
+      <small class="help" style="margin-top:-4px;margin-bottom:10px;">Liste à puces affichée dans la carte « Conseils » de la fiche. Glisse la poignée ⠿ pour changer l'ordre. Les conseils numérotés de 1 à 3 passent dans le cadre « Les 3 à retenir », avec leur titre court.</small>
       ${html || '<p style="color:var(--text-dim);font-size:13px;">Aucun conseil.</p>'}
       <button class="list-add-btn" onclick="addTip()">+ Ajouter un conseil</button>
     </div>
   `;
+}
+// Un numéro ne sert qu'une fois : le conseil qui l'avait prend l'ancien numéro de celui-ci
+// (ou sort du cadre, en gardant son titre pour plus tard).
+function setTipRetenir(ti, ordre){
+  const tips = BATTLEGROUNDS[currentMapIndex].tips;
+  const ancien = tips[ti].retenir?.ordre || 0;
+  const occupant = ordre && tips.find(t => t !== tips[ti] && t.retenir?.ordre === ordre);
+  if (occupant) occupant.retenir.ordre = ancien;
+  tips[ti].retenir = { fr:'', en:'', ...tips[ti].retenir, ordre };
+  markDirty(); renderMapPanel();
 }
 function addTip(){
   BATTLEGROUNDS[currentMapIndex].tips.push({fr:'',en:''});

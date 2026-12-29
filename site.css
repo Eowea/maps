@@ -470,3 +470,19 @@ a:hover > .vignette img { scale: 1.04; }
 .attente { margin-top: 20px; padding: 24px; display: grid; gap: 12px; animation: attente 0s 4s both; }
 :root.autre-langue .est-statique { visibility: hidden; }
 @keyframes attente { from { visibility: hidden; } to { visibility: visible; } }
+
+/* ── Les 3 à retenir ── */
+.carte-retenir { margin-bottom: 20px; }
+.retenir { display: grid; grid-template-columns: repeat(3, 1fr); counter-reset: retenir; list-style: none; margin: 0; padding: 0; }
+.retenir li { counter-increment: retenir; display: grid; grid-template-columns: auto 1fr; align-content: start; align-items: center; gap: 8px 12px; padding-inline: 24px; }
+.retenir li:first-child { padding-left: 0; }
+.retenir li:last-child { padding-right: 0; }
+.retenir li + li { border-left: 1px solid var(--cadre); }
+.retenir li::before { content: counter(retenir); display: grid; place-items: center; width: 34px; height: 38px; font-weight: 800; font-size: 18px; color: #fff; background: #6d5fd0; clip-path: var(--hexa); }
+.retenir strong { font-size: 18px; line-height: 1.25; color: #a9cbff; }
+.retenir p { grid-column: 1 / -1; margin: 0; }
+@media (max-width: 960px) {
+  .retenir { grid-template-columns: 1fr; gap: 18px; }
+  .retenir li { padding-inline: 0; }
+  .retenir li + li { border-left: 0; border-top: 1px solid var(--cadre); padding-top: 18px; }
+}
