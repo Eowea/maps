@@ -381,7 +381,7 @@ const BATTLEGROUNDS = [
           "fr": "Un au centre de chaque voie. Trois sapeurs qui foncent sur la première structure venue et explosent dessus. Disponible à 0:30, réapparaît 2:30 après avoir été pris. Un étourdissement, un silence ou une projection suffit à interrompre leur course.",
           "en": "One in the middle of each lane. Three Sappers that sprint at the nearest structure and explode on it. Available at 0:30, respawns 2:30 after being taken. A stun, a silence or a knockback is enough to stop their run."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/1.jpg"
       },
       {
         "id": "pmutmu1e8000",
@@ -396,7 +396,7 @@ const BATTLEGROUNDS = [
           "fr": "Un au centre de chaque voie. Trois sapeurs qui foncent sur la première structure venue et explosent dessus. Disponible à 0:30, réapparaît 2:30 après avoir été pris. Un étourdissement, un silence ou une projection suffit à interrompre leur course.",
           "en": "One in the middle of each lane. Three Sappers that sprint at the nearest structure and explode on it. Available at 0:30, respawns 2:30 after being taken. A stun, a silence or a knockback is enough to stop their run."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/2.jpg"
       },
       {
         "id": "p2",
@@ -411,7 +411,7 @@ const BATTLEGROUNDS = [
           "fr": "À gauche de la voie du haut et à droite de la voie du bas. Deux géants qui lancent des rochers esquivables et infligent 100 % de dégâts supplémentaires aux structures, sans avoir besoin de s'en approcher. Disponible à 0:30, réapparaît 3:00 après avoir été pris.",
           "en": "Left side of the top lane, right side of the bottom lane. Two Siege Giants that throw dodgeable boulders and deal 100% bonus damage to structures, without having to close in. Available at 0:30, respawns 3:00 after being taken."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/3.jpg"
       },
       {
         "id": "pmutmu1e8001",
@@ -426,7 +426,7 @@ const BATTLEGROUNDS = [
           "fr": "À gauche de la voie du haut et à droite de la voie du bas. Deux géants qui lancent des rochers esquivables et infligent 100 % de dégâts supplémentaires aux structures, sans avoir besoin de s'en approcher. Disponible à 0:30, réapparaît 3:00 après avoir été pris.",
           "en": "Left side of the top lane, right side of the bottom lane. Two Siege Giants that throw dodgeable boulders and deal 100% bonus damage to structures, without having to close in. Available at 0:30, respawns 3:00 after being taken."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/4.jpg"
       },
       {
         "id": "pmutmu1e8002",
@@ -441,7 +441,7 @@ const BATTLEGROUNDS = [
           "fr": "L'un des quatre puits de la mine : au milieu de la voie du haut, au milieu de celle du bas, et près de chaque tour de guet. On y entre en interagissant avec le puits. Sous terre, la vision des héros tombe de 12 à 6,5.",
           "en": "One of the four Mine Shafts: middle of the top lane, middle of the bottom lane, and near each Watch Tower. Interact with the shaft to go in. Underground, Hero vision drops from 12 to 6.5."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/5.jpg"
       },
       {
         "id": "pmutmu1e8003",
@@ -456,7 +456,7 @@ const BATTLEGROUNDS = [
           "fr": "L'un des quatre puits de la mine : au milieu de la voie du haut, au milieu de celle du bas, et près de chaque tour de guet. On y entre en interagissant avec le puits. Sous terre, la vision des héros tombe de 12 à 6,5.",
           "en": "One of the four Mine Shafts: middle of the top lane, middle of the bottom lane, and near each Watch Tower. Interact with the shaft to go in. Underground, Hero vision drops from 12 to 6.5."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/6.jpg"
       },
       {
         "id": "pmutmu1e8004",
@@ -471,7 +471,7 @@ const BATTLEGROUNDS = [
           "fr": "L'un des quatre puits de la mine : au milieu de la voie du haut, au milieu de celle du bas, et près de chaque tour de guet. On y entre en interagissant avec le puits. Sous terre, la vision des héros tombe de 12 à 6,5.",
           "en": "One of the four Mine Shafts: middle of the top lane, middle of the bottom lane, and near each Watch Tower. Interact with the shaft to go in. Underground, Hero vision drops from 12 to 6.5."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/7.jpg"
       },
       {
         "id": "pmutmu1e8005",
@@ -486,7 +486,7 @@ const BATTLEGROUNDS = [
           "fr": "L'un des quatre puits de la mine : au milieu de la voie du haut, au milieu de celle du bas, et près de chaque tour de guet. On y entre en interagissant avec le puits. Sous terre, la vision des héros tombe de 12 à 6,5.",
           "en": "One of the four Mine Shafts: middle of the top lane, middle of the bottom lane, and near each Watch Tower. Interact with the shaft to go in. Underground, Hero vision drops from 12 to 6.5."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/8.jpg"
       },
       {
         "id": "pmutmu1e8006",
@@ -501,7 +501,7 @@ const BATTLEGROUNDS = [
           "fr": "Près de l'entrée gauche de la mine. Elle donne la vision sur le puits voisin : qui la tient voit qui entre dans la mine et qui en sort. On la capture en restant dans la zone ; elle redevient neutre après 45 secondes sans personne.",
           "en": "Near the left entrance to the Mines. It gives vision of the nearby shaft: whoever holds it sees who goes in and out. Capture it by standing in the area; it turns neutral again after 45 seconds unoccupied."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/9.jpg"
       },
       {
         "id": "pmutmu1e8007",
@@ -516,7 +516,7 @@ const BATTLEGROUNDS = [
           "fr": "Le symétrique de la tour de gauche, près de l'entrée droite de la mine. Même rôle : voir qui emprunte le puits voisin.",
           "en": "The mirror of the left tower, near the right entrance to the Mines. Same job: seeing who uses the nearby shaft."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/10.jpg"
       },
       {
         "id": "pmutmu1e8008",
@@ -531,7 +531,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/11.jpg"
       },
       {
         "id": "pminmutqob2x0",
@@ -540,7 +540,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/mine-hantee/points/12.jpg",
         "x": 15.1,
         "y": 71.3,
         "name": {
@@ -555,7 +555,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/mine-hantee/points/13.jpg",
         "x": 27.5,
         "y": 18.4,
         "name": {
@@ -570,7 +570,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/mine-hantee/points/14.jpg",
         "x": 27,
         "y": 84.3,
         "name": {
@@ -591,7 +591,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/15.jpg"
       },
       {
         "id": "pminmutqob2x3",
@@ -600,7 +600,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/mine-hantee/points/16.jpg",
         "x": 54.4,
         "y": 69.2,
         "name": {
@@ -615,7 +615,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/mine-hantee/points/17.jpg",
         "x": 42.5,
         "y": 16.6,
         "name": {
@@ -630,7 +630,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/mine-hantee/points/18.jpg",
         "x": 42,
         "y": 82.6,
         "name": {
@@ -651,7 +651,7 @@ const BATTLEGROUNDS = [
           "fr": "Au centre de la mine. Il lâche 8 crânes à chaque quart de vie perdu, puis 6 à sa mort : 38 en tout, plus d'un tiers des 110 crânes de la phase.",
           "en": "In the middle of the Mines. It drops 8 skulls for every quarter of health lost, then 6 on death: 38 in total, over a third of the phase's 110 skulls."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/19.jpg"
       },
       {
         "id": "pminmutqob2x7",
@@ -666,7 +666,7 @@ const BATTLEGROUNDS = [
           "fr": "L'un des huit groupes de mineurs morts-vivants, toujours au même endroit. Celui-ci compte quatre mineurs à 2 crânes chacun : 8 crânes.",
           "en": "One of the eight groups of Risen Miners, always in the same spot. This one has four miners worth 2 skulls each: 8 skulls."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/20.jpg"
       },
       {
         "id": "pminmutqob2x8",
@@ -681,7 +681,7 @@ const BATTLEGROUNDS = [
           "fr": "L'un des huit groupes de mineurs morts-vivants, toujours au même endroit. Celui-ci compte quatre mineurs à 2 crânes chacun : 8 crânes.",
           "en": "One of the eight groups of Risen Miners, always in the same spot. This one has four miners worth 2 skulls each: 8 skulls."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/21.jpg"
       },
       {
         "id": "pminmutqob2x9",
@@ -696,7 +696,7 @@ const BATTLEGROUNDS = [
           "fr": "L'un des huit groupes de mineurs morts-vivants, toujours au même endroit. Celui-ci compte quatre mineurs à 2 crânes chacun : 8 crânes.",
           "en": "One of the eight groups of Risen Miners, always in the same spot. This one has four miners worth 2 skulls each: 8 skulls."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/22.jpg"
       },
       {
         "id": "pminmutqob2xa",
@@ -711,7 +711,7 @@ const BATTLEGROUNDS = [
           "fr": "L'un des huit groupes de mineurs morts-vivants, toujours au même endroit. Celui-ci compte quatre mineurs à 2 crânes chacun : 8 crânes.",
           "en": "One of the eight groups of Risen Miners, always in the same spot. This one has four miners worth 2 skulls each: 8 skulls."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/23.jpg"
       },
       {
         "id": "pminmutqob2xb",
@@ -726,7 +726,7 @@ const BATTLEGROUNDS = [
           "fr": "L'un des huit groupes de mineurs morts-vivants, toujours au même endroit. Celui-ci compte cinq mineurs à 2 crânes chacun : 10 crânes.",
           "en": "One of the eight groups of Risen Miners, always in the same spot. This one has five miners worth 2 skulls each: 10 skulls."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/24.jpg"
       },
       {
         "id": "pminmutqob2xc",
@@ -741,7 +741,7 @@ const BATTLEGROUNDS = [
           "fr": "L'un des huit groupes de mineurs morts-vivants, toujours au même endroit. Celui-ci compte cinq mineurs à 2 crânes chacun : 10 crânes.",
           "en": "One of the eight groups of Risen Miners, always in the same spot. This one has five miners worth 2 skulls each: 10 skulls."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/25.jpg"
       },
       {
         "id": "pminmutqob2xd",
@@ -756,7 +756,7 @@ const BATTLEGROUNDS = [
           "fr": "L'un des huit groupes de mineurs morts-vivants, toujours au même endroit. Celui-ci compte cinq mineurs à 2 crânes chacun : 10 crânes.",
           "en": "One of the eight groups of Risen Miners, always in the same spot. This one has five miners worth 2 skulls each: 10 skulls."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/26.jpg"
       },
       {
         "id": "pminmutqob2xe",
@@ -771,7 +771,7 @@ const BATTLEGROUNDS = [
           "fr": "L'un des huit groupes de mineurs morts-vivants, toujours au même endroit. Celui-ci compte cinq mineurs à 2 crânes chacun : 10 crânes.",
           "en": "One of the eight groups of Risen Miners, always in the same spot. This one has five miners worth 2 skulls each: 10 skulls."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/27.jpg"
       },
       {
         "id": "pminmutqob2xf",
@@ -786,7 +786,7 @@ const BATTLEGROUNDS = [
           "fr": "L'une des quatre sorties du souterrain : en haut, en bas, à gauche et à droite. On remonte à la surface en interagissant avec le puits, ou d'un simple ordre de déplacement vers la surface.",
           "en": "One of the four ways out of the underground: top, bottom, left and right. Interact with the shaft, or simply order a move to the surface, to climb back up."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/28.jpg"
       },
       {
         "id": "pminmutqob2xg",
@@ -801,7 +801,7 @@ const BATTLEGROUNDS = [
           "fr": "L'une des quatre sorties du souterrain : en haut, en bas, à gauche et à droite. On remonte à la surface en interagissant avec le puits, ou d'un simple ordre de déplacement vers la surface.",
           "en": "One of the four ways out of the underground: top, bottom, left and right. Interact with the shaft, or simply order a move to the surface, to climb back up."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/29.jpg"
       },
       {
         "id": "pminmutqob2xh",
@@ -816,7 +816,7 @@ const BATTLEGROUNDS = [
           "fr": "L'une des quatre sorties du souterrain : en haut, en bas, à gauche et à droite. On remonte à la surface en interagissant avec le puits, ou d'un simple ordre de déplacement vers la surface.",
           "en": "One of the four ways out of the underground: top, bottom, left and right. Interact with the shaft, or simply order a move to the surface, to climb back up."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/30.jpg"
       },
       {
         "id": "pminmutqob2xi",
@@ -831,7 +831,7 @@ const BATTLEGROUNDS = [
           "fr": "L'une des quatre sorties du souterrain : en haut, en bas, à gauche et à droite. On remonte à la surface en interagissant avec le puits, ou d'un simple ordre de déplacement vers la surface.",
           "en": "One of the four ways out of the underground: top, bottom, left and right. Interact with the shaft, or simply order a move to the surface, to climb back up."
         },
-        "image": ""
+        "image": "assets/maps/mine-hantee/points/31.jpg"
       }
     ]
   },
@@ -1012,7 +1012,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps actifs par phase, un par équipe, en haut puis en bas en alternance : tu sais toujours où se jouera le suivant. Trois secondes d'incantation lancent la capture ; l'adversaire peut la mettre en pause en incantant à son tour, et l'arrêter après trois secondes sans interruption. Des gardes sortent des maisons voisines — un au départ, jusqu'à quatre à la quatrième phase.",
           "en": "Two camps active per phase, one per team, alternating between top and bottom: you always know where the next one will be. A three-second channel starts the capture; the enemy can pause it by channelling in turn, and stop it after three uninterrupted seconds. Guards come out of the nearby houses — one at first, up to four by the fourth phase."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/1.jpg"
       },
       {
         "id": "pmutmu1e800a",
@@ -1027,7 +1027,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps actifs par phase, un par équipe, en haut puis en bas en alternance : tu sais toujours où se jouera le suivant. Trois secondes d'incantation lancent la capture ; l'adversaire peut la mettre en pause en incantant à son tour, et l'arrêter après trois secondes sans interruption. Des gardes sortent des maisons voisines — un au départ, jusqu'à quatre à la quatrième phase.",
           "en": "Two camps active per phase, one per team, alternating between top and bottom: you always know where the next one will be. A three-second channel starts the capture; the enemy can pause it by channelling in turn, and stop it after three uninterrupted seconds. Guards come out of the nearby houses — one at first, up to four by the fourth phase."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/2.jpg"
       },
       {
         "id": "pmutmu1e800b",
@@ -1042,7 +1042,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps actifs par phase, un par équipe, en haut puis en bas en alternance : tu sais toujours où se jouera le suivant. Trois secondes d'incantation lancent la capture ; l'adversaire peut la mettre en pause en incantant à son tour, et l'arrêter après trois secondes sans interruption. Des gardes sortent des maisons voisines — un au départ, jusqu'à quatre à la quatrième phase.",
           "en": "Two camps active per phase, one per team, alternating between top and bottom: you always know where the next one will be. A three-second channel starts the capture; the enemy can pause it by channelling in turn, and stop it after three uninterrupted seconds. Guards come out of the nearby houses — one at first, up to four by the fourth phase."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/3.jpg"
       },
       {
         "id": "pmutmu1e800c",
@@ -1057,7 +1057,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps actifs par phase, un par équipe, en haut puis en bas en alternance : tu sais toujours où se jouera le suivant. Trois secondes d'incantation lancent la capture ; l'adversaire peut la mettre en pause en incantant à son tour, et l'arrêter après trois secondes sans interruption. Des gardes sortent des maisons voisines — un au départ, jusqu'à quatre à la quatrième phase.",
           "en": "Two camps active per phase, one per team, alternating between top and bottom: you always know where the next one will be. A three-second channel starts the capture; the enemy can pause it by channelling in turn, and stop it after three uninterrupted seconds. Guards come out of the nearby houses — one at first, up to four by the fourth phase."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/4.jpg"
       },
       {
         "id": "ppas2",
@@ -1072,7 +1072,7 @@ const BATTLEGROUNDS = [
           "fr": "Remplace l'idole de chaque équipe. Il charge toutes les 6 secondes, tourbillonne toutes les 12, et récupère environ 1 % de vie par seconde hors combat. Sa vie maximale monte de 405 points par minute pendant vingt minutes.",
           "en": "Replaces each team's Core. He charges every 6 seconds, whirlwinds every 12, and regains about 1% Health per second out of combat. His maximum Health rises by 405 per minute for twenty minutes."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/5.jpg"
       },
       {
         "id": "pmutmu1e800d",
@@ -1087,7 +1087,7 @@ const BATTLEGROUNDS = [
           "fr": "Remplace l'idole de chaque équipe. Il charge toutes les 6 secondes, tourbillonne toutes les 12, et récupère environ 1 % de vie par seconde hors combat. Sa vie maximale monte de 405 points par minute pendant vingt minutes.",
           "en": "Replaces each team's Core. He charges every 6 seconds, whirlwinds every 12, and regains about 1% Health per second out of combat. His maximum Health rises by 405 per minute for twenty minutes."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/6.jpg"
       },
       {
         "id": "ppas3",
@@ -1102,7 +1102,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps sur la voie du milieu, trois gnolls chacun. Ils réduisent l'armure des héros et des structures qu'ils frappent. Disponibles à 0:30, ils réapparaissent 1:30 après avoir été pris.",
           "en": "Two camps on the middle lane, three Gnolls each. They reduce the Armor of the Heroes and structures they hit. Available at 0:30, back 1:30 after being taken."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/7.jpg"
       },
       {
         "id": "pmutmu1e800e",
@@ -1117,7 +1117,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps sur la voie du milieu, trois gnolls chacun. Ils réduisent l'armure des héros et des structures qu'ils frappent. Disponibles à 0:30, ils réapparaissent 1:30 après avoir été pris.",
           "en": "Two camps on the middle lane, three Gnolls each. They reduce the Armor of the Heroes and structures they hit. Available at 0:30, back 1:30 after being taken."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/8.jpg"
       },
       {
         "id": "ppas4",
@@ -1132,7 +1132,7 @@ const BATTLEGROUNDS = [
           "fr": "Un de chaque côté, sur les voies du haut et du bas. Disponible à 5:00, réapparaît 5:00 après avoir été pris. Immunisé contre la corruption.",
           "en": "One on each side, on the top and bottom lanes. Available at 5:00, back 5:00 after being taken. Immune to Bribe."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/9.jpg"
       },
       {
         "id": "pmutmu1e800f",
@@ -1147,7 +1147,7 @@ const BATTLEGROUNDS = [
           "fr": "Un de chaque côté, sur les voies du haut et du bas. Disponible à 5:00, réapparaît 5:00 après avoir été pris. Immunisé contre la corruption.",
           "en": "One on each side, on the top and bottom lanes. Available at 5:00, back 5:00 after being taken. Immune to Bribe."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/10.jpg"
       },
       {
         "id": "ppas5",
@@ -1162,7 +1162,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge. À dépenser avant 1:00 pour la retrouver disponible au premier objectif.",
           "en": "Two-minute cooldown. Spend it before 1:00 to have it back for the first objective."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/11.jpg"
       },
       {
         "id": "paltmutq392v0",
@@ -1177,7 +1177,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge. À dépenser avant 1:00 pour la retrouver disponible au premier objectif.",
           "en": "Two-minute cooldown. Spend it before 1:00 to have it back for the first objective."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/12.jpg"
       },
       {
         "id": "paltmutq392v1",
@@ -1192,7 +1192,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge. À dépenser avant 1:00 pour la retrouver disponible au premier objectif.",
           "en": "Two-minute cooldown. Spend it before 1:00 to have it back for the first objective."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/13.jpg"
       },
       {
         "id": "pmutmu1e800g",
@@ -1207,7 +1207,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge. À dépenser avant 1:00 pour la retrouver disponible au premier objectif.",
           "en": "Two-minute cooldown. Spend it before 1:00 to have it back for the first objective."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/14.jpg"
       },
       {
         "id": "paltmutq392v2",
@@ -1222,7 +1222,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge. À dépenser avant 1:00 pour la retrouver disponible au premier objectif.",
           "en": "Two-minute cooldown. Spend it before 1:00 to have it back for the first objective."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/15.jpg"
       },
       {
         "id": "paltmutq392v3",
@@ -1237,7 +1237,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge. À dépenser avant 1:00 pour la retrouver disponible au premier objectif.",
           "en": "Two-minute cooldown. Spend it before 1:00 to have it back for the first objective."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/16.jpg"
       },
       {
         "id": "palfmutq9sf40",
@@ -1252,7 +1252,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge. À dépenser avant 1:00 pour la retrouver disponible au premier objectif.",
           "en": "Two-minute cooldown. Spend it before 1:00 to have it back for the first objective."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/17.jpg"
       },
       {
         "id": "palfmutq9sf41",
@@ -1267,7 +1267,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge. À dépenser avant 1:00 pour la retrouver disponible au premier objectif.",
           "en": "Two-minute cooldown. Spend it before 1:00 to have it back for the first objective."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/18.jpg"
       },
       {
         "id": "palfmutq9sf42",
@@ -1282,7 +1282,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge. À dépenser avant 1:00 pour la retrouver disponible au premier objectif.",
           "en": "Two-minute cooldown. Spend it before 1:00 to have it back for the first objective."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/19.jpg"
       },
       {
         "id": "palfmutq9sf43",
@@ -1297,7 +1297,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge. À dépenser avant 1:00 pour la retrouver disponible au premier objectif.",
           "en": "Two-minute cooldown. Spend it before 1:00 to have it back for the first objective."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/20.jpg"
       },
       {
         "id": "palfmutq9sf44",
@@ -1312,7 +1312,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge. À dépenser avant 1:00 pour la retrouver disponible au premier objectif.",
           "en": "Two-minute cooldown. Spend it before 1:00 to have it back for the first objective."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/21.jpg"
       },
       {
         "id": "palfmutq9sf45",
@@ -1327,7 +1327,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge. À dépenser avant 1:00 pour la retrouver disponible au premier objectif.",
           "en": "Two-minute cooldown. Spend it before 1:00 to have it back for the first objective."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/22.jpg"
       },
       {
         "id": "paltmutq392v4",
@@ -1342,7 +1342,7 @@ const BATTLEGROUNDS = [
           "fr": "Six fosses aux abords de la zone centrale, près des voies latérales. Un héros qui y entre perd 16 % de vitesse de déplacement par seconde, jusqu'à 60 %, tant qu'il y reste ; une fois sur la terre ferme, il la regagne à raison de 50 % par seconde.",
           "en": "Six pits at the edges of the middle area, close to the side lanes. A Hero who steps in loses 16% Movement Speed per second, up to 60%, for as long as they stay; back on solid ground, they regain it at 50% per second."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/23.jpg"
       },
       {
         "id": "paltmutq392v5",
@@ -1357,7 +1357,7 @@ const BATTLEGROUNDS = [
           "fr": "Six fosses aux abords de la zone centrale, près des voies latérales. Un héros qui y entre perd 16 % de vitesse de déplacement par seconde, jusqu'à 60 %, tant qu'il y reste ; une fois sur la terre ferme, il la regagne à raison de 50 % par seconde.",
           "en": "Six pits at the edges of the middle area, close to the side lanes. A Hero who steps in loses 16% Movement Speed per second, up to 60%, for as long as they stay; back on solid ground, they regain it at 50% per second."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/24.jpg"
       },
       {
         "id": "paltmutq392v6",
@@ -1372,7 +1372,7 @@ const BATTLEGROUNDS = [
           "fr": "Six fosses aux abords de la zone centrale, près des voies latérales. Un héros qui y entre perd 16 % de vitesse de déplacement par seconde, jusqu'à 60 %, tant qu'il y reste ; une fois sur la terre ferme, il la regagne à raison de 50 % par seconde.",
           "en": "Six pits at the edges of the middle area, close to the side lanes. A Hero who steps in loses 16% Movement Speed per second, up to 60%, for as long as they stay; back on solid ground, they regain it at 50% per second."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/25.jpg"
       },
       {
         "id": "paltmutq392v7",
@@ -1387,7 +1387,7 @@ const BATTLEGROUNDS = [
           "fr": "Six fosses aux abords de la zone centrale, près des voies latérales. Un héros qui y entre perd 16 % de vitesse de déplacement par seconde, jusqu'à 60 %, tant qu'il y reste ; une fois sur la terre ferme, il la regagne à raison de 50 % par seconde.",
           "en": "Six pits at the edges of the middle area, close to the side lanes. A Hero who steps in loses 16% Movement Speed per second, up to 60%, for as long as they stay; back on solid ground, they regain it at 50% per second."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/26.jpg"
       },
       {
         "id": "paltmutq392v8",
@@ -1402,7 +1402,7 @@ const BATTLEGROUNDS = [
           "fr": "Six fosses aux abords de la zone centrale, près des voies latérales. Un héros qui y entre perd 16 % de vitesse de déplacement par seconde, jusqu'à 60 %, tant qu'il y reste ; une fois sur la terre ferme, il la regagne à raison de 50 % par seconde.",
           "en": "Six pits at the edges of the middle area, close to the side lanes. A Hero who steps in loses 16% Movement Speed per second, up to 60%, for as long as they stay; back on solid ground, they regain it at 50% per second."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/27.jpg"
       },
       {
         "id": "paltmutq392v9",
@@ -1417,7 +1417,7 @@ const BATTLEGROUNDS = [
           "fr": "Six fosses aux abords de la zone centrale, près des voies latérales. Un héros qui y entre perd 16 % de vitesse de déplacement par seconde, jusqu'à 60 %, tant qu'il y reste ; une fois sur la terre ferme, il la regagne à raison de 50 % par seconde.",
           "en": "Six pits at the edges of the middle area, close to the side lanes. A Hero who steps in loses 16% Movement Speed per second, up to 60%, for as long as they stay; back on solid ground, they regain it at 50% per second."
         },
-        "image": ""
+        "image": "assets/maps/passe-alterac/points/28.jpg"
       }
     ],
     "guideVideos": []
@@ -1589,7 +1589,7 @@ const BATTLEGROUNDS = [
           "fr": "Six emplacements possibles, trois dans le jardin du haut et trois dans celui du bas. Invoquée régulièrement par la reine Belladone et gardée par des traîne-racines. Six secondes d'incantation pour la ramasser. Trois graines suffisent à lancer les terreurs de jardin.",
           "en": "Six possible spots, three in the upper garden and three in the lower one. Summoned periodically by Queen Nightshade and guarded by Shamblers. A six-second channel to pick it up. Three Seeds are enough to launch the Garden Terrors."
         },
-        "image": ""
+        "image": "assets/maps/jardins-de-terreur/points/1.jpg"
       },
       {
         "id": "pmutmu1e800h",
@@ -1604,7 +1604,7 @@ const BATTLEGROUNDS = [
           "fr": "Six emplacements possibles, trois dans le jardin du haut et trois dans celui du bas. Invoquée régulièrement par la reine Belladone et gardée par des traîne-racines. Six secondes d'incantation pour la ramasser. Trois graines suffisent à lancer les terreurs de jardin.",
           "en": "Six possible spots, three in the upper garden and three in the lower one. Summoned periodically by Queen Nightshade and guarded by Shamblers. A six-second channel to pick it up. Three Seeds are enough to launch the Garden Terrors."
         },
-        "image": ""
+        "image": "assets/maps/jardins-de-terreur/points/2.jpg"
       },
       {
         "id": "pmutmu1e800i",
@@ -1619,7 +1619,7 @@ const BATTLEGROUNDS = [
           "fr": "Six emplacements possibles, trois dans le jardin du haut et trois dans celui du bas. Invoquée régulièrement par la reine Belladone et gardée par des traîne-racines. Six secondes d'incantation pour la ramasser. Trois graines suffisent à lancer les terreurs de jardin.",
           "en": "Six possible spots, three in the upper garden and three in the lower one. Summoned periodically by Queen Nightshade and guarded by Shamblers. A six-second channel to pick it up. Three Seeds are enough to launch the Garden Terrors."
         },
-        "image": ""
+        "image": "assets/maps/jardins-de-terreur/points/3.jpg"
       },
       {
         "id": "pmutmu1e800j",
@@ -1634,7 +1634,7 @@ const BATTLEGROUNDS = [
           "fr": "Six emplacements possibles, trois dans le jardin du haut et trois dans celui du bas. Invoquée régulièrement par la reine Belladone et gardée par des traîne-racines. Six secondes d'incantation pour la ramasser. Trois graines suffisent à lancer les terreurs de jardin.",
           "en": "Six possible spots, three in the upper garden and three in the lower one. Summoned periodically by Queen Nightshade and guarded by Shamblers. A six-second channel to pick it up. Three Seeds are enough to launch the Garden Terrors."
         },
-        "image": ""
+        "image": "assets/maps/jardins-de-terreur/points/4.jpg"
       },
       {
         "id": "pmutmu1e800k",
@@ -1649,7 +1649,7 @@ const BATTLEGROUNDS = [
           "fr": "Six emplacements possibles, trois dans le jardin du haut et trois dans celui du bas. Invoquée régulièrement par la reine Belladone et gardée par des traîne-racines. Six secondes d'incantation pour la ramasser. Trois graines suffisent à lancer les terreurs de jardin.",
           "en": "Six possible spots, three in the upper garden and three in the lower one. Summoned periodically by Queen Nightshade and guarded by Shamblers. A six-second channel to pick it up. Three Seeds are enough to launch the Garden Terrors."
         },
-        "image": ""
+        "image": "assets/maps/jardins-de-terreur/points/5.jpg"
       },
       {
         "id": "pmutmu1e800l",
@@ -1664,7 +1664,7 @@ const BATTLEGROUNDS = [
           "fr": "Six emplacements possibles, trois dans le jardin du haut et trois dans celui du bas. Invoquée régulièrement par la reine Belladone et gardée par des traîne-racines. Six secondes d'incantation pour la ramasser. Trois graines suffisent à lancer les terreurs de jardin.",
           "en": "Six possible spots, three in the upper garden and three in the lower one. Summoned periodically by Queen Nightshade and guarded by Shamblers. A six-second channel to pick it up. Three Seeds are enough to launch the Garden Terrors."
         },
-        "image": ""
+        "image": "assets/maps/jardins-de-terreur/points/6.jpg"
       },
       {
         "id": "pjar7",
@@ -1679,7 +1679,7 @@ const BATTLEGROUNDS = [
           "fr": "Quatre camps — à gauche de la voie du haut, deux au milieu, à droite de la voie du bas —, deux géants de siège chacun. Ils infligent 100 % de dégâts supplémentaires aux structures. Disponibles à 0:30, ils réapparaissent 3:00 après avoir été pris.",
           "en": "Four camps — left of the top lane, two in the middle, right of the bottom lane — with two Siege Giants each. They deal 100% bonus damage to Structures. Available at 0:30, back 3:00 after being taken."
         },
-        "image": ""
+        "image": "assets/maps/jardins-de-terreur/points/7.jpg"
       },
       {
         "id": "pmutmu1e800m",
@@ -1694,7 +1694,7 @@ const BATTLEGROUNDS = [
           "fr": "Quatre camps — à gauche de la voie du haut, deux au milieu, à droite de la voie du bas —, deux géants de siège chacun. Ils infligent 100 % de dégâts supplémentaires aux structures. Disponibles à 0:30, ils réapparaissent 3:00 après avoir été pris.",
           "en": "Four camps — left of the top lane, two in the middle, right of the bottom lane — with two Siege Giants each. They deal 100% bonus damage to Structures. Available at 0:30, back 3:00 after being taken."
         },
-        "image": ""
+        "image": "assets/maps/jardins-de-terreur/points/8.jpg"
       },
       {
         "id": "pmutmu1e800n",
@@ -1709,7 +1709,7 @@ const BATTLEGROUNDS = [
           "fr": "Quatre camps — à gauche de la voie du haut, deux au milieu, à droite de la voie du bas —, deux géants de siège chacun. Ils infligent 100 % de dégâts supplémentaires aux structures. Disponibles à 0:30, ils réapparaissent 3:00 après avoir été pris.",
           "en": "Four camps — left of the top lane, two in the middle, right of the bottom lane — with two Siege Giants each. They deal 100% bonus damage to Structures. Available at 0:30, back 3:00 after being taken."
         },
-        "image": ""
+        "image": "assets/maps/jardins-de-terreur/points/9.jpg"
       },
       {
         "id": "pmutmu1e800o",
@@ -1724,7 +1724,7 @@ const BATTLEGROUNDS = [
           "fr": "Quatre camps — à gauche de la voie du haut, deux au milieu, à droite de la voie du bas —, deux géants de siège chacun. Ils infligent 100 % de dégâts supplémentaires aux structures. Disponibles à 0:30, ils réapparaissent 3:00 après avoir été pris.",
           "en": "Four camps — left of the top lane, two in the middle, right of the bottom lane — with two Siege Giants each. They deal 100% bonus damage to Structures. Available at 0:30, back 3:00 after being taken."
         },
-        "image": ""
+        "image": "assets/maps/jardins-de-terreur/points/10.jpg"
       },
       {
         "id": "pjar8",
@@ -1739,7 +1739,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps, un dans chaque jardin : en haut à droite et en bas à gauche. Trois chevaliers et un sorcier, qui pose un champ d'armure des sorts autour des unités proches. Disponibles à 0:30, ils réapparaissent 4:00 après.",
           "en": "Two camps, one in each garden: top right and bottom left. Three Knights and a Wizard, who lays a Spell Armor field around nearby units. Available at 0:30, back 4:00 after."
         },
-        "image": ""
+        "image": "assets/maps/jardins-de-terreur/points/11.jpg"
       },
       {
         "id": "pmutmu1e800p",
@@ -1754,7 +1754,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps, un dans chaque jardin : en haut à droite et en bas à gauche. Trois chevaliers et un sorcier, qui pose un champ d'armure des sorts autour des unités proches. Disponibles à 0:30, ils réapparaissent 4:00 après.",
           "en": "Two camps, one in each garden: top right and bottom left. Three Knights and a Wizard, who lays a Spell Armor field around nearby units. Available at 0:30, back 4:00 after."
         },
-        "image": ""
+        "image": "assets/maps/jardins-de-terreur/points/12.jpg"
       },
       {
         "id": "pjar10",
@@ -1769,7 +1769,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/jardins-de-terreur/points/13.jpg"
       },
       {
         "id": "pjar11",
@@ -1784,7 +1784,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/jardins-de-terreur/points/14.jpg"
       },
       {
         "id": "pjar12",
@@ -1799,7 +1799,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/jardins-de-terreur/points/15.jpg"
       },
       {
         "id": "pjar9",
@@ -1814,7 +1814,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/jardins-de-terreur/points/16.jpg"
       },
       {
         "id": "pjar13",
@@ -1829,7 +1829,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/jardins-de-terreur/points/17.jpg"
       },
       {
         "id": "pjar14",
@@ -1844,7 +1844,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/jardins-de-terreur/points/18.jpg"
       },
       {
         "id": "pjar15",
@@ -1859,7 +1859,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/jardins-de-terreur/points/19.jpg"
       },
       {
         "id": "pjar16",
@@ -1874,7 +1874,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/jardins-de-terreur/points/20.jpg"
       },
       {
         "id": "pjar17",
@@ -1889,7 +1889,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/jardins-de-terreur/points/21.jpg"
       },
       {
         "id": "pmutmu1e800q",
@@ -1904,7 +1904,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/jardins-de-terreur/points/22.jpg"
       },
       {
         "id": "pjar18",
@@ -1919,7 +1919,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/jardins-de-terreur/points/23.jpg"
       },
       {
         "id": "pjar19",
@@ -1934,7 +1934,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/jardins-de-terreur/points/24.jpg"
       }
     ],
     "guideVideos": []
@@ -2096,7 +2096,7 @@ const BATTLEGROUNDS = [
           "fr": "Apparaît au centre toutes les trois minutes. Un seul convoi pour les deux équipes : il n'avance que si l'une des deux est seule à côté. Trois trajets possibles vers la base adverse.",
           "en": "Spawns at the centre every three minutes. One payload for both teams: it only moves if one side stands beside it alone. Three possible routes to the enemy base."
         },
-        "image": ""
+        "image": "assets/maps/temple-hanamura/points/1.jpg"
       },
       {
         "id": "ptem11",
@@ -2111,7 +2111,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps au centre, en haut et en bas. Une fois pris, le camp se comporte comme une tour de guet et donne la vision. Il réapparaît une seconde après : on peut le reprendre en permanence. Contrairement aux tours de guet classiques, il ne redevient pas neutre au bout de 45 secondes.",
           "en": "Two camps at the centre, top and bottom. Once taken, the camp behaves as a watch tower and grants vision. It comes back one second later: it can be retaken constantly. Unlike regular watch towers, it does not turn neutral after 45 seconds."
         },
-        "image": ""
+        "image": "assets/maps/temple-hanamura/points/2.jpg"
       },
       {
         "id": "pmutmu1e800r",
@@ -2126,7 +2126,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps au centre, en haut et en bas. Une fois pris, le camp se comporte comme une tour de guet et donne la vision. Il réapparaît une seconde après : on peut le reprendre en permanence. Contrairement aux tours de guet classiques, il ne redevient pas neutre au bout de 45 secondes.",
           "en": "Two camps at the centre, top and bottom. Once taken, the camp behaves as a watch tower and grants vision. It comes back one second later: it can be retaken constantly. Unlike regular watch towers, it does not turn neutral after 45 seconds."
         },
-        "image": ""
+        "image": "assets/maps/temple-hanamura/points/3.jpg"
       },
       {
         "id": "ptem12",
@@ -2141,7 +2141,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps : un mécanicien et une tourelle. Abats le mécanicien en premier, il répare la tourelle. Ils laissent une tourelle à ramasser, qui inflige 90 dégâts par seconde pendant 45 secondes une fois posée. Disponibles à 0:30, ils réapparaissent 2:30 après.",
           "en": "Two camps: a Mechanic and a Turret. Kill the Mechanic first, it repairs the Turret. They drop a Turret to pick up, dealing 90 damage per second for 45 seconds once placed. Available at 0:30, back 2:30 after."
         },
-        "image": ""
+        "image": "assets/maps/temple-hanamura/points/4.jpg"
       },
       {
         "id": "pmutmu1e800s",
@@ -2156,7 +2156,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps : un mécanicien et une tourelle. Abats le mécanicien en premier, il répare la tourelle. Ils laissent une tourelle à ramasser, qui inflige 90 dégâts par seconde pendant 45 secondes une fois posée. Disponibles à 0:30, ils réapparaissent 2:30 après.",
           "en": "Two camps: a Mechanic and a Turret. Kill the Mechanic first, it repairs the Turret. They drop a Turret to pick up, dealing 90 damage per second for 45 seconds once placed. Available at 0:30, back 2:30 after."
         },
-        "image": ""
+        "image": "assets/maps/temple-hanamura/points/5.jpg"
       },
       {
         "id": "ptem13",
@@ -2171,7 +2171,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps. Ils envoient une unité d'élite dans la voie correspondante, dont la taillade horizontale revient toutes les 8 secondes et vise le héros le plus proche. Insensible aux contrôles. Disponibles à 0:30, ils réapparaissent 2:30 après.",
           "en": "Two camps. They send an elite unit into the matching lane, whose Horizontal Slash comes back every 8 seconds and targets the closest Hero. Immune to crowd control. Available at 0:30, back 2:30 after."
         },
-        "image": ""
+        "image": "assets/maps/temple-hanamura/points/6.jpg"
       },
       {
         "id": "pmutmu1e800t",
@@ -2186,7 +2186,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps. Ils envoient une unité d'élite dans la voie correspondante, dont la taillade horizontale revient toutes les 8 secondes et vise le héros le plus proche. Insensible aux contrôles. Disponibles à 0:30, ils réapparaissent 2:30 après.",
           "en": "Two camps. They send an elite unit into the matching lane, whose Horizontal Slash comes back every 8 seconds and targets the closest Hero. Immune to crowd control. Available at 0:30, back 2:30 after."
         },
-        "image": ""
+        "image": "assets/maps/temple-hanamura/points/7.jpg"
       },
       {
         "id": "ptem14",
@@ -2201,7 +2201,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/temple-hanamura/points/8.jpg"
       },
       {
         "id": "ptem15",
@@ -2216,7 +2216,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/temple-hanamura/points/9.jpg"
       },
       {
         "id": "ptem16",
@@ -2231,7 +2231,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/temple-hanamura/points/10.jpg"
       },
       {
         "id": "ptem17",
@@ -2246,7 +2246,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/temple-hanamura/points/11.jpg"
       },
       {
         "id": "pmutmu1e800u",
@@ -2261,7 +2261,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/temple-hanamura/points/12.jpg"
       },
       {
         "id": "ptem18",
@@ -2276,7 +2276,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/temple-hanamura/points/13.jpg"
       },
       {
         "id": "ptem19",
@@ -2291,7 +2291,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/temple-hanamura/points/14.jpg"
       },
       {
         "id": "ptem20",
@@ -2306,7 +2306,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/temple-hanamura/points/15.jpg"
       }
     ],
     "guideVideos": []
@@ -2478,7 +2478,7 @@ const BATTLEGROUNDS = [
           "fr": "Trois emplacements, un seul actif à la fois : celui du milieu s'active à 3:00, puis celui du haut, puis celui du bas, et le cycle recommence. La capture monte de 2 % par seconde et se met en pause si personne ne tient le point pendant douze secondes. À 100 %, l'équipe reçoit le protecteur Triglav.",
           "en": "Three locations, only one active at a time: the middle one activates at 3:00, then the top one, then the bottom one, and the cycle repeats. Capture builds 2% per second and pauses if nobody holds the point for twelve seconds. At 100%, the team receives the Triglav Protector."
         },
-        "image": ""
+        "image": "assets/maps/fonderie-volskaya/points/1.jpg"
       },
       {
         "id": "pfon20",
@@ -2493,7 +2493,7 @@ const BATTLEGROUNDS = [
           "fr": "Trois emplacements, un seul actif à la fois : celui du milieu s'active à 3:00, puis celui du haut, puis celui du bas, et le cycle recommence. La capture monte de 2 % par seconde et se met en pause si personne ne tient le point pendant douze secondes. À 100 %, l'équipe reçoit le protecteur Triglav.",
           "en": "Three locations, only one active at a time: the middle one activates at 3:00, then the top one, then the bottom one, and the cycle repeats. Capture builds 2% per second and pauses if nobody holds the point for twelve seconds. At 100%, the team receives the Triglav Protector."
         },
-        "image": ""
+        "image": "assets/maps/fonderie-volskaya/points/2.jpg"
       },
       {
         "id": "pfon21",
@@ -2508,7 +2508,7 @@ const BATTLEGROUNDS = [
           "fr": "Trois emplacements, un seul actif à la fois : celui du milieu s'active à 3:00, puis celui du haut, puis celui du bas, et le cycle recommence. La capture monte de 2 % par seconde et se met en pause si personne ne tient le point pendant douze secondes. À 100 %, l'équipe reçoit le protecteur Triglav.",
           "en": "Three locations, only one active at a time: the middle one activates at 3:00, then the top one, then the bottom one, and the cycle repeats. Capture builds 2% per second and pauses if nobody holds the point for twelve seconds. At 100%, the team receives the Triglav Protector."
         },
-        "image": ""
+        "image": "assets/maps/fonderie-volskaya/points/3.jpg"
       },
       {
         "id": "pfon16",
@@ -2523,7 +2523,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps entre la voie du haut et celle du milieu, près des forts, un de chaque côté. Des fantassins d'assaut, qui poussent ensuite la voie du haut. Disponibles à 0:30, ils réapparaissent 3:00 après avoir été pris.",
           "en": "Two camps between the top and middle lanes, near the forts, one on each side. Assault Troopers, who then push the top lane. Available at 0:30, back 3:00 after being taken."
         },
-        "image": ""
+        "image": "assets/maps/fonderie-volskaya/points/4.jpg"
       },
       {
         "id": "pmutmu1e800v",
@@ -2538,7 +2538,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps entre la voie du haut et celle du milieu, près des forts, un de chaque côté. Des fantassins d'assaut, qui poussent ensuite la voie du haut. Disponibles à 0:30, ils réapparaissent 3:00 après avoir été pris.",
           "en": "Two camps between the top and middle lanes, near the forts, one on each side. Assault Troopers, who then push the top lane. Available at 0:30, back 3:00 after being taken."
         },
-        "image": ""
+        "image": "assets/maps/fonderie-volskaya/points/5.jpg"
       },
       {
         "id": "pfon17",
@@ -2553,7 +2553,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps entre la voie du milieu et celle du bas, près des forts, un de chaque côté. Ils ne poussent pas de voie : ils laissent une tourelle à ramasser et à poser où tu veux. Disponibles à 0:30, ils réapparaissent 2:30 après.",
           "en": "Two camps between the middle and bottom lanes, near the forts, one on each side. They do not push a lane: they drop a Turret to pick up and place where you like. Available at 0:30, back 2:30 after."
         },
-        "image": ""
+        "image": "assets/maps/fonderie-volskaya/points/6.jpg"
       },
       {
         "id": "pmutmu1e800w",
@@ -2568,7 +2568,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps entre la voie du milieu et celle du bas, près des forts, un de chaque côté. Ils ne poussent pas de voie : ils laissent une tourelle à ramasser et à poser où tu veux. Disponibles à 0:30, ils réapparaissent 2:30 après.",
           "en": "Two camps between the middle and bottom lanes, near the forts, one on each side. They do not push a lane: they drop a Turret to pick up and place where you like. Available at 0:30, back 2:30 after."
         },
-        "image": ""
+        "image": "assets/maps/fonderie-volskaya/points/7.jpg"
       },
       {
         "id": "pfon18",
@@ -2583,7 +2583,7 @@ const BATTLEGROUNDS = [
           "fr": "Un seul camp, au centre entre la voie du haut et celle du milieu. Il laisse un émetteur biotique qui rend 40 % de vie et de mana aux alliés proches en 10 secondes. Immunisé contre la corruption. Disponible à 0:30, il réapparaît 3:00 après.",
           "en": "A single camp, at the centre between the top and middle lanes. It drops a Biotic Emitter that restores 40% Health and Mana to nearby allies over 10 seconds. Immune to Bribe. Available at 0:30, back 3:00 after."
         },
-        "image": ""
+        "image": "assets/maps/fonderie-volskaya/points/8.jpg"
       },
       {
         "id": "pfon19",
@@ -2598,7 +2598,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. L'objectif revenant toutes les trois minutes, elle est presque toujours disponible au bon moment. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. With the objective every three minutes, it is nearly always up when it matters. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/fonderie-volskaya/points/9.jpg"
       },
       {
         "id": "pfon22",
@@ -2613,7 +2613,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. L'objectif revenant toutes les trois minutes, elle est presque toujours disponible au bon moment. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. With the objective every three minutes, it is nearly always up when it matters. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/fonderie-volskaya/points/10.jpg"
       },
       {
         "id": "pfon23",
@@ -2628,7 +2628,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. L'objectif revenant toutes les trois minutes, elle est presque toujours disponible au bon moment. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. With the objective every three minutes, it is nearly always up when it matters. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/fonderie-volskaya/points/11.jpg"
       },
       {
         "id": "pfon24",
@@ -2643,7 +2643,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. L'objectif revenant toutes les trois minutes, elle est presque toujours disponible au bon moment. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. With the objective every three minutes, it is nearly always up when it matters. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/fonderie-volskaya/points/12.jpg"
       },
       {
         "id": "pfon25",
@@ -2658,7 +2658,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. L'objectif revenant toutes les trois minutes, elle est presque toujours disponible au bon moment. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. With the objective every three minutes, it is nearly always up when it matters. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/fonderie-volskaya/points/13.jpg"
       },
       {
         "id": "pfon26",
@@ -2673,7 +2673,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. L'objectif revenant toutes les trois minutes, elle est presque toujours disponible au bon moment. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. With the objective every three minutes, it is nearly always up when it matters. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/fonderie-volskaya/points/14.jpg"
       },
       {
         "id": "pmutmu1e800x",
@@ -2688,7 +2688,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. L'objectif revenant toutes les trois minutes, elle est presque toujours disponible au bon moment. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. With the objective every three minutes, it is nearly always up when it matters. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/fonderie-volskaya/points/15.jpg"
       },
       {
         "id": "pfon27",
@@ -2703,7 +2703,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. L'objectif revenant toutes les trois minutes, elle est presque toujours disponible au bon moment. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. With the objective every three minutes, it is nearly always up when it matters. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/fonderie-volskaya/points/16.jpg"
       },
       {
         "id": "pfon28",
@@ -2718,7 +2718,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. L'objectif revenant toutes les trois minutes, elle est presque toujours disponible au bon moment. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. With the objective every three minutes, it is nearly always up when it matters. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/fonderie-volskaya/points/17.jpg"
       },
       {
         "id": "pfon29",
@@ -2733,7 +2733,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. L'objectif revenant toutes les trois minutes, elle est presque toujours disponible au bon moment. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. With the objective every three minutes, it is nearly always up when it matters. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/fonderie-volskaya/points/18.jpg"
       },
       {
         "id": "pfon30",
@@ -2748,7 +2748,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. L'objectif revenant toutes les trois minutes, elle est presque toujours disponible au bon moment. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. With the objective every three minutes, it is nearly always up when it matters. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/fonderie-volskaya/points/19.jpg"
       },
       {
         "id": "pfon31",
@@ -2763,7 +2763,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. L'objectif revenant toutes les trois minutes, elle est presque toujours disponible au bon moment. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. With the objective every three minutes, it is nearly always up when it matters. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/fonderie-volskaya/points/20.jpg"
       }
     ],
     "guideVideos": []
@@ -2944,7 +2944,7 @@ const BATTLEGROUNDS = [
           "fr": "S'élève périodiquement à partir de 3:00. Six secondes d'incantation pour le capturer. Quatre secondes plus tard, l'idole adverse perd 1 point de vie, plus 1 par clocher que tu contrôles.",
           "en": "Rises periodically from 3:00 onward. A six-second channel to capture. Four seconds later the enemy Core loses 1 Health, plus 1 for each Bell Tower you control."
         },
-        "image": ""
+        "image": "assets/maps/tours-du-destin/points/1.jpg"
       },
       {
         "id": "pmutmu1e800y",
@@ -2959,7 +2959,7 @@ const BATTLEGROUNDS = [
           "fr": "S'élève périodiquement à partir de 3:00. Six secondes d'incantation pour le capturer. Quatre secondes plus tard, l'idole adverse perd 1 point de vie, plus 1 par clocher que tu contrôles.",
           "en": "Rises periodically from 3:00 onward. A six-second channel to capture. Four seconds later the enemy Core loses 1 Health, plus 1 for each Bell Tower you control."
         },
-        "image": ""
+        "image": "assets/maps/tours-du-destin/points/2.jpg"
       },
       {
         "id": "pmutmu1e800z",
@@ -2974,7 +2974,7 @@ const BATTLEGROUNDS = [
           "fr": "S'élève périodiquement à partir de 3:00. Six secondes d'incantation pour le capturer. Quatre secondes plus tard, l'idole adverse perd 1 point de vie, plus 1 par clocher que tu contrôles.",
           "en": "Rises periodically from 3:00 onward. A six-second channel to capture. Four seconds later the enemy Core loses 1 Health, plus 1 for each Bell Tower you control."
         },
-        "image": ""
+        "image": "assets/maps/tours-du-destin/points/3.jpg"
       },
       {
         "id": "pmutmu1e8010",
@@ -2989,7 +2989,7 @@ const BATTLEGROUNDS = [
           "fr": "S'élève périodiquement à partir de 3:00. Six secondes d'incantation pour le capturer. Quatre secondes plus tard, l'idole adverse perd 1 point de vie, plus 1 par clocher que tu contrôles.",
           "en": "Rises periodically from 3:00 onward. A six-second channel to capture. Four seconds later the enemy Core loses 1 Health, plus 1 for each Bell Tower you control."
         },
-        "image": ""
+        "image": "assets/maps/tours-du-destin/points/4.jpg"
       },
       {
         "id": "ptou21",
@@ -3004,7 +3004,7 @@ const BATTLEGROUNDS = [
           "fr": "Six clochers, trois par équipe, un sur chaque voie : ce sont les forts de la carte. Détruire celui d'en face le fait passer sous ton contrôle. Ils deviennent des bastions à l'ouverture du portail, vers 12:00. En tenir six déclenche un bombardement automatique.",
           "en": "Six Bell Towers, three per team, one on each lane: they are the map's Forts. Destroying an enemy one brings it under your control. They upgrade to Keeps when the Waygate opens, around 12:00. Holding six triggers an automatic bombardment."
         },
-        "image": ""
+        "image": "assets/maps/tours-du-destin/points/5.jpg"
       },
       {
         "id": "ptou24",
@@ -3019,7 +3019,7 @@ const BATTLEGROUNDS = [
           "fr": "Six clochers, trois par équipe, un sur chaque voie : ce sont les forts de la carte. Détruire celui d'en face le fait passer sous ton contrôle. Ils deviennent des bastions à l'ouverture du portail, vers 12:00. En tenir six déclenche un bombardement automatique.",
           "en": "Six Bell Towers, three per team, one on each lane: they are the map's Forts. Destroying an enemy one brings it under your control. They upgrade to Keeps when the Waygate opens, around 12:00. Holding six triggers an automatic bombardment."
         },
-        "image": ""
+        "image": "assets/maps/tours-du-destin/points/6.jpg"
       },
       {
         "id": "ptou25",
@@ -3034,7 +3034,7 @@ const BATTLEGROUNDS = [
           "fr": "Six clochers, trois par équipe, un sur chaque voie : ce sont les forts de la carte. Détruire celui d'en face le fait passer sous ton contrôle. Ils deviennent des bastions à l'ouverture du portail, vers 12:00. En tenir six déclenche un bombardement automatique.",
           "en": "Six Bell Towers, three per team, one on each lane: they are the map's Forts. Destroying an enemy one brings it under your control. They upgrade to Keeps when the Waygate opens, around 12:00. Holding six triggers an automatic bombardment."
         },
-        "image": ""
+        "image": "assets/maps/tours-du-destin/points/7.jpg"
       },
       {
         "id": "ptou26",
@@ -3049,7 +3049,7 @@ const BATTLEGROUNDS = [
           "fr": "Six clochers, trois par équipe, un sur chaque voie : ce sont les forts de la carte. Détruire celui d'en face le fait passer sous ton contrôle. Ils deviennent des bastions à l'ouverture du portail, vers 12:00. En tenir six déclenche un bombardement automatique.",
           "en": "Six Bell Towers, three per team, one on each lane: they are the map's Forts. Destroying an enemy one brings it under your control. They upgrade to Keeps when the Waygate opens, around 12:00. Holding six triggers an automatic bombardment."
         },
-        "image": ""
+        "image": "assets/maps/tours-du-destin/points/8.jpg"
       },
       {
         "id": "ptou27",
@@ -3064,7 +3064,7 @@ const BATTLEGROUNDS = [
           "fr": "Six clochers, trois par équipe, un sur chaque voie : ce sont les forts de la carte. Détruire celui d'en face le fait passer sous ton contrôle. Ils deviennent des bastions à l'ouverture du portail, vers 12:00. En tenir six déclenche un bombardement automatique.",
           "en": "Six Bell Towers, three per team, one on each lane: they are the map's Forts. Destroying an enemy one brings it under your control. They upgrade to Keeps when the Waygate opens, around 12:00. Holding six triggers an automatic bombardment."
         },
-        "image": ""
+        "image": "assets/maps/tours-du-destin/points/9.jpg"
       },
       {
         "id": "ptou28",
@@ -3079,7 +3079,7 @@ const BATTLEGROUNDS = [
           "fr": "Six clochers, trois par équipe, un sur chaque voie : ce sont les forts de la carte. Détruire celui d'en face le fait passer sous ton contrôle. Ils deviennent des bastions à l'ouverture du portail, vers 12:00. En tenir six déclenche un bombardement automatique.",
           "en": "Six Bell Towers, three per team, one on each lane: they are the map's Forts. Destroying an enemy one brings it under your control. They upgrade to Keeps when the Waygate opens, around 12:00. Holding six triggers an automatic bombardment."
         },
-        "image": ""
+        "image": "assets/maps/tours-du-destin/points/10.jpg"
       },
       {
         "id": "ptou22",
@@ -3094,7 +3094,7 @@ const BATTLEGROUNDS = [
           "fr": "Trois camps : un en haut, deux en bas. Trois sapeurs qui poussent la voie ; escortés dans la zone mortelle adverse, ils lancent leur tête sur l'idole pour 1 point chacun. Disponibles à 0:30, ils réapparaissent 2:30 après.",
           "en": "Three camps: one top, two bottom. Three Sappers that push the lane; escorted into the enemy Kill Zone, they launch their heads at the Core for 1 damage each. Available at 0:30, back 2:30 after."
         },
-        "image": ""
+        "image": "assets/maps/tours-du-destin/points/11.jpg"
       },
       {
         "id": "pmutmu1e8011",
@@ -3109,7 +3109,7 @@ const BATTLEGROUNDS = [
           "fr": "Trois camps : un en haut, deux en bas. Trois sapeurs qui poussent la voie ; escortés dans la zone mortelle adverse, ils lancent leur tête sur l'idole pour 1 point chacun. Disponibles à 0:30, ils réapparaissent 2:30 après.",
           "en": "Three camps: one top, two bottom. Three Sappers that push the lane; escorted into the enemy Kill Zone, they launch their heads at the Core for 1 damage each. Available at 0:30, back 2:30 after."
         },
-        "image": ""
+        "image": "assets/maps/tours-du-destin/points/12.jpg"
       },
       {
         "id": "pmutmu1e8012",
@@ -3124,7 +3124,7 @@ const BATTLEGROUNDS = [
           "fr": "Trois camps : un en haut, deux en bas. Trois sapeurs qui poussent la voie ; escortés dans la zone mortelle adverse, ils lancent leur tête sur l'idole pour 1 point chacun. Disponibles à 0:30, ils réapparaissent 2:30 après.",
           "en": "Three camps: one top, two bottom. Three Sappers that push the lane; escorted into the enemy Kill Zone, they launch their heads at the Core for 1 damage each. Available at 0:30, back 2:30 after."
         },
-        "image": ""
+        "image": "assets/maps/tours-du-destin/points/13.jpg"
       },
       {
         "id": "ptou23",
@@ -3139,7 +3139,7 @@ const BATTLEGROUNDS = [
           "fr": "Un seul camp, entre les voies du haut et du milieu. Pris, il disparaît et inflige 4 points à l'idole adverse cinq secondes plus tard. Immunisé contre la corruption. Disponible à 5:00, il réapparaît 5:00 après.",
           "en": "A single camp, between the top and middle lanes. Once taken it vanishes and deals 4 damage to the enemy Core five seconds later. Immune to Bribe. Available at 5:00, back 5:00 after."
         },
-        "image": ""
+        "image": "assets/maps/tours-du-destin/points/14.jpg"
       },
       {
         "id": "pmutmu1e8013",
@@ -3154,7 +3154,7 @@ const BATTLEGROUNDS = [
           "fr": "Relie l'idole au centre du champ de bataille, près du buisson de la voie du milieu, en deux secondes d'incantation. Fermé en début de partie, il ouvre vers 12:00, plus tard si des autels sont actifs. Aller simple : impossible de rentrer à la base par là.",
           "en": "Links the Core to the middle of the battlefield, near the middle-lane bush, on a two-second channel. Closed early on, it opens around 12:00, later if Altars are active. One way only: you cannot go back to base through it."
         },
-        "image": ""
+        "image": "assets/maps/tours-du-destin/points/15.jpg"
       },
       {
         "id": "pmutmu1e8014",
@@ -3169,7 +3169,7 @@ const BATTLEGROUNDS = [
           "fr": "Relie l'idole au centre du champ de bataille, près du buisson de la voie du milieu, en deux secondes d'incantation. Fermé en début de partie, il ouvre vers 12:00, plus tard si des autels sont actifs. Aller simple : impossible de rentrer à la base par là.",
           "en": "Links the Core to the middle of the battlefield, near the middle-lane bush, on a two-second channel. Closed early on, it opens around 12:00, later if Altars are active. One way only: you cannot go back to base through it."
         },
-        "image": ""
+        "image": "assets/maps/tours-du-destin/points/16.jpg"
       },
       {
         "id": "ptou29",
@@ -3184,7 +3184,7 @@ const BATTLEGROUNDS = [
           "fr": "Là où débouchent les deux portails, juste sous le centre de la voie du milieu. Fermée tant que les portails ne sont pas ouverts, vers 12:00.",
           "en": "Where both Waygates come out, just south of the centre of the middle lane. Sealed until the Waygates open, around 12:00."
         },
-        "image": ""
+        "image": "assets/maps/tours-du-destin/points/17.jpg"
       },
       {
         "id": "pmutmu1e8015",
@@ -3199,7 +3199,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/tours-du-destin/points/18.jpg"
       },
       {
         "id": "ptou30",
@@ -3214,7 +3214,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/tours-du-destin/points/19.jpg"
       },
       {
         "id": "ptou31",
@@ -3229,7 +3229,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/tours-du-destin/points/20.jpg"
       },
       {
         "id": "pmutmu1e8016",
@@ -3244,7 +3244,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/tours-du-destin/points/21.jpg"
       },
       {
         "id": "ptou32",
@@ -3259,7 +3259,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/tours-du-destin/points/22.jpg"
       },
       {
         "id": "ptou33",
@@ -3274,7 +3274,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/tours-du-destin/points/23.jpg"
       }
     ],
     "guideVideos": []
@@ -3430,7 +3430,7 @@ const BATTLEGROUNDS = [
           "fr": "Trois emplacements possibles : au-dessus de la voie du haut, au-dessus du milieu, ou entre le milieu et le bas. Le sanctuaire accumule de la puissance et s'allume à 3:00, puis trois minutes après la mort du dominateur.",
           "en": "Three possible spots: above the top lane, above mid, or between mid and bottom. The shrine gathers power and lights up at 3:00, then three minutes after the Punisher dies."
         },
-        "image": ""
+        "image": "assets/maps/sanctuaires-infernaux/points/1.jpg"
       },
       {
         "id": "pmutmu1e8017",
@@ -3445,7 +3445,7 @@ const BATTLEGROUNDS = [
           "fr": "Trois emplacements possibles : au-dessus de la voie du haut, au-dessus du milieu, ou entre le milieu et le bas. Le sanctuaire accumule de la puissance et s'allume à 3:00, puis trois minutes après la mort du dominateur.",
           "en": "Three possible spots: above the top lane, above mid, or between mid and bottom. The shrine gathers power and lights up at 3:00, then three minutes after the Punisher dies."
         },
-        "image": ""
+        "image": "assets/maps/sanctuaires-infernaux/points/2.jpg"
       },
       {
         "id": "pmutmu1e8018",
@@ -3460,7 +3460,7 @@ const BATTLEGROUNDS = [
           "fr": "Trois emplacements possibles : au-dessus de la voie du haut, au-dessus du milieu, ou entre le milieu et le bas. Le sanctuaire accumule de la puissance et s'allume à 3:00, puis trois minutes après la mort du dominateur.",
           "en": "Three possible spots: above the top lane, above mid, or between mid and bottom. The shrine gathers power and lights up at 3:00, then three minutes after the Punisher dies."
         },
-        "image": ""
+        "image": "assets/maps/sanctuaires-infernaux/points/3.jpg"
       },
       {
         "id": "psan25",
@@ -3475,7 +3475,7 @@ const BATTLEGROUNDS = [
           "fr": "Il apparaît au sanctuaire qui vient d'être remporté. Invoqué par la première équipe à tuer 40 gardiens. Il arrive avec l'un de trois pouvoirs — arcanique, glacial ou mortier — et s'en prend aux portes en priorité.",
           "en": "It appears at the Shrine that was just won. Summoned by the first team to kill 40 Guardians. It arrives with one of three powers — Arcane, Frost or Mortar — and goes for the gates first."
         },
-        "image": ""
+        "image": "assets/maps/sanctuaires-infernaux/points/4.jpg"
       },
       {
         "id": "psan27",
@@ -3490,7 +3490,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps entre la voie du haut et celle du milieu, un de chaque côté : un chaman damné et deux molosses. Le chaman réinvoque des molosses au fil du combat. Disponibles à 0:30, ils réapparaissent 4:00 après.",
           "en": "Two camps between the top and middle lanes, one on each side: a Fallen Shaman and two Demon Dogs. The Shaman summons more Dogs as the fight goes on. Available at 0:30, back 4:00 after."
         },
-        "image": ""
+        "image": "assets/maps/sanctuaires-infernaux/points/5.jpg"
       },
       {
         "id": "pmutmu1e801b",
@@ -3505,7 +3505,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps entre la voie du haut et celle du milieu, un de chaque côté : un chaman damné et deux molosses. Le chaman réinvoque des molosses au fil du combat. Disponibles à 0:30, ils réapparaissent 4:00 après.",
           "en": "Two camps between the top and middle lanes, one on each side: a Fallen Shaman and two Demon Dogs. The Shaman summons more Dogs as the fight goes on. Available at 0:30, back 4:00 after."
         },
-        "image": ""
+        "image": "assets/maps/sanctuaires-infernaux/points/6.jpg"
       },
       {
         "id": "psan26",
@@ -3520,7 +3520,7 @@ const BATTLEGROUNDS = [
           "fr": "Trois camps : deux entre la voie du milieu et celle du bas, un de chaque côté, et un au centre sous la voie du bas. Trois empaleurs chacun. Disponibles à 0:30, ils réapparaissent 3:00 après avoir été pris.",
           "en": "Three camps: two between the middle and bottom lanes, one on each side, and one at the centre below the bottom lane. Three Impalers each. Available at 0:30, back 3:00 after being taken."
         },
-        "image": ""
+        "image": "assets/maps/sanctuaires-infernaux/points/7.jpg"
       },
       {
         "id": "pmutmu1e8019",
@@ -3535,7 +3535,7 @@ const BATTLEGROUNDS = [
           "fr": "Trois camps : deux entre la voie du milieu et celle du bas, un de chaque côté, et un au centre sous la voie du bas. Trois empaleurs chacun. Disponibles à 0:30, ils réapparaissent 3:00 après avoir été pris.",
           "en": "Three camps: two between the middle and bottom lanes, one on each side, and one at the centre below the bottom lane. Three Impalers each. Available at 0:30, back 3:00 after being taken."
         },
-        "image": ""
+        "image": "assets/maps/sanctuaires-infernaux/points/8.jpg"
       },
       {
         "id": "pmutmu1e801a",
@@ -3550,7 +3550,7 @@ const BATTLEGROUNDS = [
           "fr": "Trois camps : deux entre la voie du milieu et celle du bas, un de chaque côté, et un au centre sous la voie du bas. Trois empaleurs chacun. Disponibles à 0:30, ils réapparaissent 3:00 après avoir été pris.",
           "en": "Three camps: two between the middle and bottom lanes, one on each side, and one at the centre below the bottom lane. Three Impalers each. Available at 0:30, back 3:00 after being taken."
         },
-        "image": ""
+        "image": "assets/maps/sanctuaires-infernaux/points/9.jpg"
       },
       {
         "id": "psan28",
@@ -3565,7 +3565,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/sanctuaires-infernaux/points/10.jpg"
       },
       {
         "id": "psan29",
@@ -3580,7 +3580,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/sanctuaires-infernaux/points/11.jpg"
       },
       {
         "id": "psan30",
@@ -3595,7 +3595,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/sanctuaires-infernaux/points/12.jpg"
       },
       {
         "id": "psan31",
@@ -3610,7 +3610,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/sanctuaires-infernaux/points/13.jpg"
       },
       {
         "id": "psan32",
@@ -3625,7 +3625,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/sanctuaires-infernaux/points/14.jpg"
       },
       {
         "id": "psan33",
@@ -3640,7 +3640,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/sanctuaires-infernaux/points/15.jpg"
       },
       {
         "id": "pmutmu1e801c",
@@ -3655,7 +3655,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/sanctuaires-infernaux/points/16.jpg"
       },
       {
         "id": "psan34",
@@ -3670,7 +3670,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/sanctuaires-infernaux/points/17.jpg"
       },
       {
         "id": "psan35",
@@ -3685,7 +3685,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/sanctuaires-infernaux/points/18.jpg"
       },
       {
         "id": "psan36",
@@ -3700,7 +3700,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/sanctuaires-infernaux/points/19.jpg"
       },
       {
         "id": "psan37",
@@ -3715,7 +3715,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/sanctuaires-infernaux/points/20.jpg"
       },
       {
         "id": "psan38",
@@ -3730,7 +3730,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/sanctuaires-infernaux/points/21.jpg"
       }
     ],
     "guideVideos": []
@@ -3954,7 +3954,7 @@ const BATTLEGROUNDS = [
           "fr": "Un chaman damné et deux molosses. En voie, le chaman fait réapparaître ses molosses chaque fois qu'ils meurent : il faut l'abattre en premier. Ils infligent 100 % de dégâts supplémentaires aux serviteurs, aux structures et aux invocations. Ce camp part dans la voie du bas. Disponible à 0:30, il réapparaît 4:00 après ; il disparaît quand un Immortel part en voie et revient à sa mort.",
           "en": "A Fallen Shaman and two Fallen Hounds. In lane, the Shaman brings his Hounds back every time they die: kill him first. They deal 100% bonus damage to minions, structures and summons. This camp goes down the bottom lane. Available at 0:30, back 4:00 after; it vanishes while an Immortal is in lane and returns when it dies."
         },
-        "image": ""
+        "image": "assets/maps/champs-eternite/points/5.jpg"
       },
       {
         "id": "ca2",
@@ -3969,7 +3969,7 @@ const BATTLEGROUNDS = [
           "fr": "Un chaman damné et deux molosses. En voie, le chaman fait réapparaître ses molosses chaque fois qu'ils meurent : il faut l'abattre en premier. Ils infligent 100 % de dégâts supplémentaires aux serviteurs, aux structures et aux invocations. Ce camp part dans la voie du haut. Disponible à 0:30, il réapparaît 4:00 après ; il disparaît quand un Immortel part en voie et revient à sa mort.",
           "en": "A Fallen Shaman and two Fallen Hounds. In lane, the Shaman brings his Hounds back every time they die: kill him first. They deal 100% bonus damage to minions, structures and summons. This camp goes down the top lane. Available at 0:30, back 4:00 after; it vanishes while an Immortal is in lane and returns when it dies."
         },
-        "image": ""
+        "image": "assets/maps/champs-eternite/points/6.jpg"
       },
       {
         "id": "pmutmu1e801e",
@@ -3984,7 +3984,7 @@ const BATTLEGROUNDS = [
           "fr": "Trois empaleurs : des unités à distance qui frappent les structures sans s'exposer, mais nettoient mal les vagues. Disponible à 0:30, il réapparaît 3:00 après ; il disparaît quand un Immortel part en voie et revient à sa mort.",
           "en": "Three Impalers: ranged units that hit Structures from safety but clear waves poorly. Available at 0:30, back 3:00 after; it vanishes while an Immortal is in lane and returns when it dies."
         },
-        "image": ""
+        "image": "assets/maps/champs-eternite/points/7.jpg"
       },
       {
         "id": "pmutmu1e801f",
@@ -3999,7 +3999,7 @@ const BATTLEGROUNDS = [
           "fr": "Trois empaleurs : des unités à distance qui frappent les structures sans s'exposer, mais nettoient mal les vagues. Disponible à 0:30, il réapparaît 3:00 après ; il disparaît quand un Immortel part en voie et revient à sa mort.",
           "en": "Three Impalers: ranged units that hit Structures from safety but clear waves poorly. Available at 0:30, back 3:00 after; it vanishes while an Immortal is in lane and returns when it dies."
         },
-        "image": ""
+        "image": "assets/maps/champs-eternite/points/8.jpg"
       },
       {
         "id": "fo1",
@@ -4014,7 +4014,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge. L'objectif revenant 1:45 après la mort de l'Immortel en voie, savoir si la fontaine est disponible pèse autant que les points de vie restants.",
           "en": "Two-minute cooldown. With the objective back 1:45 after the laning Immortal dies, knowing whether the fountain is up matters as much as the health bars."
         },
-        "image": ""
+        "image": "assets/maps/champs-eternite/points/9.jpg"
       },
       {
         "id": "pboemutr41w52",
@@ -4023,7 +4023,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge. L'objectif revenant 1:45 après la mort de l'Immortel en voie, savoir si la fontaine est disponible pèse autant que les points de vie restants.",
           "en": "Two-minute cooldown. With the objective back 1:45 after the laning Immortal dies, knowing whether the fountain is up matters as much as the health bars."
         },
-        "image": "",
+        "image": "assets/maps/champs-eternite/points/10.jpg",
         "x": 21.8,
         "y": 33.7,
         "name": {
@@ -4038,7 +4038,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge. L'objectif revenant 1:45 après la mort de l'Immortel en voie, savoir si la fontaine est disponible pèse autant que les points de vie restants.",
           "en": "Two-minute cooldown. With the objective back 1:45 after the laning Immortal dies, knowing whether the fountain is up matters as much as the health bars."
         },
-        "image": "",
+        "image": "assets/maps/champs-eternite/points/11.jpg",
         "x": 22.9,
         "y": 69.6,
         "name": {
@@ -4053,7 +4053,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge. L'objectif revenant 1:45 après la mort de l'Immortel en voie, savoir si la fontaine est disponible pèse autant que les points de vie restants.",
           "en": "Two-minute cooldown. With the objective back 1:45 after the laning Immortal dies, knowing whether the fountain is up matters as much as the health bars."
         },
-        "image": "",
+        "image": "assets/maps/champs-eternite/points/12.jpg",
         "x": 39.3,
         "y": 83.6,
         "name": {
@@ -4074,7 +4074,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge. L'objectif revenant 1:45 après la mort de l'Immortel en voie, savoir si la fontaine est disponible pèse autant que les points de vie restants.",
           "en": "Two-minute cooldown. With the objective back 1:45 after the laning Immortal dies, knowing whether the fountain is up matters as much as the health bars."
         },
-        "image": ""
+        "image": "assets/maps/champs-eternite/points/13.jpg"
       },
       {
         "id": "pboemutr41w55",
@@ -4083,7 +4083,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge. L'objectif revenant 1:45 après la mort de l'Immortel en voie, savoir si la fontaine est disponible pèse autant que les points de vie restants.",
           "en": "Two-minute cooldown. With the objective back 1:45 after the laning Immortal dies, knowing whether the fountain is up matters as much as the health bars."
         },
-        "image": "",
+        "image": "assets/maps/champs-eternite/points/14.jpg",
         "x": 75.5,
         "y": 29.8,
         "name": {
@@ -4098,7 +4098,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge. L'objectif revenant 1:45 après la mort de l'Immortel en voie, savoir si la fontaine est disponible pèse autant que les points de vie restants.",
           "en": "Two-minute cooldown. With the objective back 1:45 after the laning Immortal dies, knowing whether the fountain is up matters as much as the health bars."
         },
-        "image": "",
+        "image": "assets/maps/champs-eternite/points/15.jpg",
         "x": 76.8,
         "y": 65.5,
         "name": {
@@ -4113,7 +4113,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge. L'objectif revenant 1:45 après la mort de l'Immortel en voie, savoir si la fontaine est disponible pèse autant que les points de vie restants.",
           "en": "Two-minute cooldown. With the objective back 1:45 after the laning Immortal dies, knowing whether the fountain is up matters as much as the health bars."
         },
-        "image": "",
+        "image": "assets/maps/champs-eternite/points/16.jpg",
         "x": 61.5,
         "y": 81.5,
         "name": {
@@ -4280,7 +4280,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux autels au centre, l'un entre la voie du haut et celle du milieu, l'autre entre le milieu et le bas. C'est là qu'on livre les gemmes. 50 pour la première fois, puis 5 de plus à chaque livraison. Mourir avec ses gemmes, c'est les lâcher au sol : tes alliés ont huit secondes pour les ramasser, sous les yeux de l'adversaire.",
           "en": "Two Altars at the centre, one between the top and middle lanes, the other between the middle and bottom lanes. This is where Gems are turned in. 50 the first time, then 5 more each time. Dying with Gems drops them on the ground: your allies have eight seconds to pick them up, in full view of the enemy."
         },
-        "image": ""
+        "image": "assets/maps/tombe-reine-araignee/points/1.jpg"
       },
       {
         "id": "ptom33",
@@ -4295,7 +4295,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux autels au centre, l'un entre la voie du haut et celle du milieu, l'autre entre le milieu et le bas. C'est là qu'on livre les gemmes. 50 pour la première fois, puis 5 de plus à chaque livraison. Mourir avec ses gemmes, c'est les lâcher au sol : tes alliés ont huit secondes pour les ramasser, sous les yeux de l'adversaire.",
           "en": "Two Altars at the centre, one between the top and middle lanes, the other between the middle and bottom lanes. This is where Gems are turned in. 50 the first time, then 5 more each time. Dying with Gems drops them on the ground: your allies have eight seconds to pick them up, in full view of the enemy."
         },
-        "image": ""
+        "image": "assets/maps/tombe-reine-araignee/points/2.jpg"
       },
       {
         "id": "ptom30",
@@ -4310,7 +4310,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps entre la voie du milieu et celle du bas, contre les murs intérieurs, un de chaque côté : trois chevaliers et un sorcier, qui pose un champ d'armure des sorts. Disponibles à 0:30, ils réapparaissent 4:00 après.",
           "en": "Two camps between the middle and bottom lanes, against the inner walls, one on each side: three Knights and a Wizard, who lays a Spell Armor field. Available at 0:30, back 4:00 after."
         },
-        "image": ""
+        "image": "assets/maps/tombe-reine-araignee/points/3.jpg"
       },
       {
         "id": "pmutmu1e801g",
@@ -4325,7 +4325,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps entre la voie du milieu et celle du bas, contre les murs intérieurs, un de chaque côté : trois chevaliers et un sorcier, qui pose un champ d'armure des sorts. Disponibles à 0:30, ils réapparaissent 4:00 après.",
           "en": "Two camps between the middle and bottom lanes, against the inner walls, one on each side: three Knights and a Wizard, who lays a Spell Armor field. Available at 0:30, back 4:00 after."
         },
-        "image": ""
+        "image": "assets/maps/tombe-reine-araignee/points/4.jpg"
       },
       {
         "id": "ptom31",
@@ -4340,7 +4340,7 @@ const BATTLEGROUNDS = [
           "fr": "Un seul camp, en bas au centre : deux géants de siège qui infligent 100 % de dégâts supplémentaires aux structures. Disponible à 0:30, il réapparaît 3:00 après.",
           "en": "A single camp, at the bottom centre: two Siege Giants dealing 100% bonus damage to Structures. Available at 0:30, back 3:00 after."
         },
-        "image": ""
+        "image": "assets/maps/tombe-reine-araignee/points/5.jpg"
       },
       {
         "id": "ptom32",
@@ -4355,7 +4355,7 @@ const BATTLEGROUNDS = [
           "fr": "En haut au centre de la carte. Disponible à 5:00, il réapparaît 5:00 après avoir été pris. Immunisé contre la corruption. Le garder en combat empêche le camp de disparaître pendant la phase des tisserands.",
           "en": "At the top centre of the map. Available at 5:00, back 5:00 after being taken. Immune to Bribe. Keeping it engaged stops the camp vanishing during the Webweaver phase."
         },
-        "image": ""
+        "image": "assets/maps/tombe-reine-araignee/points/6.jpg"
       },
       {
         "id": "pmutmu1e801h",
@@ -4370,7 +4370,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/tombe-reine-araignee/points/7.jpg"
       },
       {
         "id": "ptom34",
@@ -4385,7 +4385,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/tombe-reine-araignee/points/8.jpg"
       },
       {
         "id": "ptom35",
@@ -4400,7 +4400,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/tombe-reine-araignee/points/9.jpg"
       },
       {
         "id": "ptom36",
@@ -4415,7 +4415,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/tombe-reine-araignee/points/10.jpg"
       },
       {
         "id": "ptom37",
@@ -4430,7 +4430,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/tombe-reine-araignee/points/11.jpg"
       },
       {
         "id": "ptom38",
@@ -4445,7 +4445,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/tombe-reine-araignee/points/12.jpg"
       },
       {
         "id": "pmutmu1e801i",
@@ -4460,7 +4460,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/tombe-reine-araignee/points/13.jpg"
       },
       {
         "id": "ptom39",
@@ -4475,7 +4475,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/tombe-reine-araignee/points/14.jpg"
       },
       {
         "id": "ptom40",
@@ -4490,7 +4490,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/tombe-reine-araignee/points/15.jpg"
       },
       {
         "id": "ptom41",
@@ -4505,7 +4505,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/tombe-reine-araignee/points/16.jpg"
       },
       {
         "id": "ptom42",
@@ -4520,7 +4520,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/tombe-reine-araignee/points/17.jpg"
       },
       {
         "id": "ptom43",
@@ -4535,7 +4535,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/tombe-reine-araignee/points/18.jpg"
       }
     ],
     "guideVideos": []
@@ -4717,7 +4717,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux temples actifs au maximum par phase, selon une rotation : haut et milieu d'abord, bas ensuite, puis variable. Deux secondes pour le capturer, 40 tirs plus 5 bonus à 450 dégâts chacun.",
           "en": "Two active Temples at most per phase, on a rotation: top and mid first, bottom next, then variable. Two seconds to capture, 40 shots plus 5 bonus at 450 damage each."
         },
-        "image": ""
+        "image": "assets/maps/temple-celeste/points/1.jpg"
       },
       {
         "id": "pmutmu1e801j",
@@ -4732,7 +4732,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux temples actifs au maximum par phase, selon une rotation : haut et milieu d'abord, bas ensuite, puis variable. Deux secondes pour le capturer, 40 tirs plus 5 bonus à 450 dégâts chacun.",
           "en": "Two active Temples at most per phase, on a rotation: top and mid first, bottom next, then variable. Two seconds to capture, 40 shots plus 5 bonus at 450 damage each."
         },
-        "image": ""
+        "image": "assets/maps/temple-celeste/points/2.jpg"
       },
       {
         "id": "pmutmu1e801k",
@@ -4747,7 +4747,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux temples actifs au maximum par phase, selon une rotation : haut et milieu d'abord, bas ensuite, puis variable. Deux secondes pour le capturer, 40 tirs plus 5 bonus à 450 dégâts chacun.",
           "en": "Two active Temples at most per phase, on a rotation: top and mid first, bottom next, then variable. Two seconds to capture, 40 shots plus 5 bonus at 450 damage each."
         },
-        "image": ""
+        "image": "assets/maps/temple-celeste/points/3.jpg"
       },
       {
         "id": "ptem34",
@@ -4762,7 +4762,7 @@ const BATTLEGROUNDS = [
           "fr": "Une seule, entre la voie du milieu et celle du haut. Elle donne la vision sur le temple du milieu — la seule information qui compte à l'ouverture d'une phase.",
           "en": "Just the one, between the middle and top lanes. It gives vision on the middle Temple — the one piece of information that matters as a phase opens."
         },
-        "image": ""
+        "image": "assets/maps/temple-celeste/points/4.jpg"
       },
       {
         "id": "ptem35",
@@ -4777,7 +4777,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps entre la voie du haut et celle du milieu, un de chaque côté : trois chevaliers et un sorcier, qui pose un champ d'armure des sorts. Disponibles à 0:30, ils réapparaissent 4:00 après.",
           "en": "Two camps between the top and middle lanes, one on each side: three Knights and a Wizard, who lays a Spell Armor field. Available at 0:30, back 4:00 after."
         },
-        "image": ""
+        "image": "assets/maps/temple-celeste/points/5.jpg"
       },
       {
         "id": "pmutmu1e801l",
@@ -4792,7 +4792,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps entre la voie du haut et celle du milieu, un de chaque côté : trois chevaliers et un sorcier, qui pose un champ d'armure des sorts. Disponibles à 0:30, ils réapparaissent 4:00 après.",
           "en": "Two camps between the top and middle lanes, one on each side: three Knights and a Wizard, who lays a Spell Armor field. Available at 0:30, back 4:00 after."
         },
-        "image": ""
+        "image": "assets/maps/temple-celeste/points/6.jpg"
       },
       {
         "id": "ptem36",
@@ -4807,7 +4807,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps entre la voie du milieu et celle du bas, un de chaque côté, deux géants chacun. Leurs rochers sont esquivables, et ils infligent 100 % de dégâts supplémentaires aux structures. Disponibles à 0:30, ils réapparaissent 3:00 après.",
           "en": "Two camps between the middle and bottom lanes, one on each side, two Giants each. Their stones are dodgeable, and they deal 100% bonus damage to Structures. Available at 0:30, back 3:00 after."
         },
-        "image": ""
+        "image": "assets/maps/temple-celeste/points/7.jpg"
       },
       {
         "id": "pmutmu1e801m",
@@ -4822,7 +4822,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps entre la voie du milieu et celle du bas, un de chaque côté, deux géants chacun. Leurs rochers sont esquivables, et ils infligent 100 % de dégâts supplémentaires aux structures. Disponibles à 0:30, ils réapparaissent 3:00 après.",
           "en": "Two camps between the middle and bottom lanes, one on each side, two Giants each. Their stones are dodgeable, and they deal 100% bonus damage to Structures. Available at 0:30, back 3:00 after."
         },
-        "image": ""
+        "image": "assets/maps/temple-celeste/points/8.jpg"
       },
       {
         "id": "ptem37",
@@ -4837,7 +4837,7 @@ const BATTLEGROUNDS = [
           "fr": "Au centre, entre la voie du milieu et celle du bas. Écrasement toutes les 10 secondes, tourbillon de sable toutes les 15. Immunisé contre la corruption. Disponible à 5:00, il réapparaît 5:00 après.",
           "en": "At the centre, between the middle and bottom lanes. Mega Smash every 10 seconds, Whirling Sands every 15. Immune to Bribe. Available at 5:00, back 5:00 after."
         },
-        "image": ""
+        "image": "assets/maps/temple-celeste/points/9.jpg"
       },
       {
         "id": "pmutmu1e801n",
@@ -4852,7 +4852,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/temple-celeste/points/10.jpg"
       },
       {
         "id": "ptem38",
@@ -4867,7 +4867,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/temple-celeste/points/11.jpg"
       },
       {
         "id": "ptem39",
@@ -4882,7 +4882,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/temple-celeste/points/12.jpg"
       },
       {
         "id": "ptem40",
@@ -4897,7 +4897,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/temple-celeste/points/13.jpg"
       },
       {
         "id": "ptem41",
@@ -4912,7 +4912,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/temple-celeste/points/14.jpg"
       },
       {
         "id": "ptem42",
@@ -4927,7 +4927,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/temple-celeste/points/15.jpg"
       },
       {
         "id": "pmutmu1e801o",
@@ -4942,7 +4942,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/temple-celeste/points/16.jpg"
       },
       {
         "id": "ptem43",
@@ -4957,7 +4957,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/temple-celeste/points/17.jpg"
       },
       {
         "id": "ptem44",
@@ -4972,7 +4972,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/temple-celeste/points/18.jpg"
       },
       {
         "id": "ptem45",
@@ -4987,7 +4987,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/temple-celeste/points/19.jpg"
       },
       {
         "id": "ptem46",
@@ -5002,7 +5002,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/temple-celeste/points/20.jpg"
       },
       {
         "id": "ptem47",
@@ -5017,7 +5017,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/temple-celeste/points/21.jpg"
       }
     ],
     "guideVideos": []
@@ -5199,7 +5199,7 @@ const BATTLEGROUNDS = [
           "fr": "Le pirate fantôme à qui l'on livre les doublons, cinq secondes d'incantation. 8 pour la première fois, plus 2 à chaque paiement déjà fait. Une fois servi, il bombarde les forts adverses depuis son navire.",
           "en": "The ghost pirate you hand the Doubloons to, on a five-second channel. 8 the first time, plus 2 for each payment already made. Once served, he bombards the enemy forts from his ship."
         },
-        "image": "assets/maps/baie-coeur-noir/captures/3.jpg"
+        "image": "assets/maps/baie-coeur-noir/points/1.jpg"
       },
       {
         "id": "pbai39",
@@ -5214,7 +5214,7 @@ const BATTLEGROUNDS = [
           "fr": "Cinq doublons par coffre. Le premier apparaît à 1:30 sur la voie du haut, puis par vagues, environ toutes les quatre minutes : par deux, puis par trois.",
           "en": "Five Doubloons per chest. The first appears at 1:30 on the top lane, then in waves, roughly every four minutes: in twos, then threes."
         },
-        "image": "assets/maps/baie-coeur-noir/captures/1.jpg"
+        "image": "assets/maps/baie-coeur-noir/points/2.jpg"
       },
       {
         "id": "pmutm0d83dc6m",
@@ -5229,7 +5229,7 @@ const BATTLEGROUNDS = [
           "fr": "Cinq doublons par coffre. Le premier apparaît à 1:30 sur la voie du haut, puis par vagues, environ toutes les quatre minutes : par deux, puis par trois.",
           "en": "Five Doubloons per chest. The first appears at 1:30 on the top lane, then in waves, roughly every four minutes: in twos, then threes."
         },
-        "image": "assets/maps/baie-coeur-noir/captures/1.jpg"
+        "image": "assets/maps/baie-coeur-noir/points/3.jpg"
       },
       {
         "id": "pmutm0i5v0w9t",
@@ -5244,7 +5244,7 @@ const BATTLEGROUNDS = [
           "fr": "Cinq doublons par coffre. Le premier apparaît à 1:30 sur la voie du haut, puis par vagues, environ toutes les quatre minutes : par deux, puis par trois.",
           "en": "Five Doubloons per chest. The first appears at 1:30 on the top lane, then in waves, roughly every four minutes: in twos, then threes."
         },
-        "image": "assets/maps/baie-coeur-noir/captures/1.jpg"
+        "image": "assets/maps/baie-coeur-noir/points/4.jpg"
       },
       {
         "id": "pmutmu1e801p",
@@ -5259,7 +5259,7 @@ const BATTLEGROUNDS = [
           "fr": "Quatre camps de deux pirates squelettes : deux entre la voie du haut et celle du milieu, deux entre le milieu et le bas. Ils ne poussent pas de voie : ils donnent deux doublons. Disponibles à 0:30, ils réapparaissent 2:30 après.",
           "en": "Four camps of two Skeletal Pirates: two between the top and middle lanes, two between the middle and bottom lanes. They do not push a lane: they hand over two Doubloons. Available at 0:30, back 2:30 after."
         },
-        "image": ""
+        "image": "assets/maps/baie-coeur-noir/points/5.jpg"
       },
       {
         "id": "pbaidmutqvgli",
@@ -5274,7 +5274,7 @@ const BATTLEGROUNDS = [
           "fr": "Quatre camps de deux pirates squelettes : deux entre la voie du haut et celle du milieu, deux entre le milieu et le bas. Ils ne poussent pas de voie : ils donnent deux doublons. Disponibles à 0:30, ils réapparaissent 2:30 après.",
           "en": "Four camps of two Skeletal Pirates: two between the top and middle lanes, two between the middle and bottom lanes. They do not push a lane: they hand over two Doubloons. Available at 0:30, back 2:30 after."
         },
-        "image": ""
+        "image": "assets/maps/baie-coeur-noir/points/6.jpg"
       },
       {
         "id": "pbai40",
@@ -5289,7 +5289,7 @@ const BATTLEGROUNDS = [
           "fr": "Quatre camps de deux pirates squelettes : deux entre la voie du haut et celle du milieu, deux entre le milieu et le bas. Ils ne poussent pas de voie : ils donnent deux doublons. Disponibles à 0:30, ils réapparaissent 2:30 après.",
           "en": "Four camps of two Skeletal Pirates: two between the top and middle lanes, two between the middle and bottom lanes. They do not push a lane: they hand over two Doubloons. Available at 0:30, back 2:30 after."
         },
-        "image": ""
+        "image": "assets/maps/baie-coeur-noir/points/7.jpg"
       },
       {
         "id": "pmutlywxjq0no",
@@ -5304,7 +5304,7 @@ const BATTLEGROUNDS = [
           "fr": "Quatre camps de deux pirates squelettes : deux entre la voie du haut et celle du milieu, deux entre le milieu et le bas. Ils ne poussent pas de voie : ils donnent deux doublons. Disponibles à 0:30, ils réapparaissent 2:30 après.",
           "en": "Four camps of two Skeletal Pirates: two between the top and middle lanes, two between the middle and bottom lanes. They do not push a lane: they hand over two Doubloons. Available at 0:30, back 2:30 after."
         },
-        "image": ""
+        "image": "assets/maps/baie-coeur-noir/points/8.jpg"
       },
       {
         "id": "pbai41",
@@ -5319,7 +5319,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps sur la voie du bas, deux géants chacun. Ils rejoignent la voie et rapportent deux doublons. Disponibles à 0:30, ils réapparaissent 3:00 après.",
           "en": "Two camps on the bottom lane, two Giants each. They join the lane and pay two Doubloons. Available at 0:30, back 3:00 after."
         },
-        "image": ""
+        "image": "assets/maps/baie-coeur-noir/points/9.jpg"
       },
       {
         "id": "pmutlzc8zyokd",
@@ -5334,7 +5334,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps sur la voie du bas, deux géants chacun. Ils rejoignent la voie et rapportent deux doublons. Disponibles à 0:30, ils réapparaissent 3:00 après.",
           "en": "Two camps on the bottom lane, two Giants each. They join the lane and pay two Doubloons. Available at 0:30, back 3:00 after."
         },
-        "image": ""
+        "image": "assets/maps/baie-coeur-noir/points/10.jpg"
       },
       {
         "id": "pbai42",
@@ -5349,7 +5349,7 @@ const BATTLEGROUNDS = [
           "fr": "Sur la voie du haut. Immunisé contre la corruption, il rapporte lui aussi deux doublons. Disponible à 5:00, il réapparaît 5:00 après.",
           "en": "On the top lane. Immune to Bribe, it also pays two Doubloons. Available at 5:00, back 5:00 after."
         },
-        "image": ""
+        "image": "assets/maps/baie-coeur-noir/points/11.jpg"
       },
       {
         "id": "pmutmu1e901s",
@@ -5364,7 +5364,7 @@ const BATTLEGROUNDS = [
           "fr": "Trois chevaliers et un sorcier, qui pose un champ d'armure des sorts autour des unités proches. Comme tous les camps de la carte, il rapporte deux doublons. Disponible à 0:30, il réapparaît 4:00 après avoir été pris.",
           "en": "Three Knights and a Wizard, who lays a Spell Armor field around nearby units. Like every camp on this map, it pays two Doubloons. Available at 0:30, back 4:00 after being taken."
         },
-        "image": ""
+        "image": "assets/maps/baie-coeur-noir/points/12.jpg"
       },
       {
         "id": "pmutnocty2ymj",
@@ -5379,7 +5379,7 @@ const BATTLEGROUNDS = [
           "fr": "Trois chevaliers et un sorcier, qui pose un champ d'armure des sorts autour des unités proches. Comme tous les camps de la carte, il rapporte deux doublons. Disponible à 0:30, il réapparaît 4:00 après avoir été pris.",
           "en": "Three Knights and a Wizard, who lays a Spell Armor field around nearby units. Like every camp on this map, it pays two Doubloons. Available at 0:30, back 4:00 after being taken."
         },
-        "image": ""
+        "image": "assets/maps/baie-coeur-noir/points/13.jpg"
       },
       {
         "id": "pmutmu1e901t",
@@ -5394,7 +5394,7 @@ const BATTLEGROUNDS = [
           "fr": "Trois chevaliers et un sorcier, qui pose un champ d'armure des sorts autour des unités proches. Comme tous les camps de la carte, il rapporte deux doublons. Disponible à 0:30, il réapparaît 4:00 après avoir été pris.",
           "en": "Three Knights and a Wizard, who lays a Spell Armor field around nearby units. Like every camp on this map, it pays two Doubloons. Available at 0:30, back 4:00 after being taken."
         },
-        "image": ""
+        "image": "assets/maps/baie-coeur-noir/points/14.jpg"
       },
       {
         "id": "pmutmu1e901u",
@@ -5409,7 +5409,7 @@ const BATTLEGROUNDS = [
           "fr": "Entre la voie du milieu et celle du bas, sur les chemins qui mènent à Cœur-Noir. La tenir, c'est voir qui part livrer des doublons. On la capture en restant dans la zone ; elle redevient neutre après 45 secondes sans personne.",
           "en": "Between the middle and bottom lanes, on the paths leading to Blackheart. Holding it means seeing who goes to turn in Doubloons. Capture it by standing in the area; it turns neutral again after 45 seconds unoccupied."
         },
-        "image": ""
+        "image": "assets/maps/baie-coeur-noir/points/15.jpg"
       },
       {
         "id": "pmutmu1e901v",
@@ -5424,7 +5424,7 @@ const BATTLEGROUNDS = [
           "fr": "Entre la voie du milieu et celle du bas, sur les chemins qui mènent à Cœur-Noir. La tenir, c'est voir qui part livrer des doublons. On la capture en restant dans la zone ; elle redevient neutre après 45 secondes sans personne.",
           "en": "Between the middle and bottom lanes, on the paths leading to Blackheart. Holding it means seeing who goes to turn in Doubloons. Capture it by standing in the area; it turns neutral again after 45 seconds unoccupied."
         },
-        "image": ""
+        "image": "assets/maps/baie-coeur-noir/points/16.jpg"
       },
       {
         "id": "pmutmu1e901w",
@@ -5439,7 +5439,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/baie-coeur-noir/points/17.jpg"
       },
       {
         "id": "pmutnovld3wh1",
@@ -5454,7 +5454,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/baie-coeur-noir/points/18.jpg"
       },
       {
         "id": "pmutnouk4z7im",
@@ -5469,7 +5469,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/baie-coeur-noir/points/19.jpg"
       },
       {
         "id": "pmutpq8w4kdn3",
@@ -5484,7 +5484,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/baie-coeur-noir/points/20.jpg"
       },
       {
         "id": "pmutpqcqt2kd9",
@@ -5499,7 +5499,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/baie-coeur-noir/points/21.jpg"
       },
       {
         "id": "pmutpqmrlmf3m",
@@ -5514,7 +5514,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/baie-coeur-noir/points/22.jpg"
       },
       {
         "id": "pmutmu1e901x",
@@ -5529,7 +5529,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/baie-coeur-noir/points/23.jpg"
       },
       {
         "id": "pmutnpxef0of5",
@@ -5544,7 +5544,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/baie-coeur-noir/points/24.jpg"
       },
       {
         "id": "pmutnpwqx37v1",
@@ -5559,7 +5559,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/baie-coeur-noir/points/25.jpg"
       },
       {
         "id": "pmutpp73biwn7",
@@ -5574,7 +5574,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/baie-coeur-noir/points/26.jpg"
       },
       {
         "id": "pmutpp8t6jkye",
@@ -5589,7 +5589,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/baie-coeur-noir/points/27.jpg"
       },
       {
         "id": "pmutpp9vlgwuq",
@@ -5604,7 +5604,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/baie-coeur-noir/points/28.jpg"
       }
     ],
     "guideVideos": []
@@ -5755,14 +5755,14 @@ const BATTLEGROUNDS = [
         "x": 50.4,
         "y": 19.1,
         "name": {
-          "fr": "Sanctuaire de la lune — haut",
-          "en": "Moon Shrine — top"
+          "fr": "Sanctuaire du soleil — haut",
+          "en": "Sun Shrine — top"
         },
         "description": {
-          "fr": "Le second sanctuaire, mêmes règles que celui du soleil. C'est la simultanéité qui compte : perdre l'un pendant qu'on prend l'autre, et la statue reste éteinte.",
-          "en": "The second Shrine, same rules as the Sun one. Simultaneity is what counts: lose one while taking the other, and the statue stays dark."
+          "fr": "Le second sanctuaire, mêmes règles que celui de la lune. C'est la simultanéité qui compte : perdre l'un pendant qu'on prend l'autre, et la statue reste éteinte.",
+          "en": "The second Shrine, same rules as the Moon one. Simultaneity is what counts: lose one while taking the other, and the statue stays dark."
         },
-        "image": "assets/maps/comte-du-dragon/captures/3.jpg"
+        "image": "assets/maps/comte-du-dragon/points/1.jpg"
       },
       {
         "id": "pdrg1",
@@ -5770,14 +5770,14 @@ const BATTLEGROUNDS = [
         "x": 50.3,
         "y": 78.1,
         "name": {
-          "fr": "Sanctuaire du soleil — bas",
-          "en": "Sun Shrine — bottom"
+          "fr": "Sanctuaire de la lune — bas",
+          "en": "Moon Shrine — bottom"
         },
         "description": {
           "fr": "L'un des deux sanctuaires à tenir. Quatre secondes pour le capturer s'il est neutre, huit s'il appartient à l'adversaire. Le tenir seul ne sert à rien : la statue ne s'active que si les deux sont à toi en même temps.",
           "en": "One of the two Shrines to hold. Four seconds to capture if neutral, eight if the enemy owns it. Holding it alone achieves nothing: the statue only activates when both are yours at the same time."
         },
-        "image": "assets/maps/comte-du-dragon/captures/5.jpg"
+        "image": "assets/maps/comte-du-dragon/points/2.jpg"
       },
       {
         "id": "pdrg3",
@@ -5792,7 +5792,7 @@ const BATTLEGROUNDS = [
           "fr": "Au centre de la voie du milieu. Les deux sanctuaires tenus l'activent ; un héros s'y rend alors et incante trois secondes pour incarner le dragon. Il tient 55 secondes, plus 2 par minute de jeu écoulée. La statue redevient disponible deux minutes après la mort du chevalier.",
           "en": "At the centre of the middle lane. Both Shrines held activate it; a Hero then walks up and channels for three seconds to become the Dragon. It lasts 55 seconds, plus 2 per minute of game time elapsed. The statue comes back two minutes after the Dragon Knight dies."
         },
-        "image": "assets/maps/comte-du-dragon/objectifs/2.jpg"
+        "image": "assets/maps/comte-du-dragon/points/3.jpg"
       },
       {
         "id": "pdrg4",
@@ -5822,7 +5822,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps entre la voie du haut et celle du milieu, un de chaque côté. Trois chevaliers et un sorcier, qui pose un champ d'armure des sorts autour des unités proches. Disponibles à 0:30, ils réapparaissent 4:00 après avoir été pris. À capturer vers 1:30 pour qu'ils arrivent dans la voie avec la vague.",
           "en": "Two camps between the top and middle lanes, one on each side. Three Knights and a Wizard, who lays a Spell Armor field around nearby units. Available at 0:30, back 4:00 after being taken. Worth capturing around 1:30 so they reach the lane with the wave."
         },
-        "image": "assets/maps/comte-du-dragon/captures/2.jpg"
+        "image": "assets/maps/comte-du-dragon/points/5.jpg"
       },
       {
         "id": "pdrg6",
@@ -5837,7 +5837,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps entre la voie du haut et celle du milieu, un de chaque côté. Trois chevaliers et un sorcier, qui pose un champ d'armure des sorts autour des unités proches. Disponibles à 0:30, ils réapparaissent 4:00 après avoir été pris. À capturer vers 1:30 pour qu'ils arrivent dans la voie avec la vague.",
           "en": "Two camps between the top and middle lanes, one on each side. Three Knights and a Wizard, who lays a Spell Armor field around nearby units. Available at 0:30, back 4:00 after being taken. Worth capturing around 1:30 so they reach the lane with the wave."
         },
-        "image": "assets/maps/comte-du-dragon/captures/2.jpg"
+        "image": "assets/maps/comte-du-dragon/points/6.jpg"
       },
       {
         "id": "pdrg7",
@@ -5849,10 +5849,10 @@ const BATTLEGROUNDS = [
           "en": "Bruiser Camp — bottom"
         },
         "description": {
-          "fr": "Le cinquième camp de la carte, au centre sous le sanctuaire du soleil, à égale distance des deux bases. Trois chevaliers et un sorcier, comme ceux du haut. Disponible à 0:30, il réapparaît 4:00 après avoir été pris.",
-          "en": "The map's fifth camp, in the centre below the Sun Shrine, equally far from both bases. Three Knights and a Wizard, like the upper ones. Available at 0:30, back 4:00 after being taken."
+          "fr": "Le cinquième camp de la carte, au centre sous le sanctuaire de la lune, à égale distance des deux bases. Trois chevaliers et un sorcier, comme ceux du haut. Disponible à 0:30, il réapparaît 4:00 après avoir été pris.",
+          "en": "The map's fifth camp, in the centre below the Moon Shrine, equally far from both bases. Three Knights and a Wizard, like the upper ones. Available at 0:30, back 4:00 after being taken."
         },
-        "image": "assets/maps/comte-du-dragon/captures/2.jpg"
+        "image": "assets/maps/comte-du-dragon/points/7.jpg"
       },
       {
         "id": "pdrg8",
@@ -5867,7 +5867,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps entre la voie du milieu et celle du bas, près des forts. Deux géants de siège, aux rochers esquivables, qui infligent 100 % de dégâts supplémentaires aux structures. Disponibles à 0:30, ils réapparaissent 3:00 après. À prendre vers 0:42 pour qu'ils partent avec la vague.",
           "en": "Two camps between the middle and bottom lanes, near the forts. Two Siege Giants, with dodgeable stones, dealing 100% bonus damage to Structures. Available at 0:30, back 3:00 after. Worth taking around 0:42 so they leave with the wave."
         },
-        "image": ""
+        "image": "assets/maps/comte-du-dragon/points/8.jpg"
       },
       {
         "id": "pdrg9",
@@ -5882,7 +5882,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps entre la voie du milieu et celle du bas, près des forts. Deux géants de siège, aux rochers esquivables, qui infligent 100 % de dégâts supplémentaires aux structures. Disponibles à 0:30, ils réapparaissent 3:00 après. À prendre vers 0:42 pour qu'ils partent avec la vague.",
           "en": "Two camps between the middle and bottom lanes, near the forts. Two Siege Giants, with dodgeable stones, dealing 100% bonus damage to Structures. Available at 0:30, back 3:00 after. Worth taking around 0:42 so they leave with the wave."
         },
-        "image": ""
+        "image": "assets/maps/comte-du-dragon/points/9.jpg"
       },
       {
         "id": "pdrg10",
@@ -5897,7 +5897,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Le dragon revenant deux minutes après sa mort, elle se dépense dès qu'elle est prête plutôt que d'être gardée. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. With the Dragon back two minutes after it dies, spend it as soon as it is up rather than saving it. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/comte-du-dragon/points/10.jpg"
       },
       {
         "id": "pdrg11",
@@ -5912,7 +5912,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Le dragon revenant deux minutes après sa mort, elle se dépense dès qu'elle est prête plutôt que d'être gardée. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. With the Dragon back two minutes after it dies, spend it as soon as it is up rather than saving it. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/comte-du-dragon/points/11.jpg"
       },
       {
         "id": "pdrg12",
@@ -5927,7 +5927,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Le dragon revenant deux minutes après sa mort, elle se dépense dès qu'elle est prête plutôt que d'être gardée. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. With the Dragon back two minutes after it dies, spend it as soon as it is up rather than saving it. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/comte-du-dragon/points/12.jpg"
       },
       {
         "id": "pdrg13",
@@ -5942,7 +5942,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Le dragon revenant deux minutes après sa mort, elle se dépense dès qu'elle est prête plutôt que d'être gardée. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. With the Dragon back two minutes after it dies, spend it as soon as it is up rather than saving it. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/comte-du-dragon/points/13.jpg"
       },
       {
         "id": "pdrg14",
@@ -5957,7 +5957,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Le dragon revenant deux minutes après sa mort, elle se dépense dès qu'elle est prête plutôt que d'être gardée. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. With the Dragon back two minutes after it dies, spend it as soon as it is up rather than saving it. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/comte-du-dragon/points/14.jpg"
       },
       {
         "id": "pdrg15",
@@ -5972,7 +5972,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Le dragon revenant deux minutes après sa mort, elle se dépense dès qu'elle est prête plutôt que d'être gardée. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. With the Dragon back two minutes after it dies, spend it as soon as it is up rather than saving it. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/comte-du-dragon/points/15.jpg"
       },
       {
         "id": "pdrg16",
@@ -5987,7 +5987,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Le dragon revenant deux minutes après sa mort, elle se dépense dès qu'elle est prête plutôt que d'être gardée. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. With the Dragon back two minutes after it dies, spend it as soon as it is up rather than saving it. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/comte-du-dragon/points/16.jpg"
       },
       {
         "id": "pdrg17",
@@ -6002,7 +6002,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Le dragon revenant deux minutes après sa mort, elle se dépense dès qu'elle est prête plutôt que d'être gardée. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. With the Dragon back two minutes after it dies, spend it as soon as it is up rather than saving it. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/comte-du-dragon/points/17.jpg"
       },
       {
         "id": "pdrg18",
@@ -6017,7 +6017,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Le dragon revenant deux minutes après sa mort, elle se dépense dès qu'elle est prête plutôt que d'être gardée. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. With the Dragon back two minutes after it dies, spend it as soon as it is up rather than saving it. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/comte-du-dragon/points/18.jpg"
       },
       {
         "id": "pdrg19",
@@ -6032,7 +6032,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Le dragon revenant deux minutes après sa mort, elle se dépense dès qu'elle est prête plutôt que d'être gardée. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. With the Dragon back two minutes after it dies, spend it as soon as it is up rather than saving it. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/comte-du-dragon/points/19.jpg"
       },
       {
         "id": "pdrg20",
@@ -6047,7 +6047,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Le dragon revenant deux minutes après sa mort, elle se dépense dès qu'elle est prête plutôt que d'être gardée. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. With the Dragon back two minutes after it dies, spend it as soon as it is up rather than saving it. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/comte-du-dragon/points/20.jpg"
       },
       {
         "id": "pdrg21",
@@ -6062,7 +6062,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Le dragon revenant deux minutes après sa mort, elle se dépense dès qu'elle est prête plutôt que d'être gardée. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. With the Dragon back two minutes after it dies, spend it as soon as it is up rather than saving it. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/comte-du-dragon/points/21.jpg"
       }
     ],
     "guideVideos": []
@@ -6250,7 +6250,7 @@ const BATTLEGROUNDS = [
           "fr": "Six secondes d'incantation pour s'en emparer. Trois tributs déclenchent la malédiction : 70 secondes pendant lesquelles les forts adverses ne tirent plus et leurs serviteurs tombent à un point de vie.",
           "en": "A six-second channel to claim it. Three Tributes trigger the Curse: 70 seconds during which enemy Forts stop firing and their Minions drop to one Health."
         },
-        "image": "assets/maps/val-maudit/captures/1.jpg"
+        "image": "assets/maps/val-maudit/points/1.jpg"
       },
       {
         "id": "pmutmu1e901y",
@@ -6265,7 +6265,7 @@ const BATTLEGROUNDS = [
           "fr": "Six secondes d'incantation pour s'en emparer. Trois tributs déclenchent la malédiction : 70 secondes pendant lesquelles les forts adverses ne tirent plus et leurs serviteurs tombent à un point de vie.",
           "en": "A six-second channel to claim it. Three Tributes trigger the Curse: 70 seconds during which enemy Forts stop firing and their Minions drop to one Health."
         },
-        "image": "assets/maps/val-maudit/captures/1.jpg"
+        "image": "assets/maps/val-maudit/points/2.jpg"
       },
       {
         "id": "pmutmu1e901z",
@@ -6280,7 +6280,7 @@ const BATTLEGROUNDS = [
           "fr": "Six secondes d'incantation pour s'en emparer. Trois tributs déclenchent la malédiction : 70 secondes pendant lesquelles les forts adverses ne tirent plus et leurs serviteurs tombent à un point de vie.",
           "en": "A six-second channel to claim it. Three Tributes trigger the Curse: 70 seconds during which enemy Forts stop firing and their Minions drop to one Health."
         },
-        "image": "assets/maps/val-maudit/captures/1.jpg"
+        "image": "assets/maps/val-maudit/points/3.jpg"
       },
       {
         "id": "pmutmu1e9020",
@@ -6295,7 +6295,7 @@ const BATTLEGROUNDS = [
           "fr": "Six secondes d'incantation pour s'en emparer. Trois tributs déclenchent la malédiction : 70 secondes pendant lesquelles les forts adverses ne tirent plus et leurs serviteurs tombent à un point de vie.",
           "en": "A six-second channel to claim it. Three Tributes trigger the Curse: 70 seconds during which enemy Forts stop firing and their Minions drop to one Health."
         },
-        "image": "assets/maps/val-maudit/captures/1.jpg"
+        "image": "assets/maps/val-maudit/points/4.jpg"
       },
       {
         "id": "pmutmu1e9021",
@@ -6310,7 +6310,7 @@ const BATTLEGROUNDS = [
           "fr": "Six secondes d'incantation pour s'en emparer. Trois tributs déclenchent la malédiction : 70 secondes pendant lesquelles les forts adverses ne tirent plus et leurs serviteurs tombent à un point de vie.",
           "en": "A six-second channel to claim it. Three Tributes trigger the Curse: 70 seconds during which enemy Forts stop firing and their Minions drop to one Health."
         },
-        "image": "assets/maps/val-maudit/captures/1.jpg"
+        "image": "assets/maps/val-maudit/points/5.jpg"
       },
       {
         "id": "pmutmu1e9022",
@@ -6325,7 +6325,7 @@ const BATTLEGROUNDS = [
           "fr": "Six secondes d'incantation pour s'en emparer. Trois tributs déclenchent la malédiction : 70 secondes pendant lesquelles les forts adverses ne tirent plus et leurs serviteurs tombent à un point de vie.",
           "en": "A six-second channel to claim it. Three Tributes trigger the Curse: 70 seconds during which enemy Forts stop firing and their Minions drop to one Health."
         },
-        "image": "assets/maps/val-maudit/captures/1.jpg"
+        "image": "assets/maps/val-maudit/points/6.jpg"
       },
       {
         "id": "pval48",
@@ -6340,7 +6340,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps, deux géants chacun, dont les rochers sont esquivables. 100 % de dégâts supplémentaires aux structures. Disponibles à 0:30, ils réapparaissent 3:00 après.",
           "en": "Two camps, two Giants each, whose stones are dodgeable. 100% bonus damage to Structures. Available at 0:30, back 3:00 after."
         },
-        "image": ""
+        "image": "assets/maps/val-maudit/points/7.jpg"
       },
       {
         "id": "pmutmu1e9023",
@@ -6355,7 +6355,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps, deux géants chacun, dont les rochers sont esquivables. 100 % de dégâts supplémentaires aux structures. Disponibles à 0:30, ils réapparaissent 3:00 après.",
           "en": "Two camps, two Giants each, whose stones are dodgeable. 100% bonus damage to Structures. Available at 0:30, back 3:00 after."
         },
-        "image": ""
+        "image": "assets/maps/val-maudit/points/8.jpg"
       },
       {
         "id": "pval49",
@@ -6370,7 +6370,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps de trois chevaliers et un sorcier, qui pose un champ d'armure des sorts autour des unités proches. Disponibles à 0:30, ils réapparaissent 4:00 après.",
           "en": "Two camps of three Knights and a Wizard, who lays a Spell Armor field around nearby units. Available at 0:30, back 4:00 after."
         },
-        "image": ""
+        "image": "assets/maps/val-maudit/points/9.jpg"
       },
       {
         "id": "pmutmu1e9024",
@@ -6385,7 +6385,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps de trois chevaliers et un sorcier, qui pose un champ d'armure des sorts autour des unités proches. Disponibles à 0:30, ils réapparaissent 4:00 après.",
           "en": "Two camps of three Knights and a Wizard, who lays a Spell Armor field around nearby units. Available at 0:30, back 4:00 after."
         },
-        "image": ""
+        "image": "assets/maps/val-maudit/points/10.jpg"
       },
       {
         "id": "pval50",
@@ -6400,7 +6400,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps sur cette carte. Écrasement toutes les 10 secondes, racines toutes les 15. Immunisés contre la corruption. Disponibles à 5:00, ils réapparaissent 5:00 après.",
           "en": "Two camps on this map. Mega Smash every 10 seconds, Binding Roots every 15. Immune to Bribe. Available at 5:00, back 5:00 after."
         },
-        "image": "assets/maps/val-maudit/captures/4.jpg"
+        "image": "assets/maps/val-maudit/points/11.jpg"
       },
       {
         "id": "pmutmu1e9025",
@@ -6415,7 +6415,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps sur cette carte. Écrasement toutes les 10 secondes, racines toutes les 15. Immunisés contre la corruption. Disponibles à 5:00, ils réapparaissent 5:00 après.",
           "en": "Two camps on this map. Mega Smash every 10 seconds, Binding Roots every 15. Immune to Bribe. Available at 5:00, back 5:00 after."
         },
-        "image": "assets/maps/val-maudit/captures/4.jpg"
+        "image": "assets/maps/val-maudit/points/12.jpg"
       },
       {
         "id": "pval51",
@@ -6430,7 +6430,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux tours, près des camps de siège. Elles donnent la vision sur les chemins qui mènent aux tributs. On la capture en restant dans la zone ; elle redevient neutre après 45 secondes sans personne.",
           "en": "Two towers, near the Siege Camps. They give vision over the paths leading to the Tributes. Capture one by standing in the area; it turns neutral again after 45 seconds unoccupied."
         },
-        "image": ""
+        "image": "assets/maps/val-maudit/points/13.jpg"
       },
       {
         "id": "pmutmu1e9026",
@@ -6445,7 +6445,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux tours, près des camps de siège. Elles donnent la vision sur les chemins qui mènent aux tributs. On la capture en restant dans la zone ; elle redevient neutre après 45 secondes sans personne.",
           "en": "Two towers, near the Siege Camps. They give vision over the paths leading to the Tributes. Capture one by standing in the area; it turns neutral again after 45 seconds unoccupied."
         },
-        "image": ""
+        "image": "assets/maps/val-maudit/points/14.jpg"
       },
       {
         "id": "pmutmu1e9027",
@@ -6460,7 +6460,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/val-maudit/points/15.jpg"
       },
       {
         "id": "pvalmutv5xgt0",
@@ -6469,7 +6469,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/val-maudit/points/16.jpg",
         "x": 26.2,
         "y": 54.4,
         "name": {
@@ -6484,7 +6484,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/val-maudit/points/17.jpg",
         "x": 19.6,
         "y": 67,
         "name": {
@@ -6499,7 +6499,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/val-maudit/points/18.jpg",
         "x": 39.1,
         "y": 13.9,
         "name": {
@@ -6514,7 +6514,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/val-maudit/points/19.jpg",
         "x": 39.4,
         "y": 46.3,
         "name": {
@@ -6529,7 +6529,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/val-maudit/points/20.jpg",
         "x": 41,
         "y": 83.6,
         "name": {
@@ -6550,7 +6550,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/val-maudit/points/21.jpg"
       },
       {
         "id": "pvalmutv5xgt5",
@@ -6559,7 +6559,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/val-maudit/points/22.jpg",
         "x": 74.3,
         "y": 45.2,
         "name": {
@@ -6574,7 +6574,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/val-maudit/points/23.jpg",
         "x": 83,
         "y": 63,
         "name": {
@@ -6589,7 +6589,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/val-maudit/points/24.jpg",
         "x": 59.5,
         "y": 16.2,
         "name": {
@@ -6604,7 +6604,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/val-maudit/points/25.jpg",
         "x": 61.1,
         "y": 53.3,
         "name": {
@@ -6619,7 +6619,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/val-maudit/points/26.jpg",
         "x": 61.4,
         "y": 85.7,
         "name": {
@@ -6799,7 +6799,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux balises, une au-dessus du centre et une en dessous. Il faut tenir les deux en même temps pour que ta cellule se remplisse. Trois secondes de capture si elle est neutre, six si l'adversaire la tient. La progression monte de 2 % toutes les 0,75 seconde.",
           "en": "Two Beacons, one above the centre and one below. You must hold both at once for your cell to fill. Three seconds to capture if neutral, six if the enemy holds it. Progress climbs 2% every 0.75 seconds."
         },
-        "image": ""
+        "image": "assets/maps/laboratoire-braxis/points/1.jpg"
       },
       {
         "id": "pmutmu1e9029",
@@ -6814,7 +6814,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux balises, une au-dessus du centre et une en dessous. Il faut tenir les deux en même temps pour que ta cellule se remplisse. Trois secondes de capture si elle est neutre, six si l'adversaire la tient. La progression monte de 2 % toutes les 0,75 seconde.",
           "en": "Two Beacons, one above the centre and one below. You must hold both at once for your cell to fill. Three seconds to capture if neutral, six if the enemy holds it. Progress climbs 2% every 0.75 seconds."
         },
-        "image": ""
+        "image": "assets/maps/laboratoire-braxis/points/2.jpg"
       },
       {
         "id": "plab53",
@@ -6829,7 +6829,7 @@ const BATTLEGROUNDS = [
           "fr": "Quatre cellules, deux par voie : une à chaque équipe. À chaque phase, une seule s'active par voie, une de chaque équipe : ta vague et celle d'en face partent donc dans des voies opposées. Dès que l'une est pleine, les deux s'ouvrent. La composition dépend du pourcentage atteint.",
           "en": "Four cells, two per lane: one for each team. Each phase, only one activates per lane, one from each team: your wave and theirs therefore leave into opposite lanes. As soon as either is full, both open. The composition depends on the percentage reached."
         },
-        "image": ""
+        "image": "assets/maps/laboratoire-braxis/points/3.jpg"
       },
       {
         "id": "pmutmu1e902a",
@@ -6844,7 +6844,7 @@ const BATTLEGROUNDS = [
           "fr": "Quatre cellules, deux par voie : une à chaque équipe. À chaque phase, une seule s'active par voie, une de chaque équipe : ta vague et celle d'en face partent donc dans des voies opposées. Dès que l'une est pleine, les deux s'ouvrent. La composition dépend du pourcentage atteint.",
           "en": "Four cells, two per lane: one for each team. Each phase, only one activates per lane, one from each team: your wave and theirs therefore leave into opposite lanes. As soon as either is full, both open. The composition depends on the percentage reached."
         },
-        "image": ""
+        "image": "assets/maps/laboratoire-braxis/points/4.jpg"
       },
       {
         "id": "plab57",
@@ -6859,7 +6859,7 @@ const BATTLEGROUNDS = [
           "fr": "Quatre cellules, deux par voie : une à chaque équipe. À chaque phase, une seule s'active par voie, une de chaque équipe : ta vague et celle d'en face partent donc dans des voies opposées. Dès que l'une est pleine, les deux s'ouvrent. La composition dépend du pourcentage atteint.",
           "en": "Four cells, two per lane: one for each team. Each phase, only one activates per lane, one from each team: your wave and theirs therefore leave into opposite lanes. As soon as either is full, both open. The composition depends on the percentage reached."
         },
-        "image": ""
+        "image": "assets/maps/laboratoire-braxis/points/5.jpg"
       },
       {
         "id": "plab58",
@@ -6874,7 +6874,7 @@ const BATTLEGROUNDS = [
           "fr": "Quatre cellules, deux par voie : une à chaque équipe. À chaque phase, une seule s'active par voie, une de chaque équipe : ta vague et celle d'en face partent donc dans des voies opposées. Dès que l'une est pleine, les deux s'ouvrent. La composition dépend du pourcentage atteint.",
           "en": "Four cells, two per lane: one for each team. Each phase, only one activates per lane, one from each team: your wave and theirs therefore leave into opposite lanes. As soon as either is full, both open. The composition depends on the percentage reached."
         },
-        "image": ""
+        "image": "assets/maps/laboratoire-braxis/points/6.jpg"
       },
       {
         "id": "plab54",
@@ -6889,7 +6889,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps, au nord-est et au sud-ouest du centre, deux hellions chacun. Disponibles à 0:30, ils réapparaissent 3:00 après avoir été pris.",
           "en": "Two camps, north-east and south-west of the centre, two Hellbats each. Available at 0:30, back 3:00 after being taken."
         },
-        "image": ""
+        "image": "assets/maps/laboratoire-braxis/points/7.jpg"
       },
       {
         "id": "pmutmu1e902b",
@@ -6904,7 +6904,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps, au nord-est et au sud-ouest du centre, deux hellions chacun. Disponibles à 0:30, ils réapparaissent 3:00 après avoir été pris.",
           "en": "Two camps, north-east and south-west of the centre, two Hellbats each. Available at 0:30, back 3:00 after being taken."
         },
-        "image": ""
+        "image": "assets/maps/laboratoire-braxis/points/8.jpg"
       },
       {
         "id": "plab55",
@@ -6919,7 +6919,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps, au nord-ouest et au sud-est du centre : trois goliaths et un corbeau. Disponibles à 0:30, ils réapparaissent 4:00 après.",
           "en": "Two camps, north-west and south-east of the centre: three Goliaths and a Raven. Available at 0:30, back 4:00 after."
         },
-        "image": ""
+        "image": "assets/maps/laboratoire-braxis/points/9.jpg"
       },
       {
         "id": "pmutmu1e902c",
@@ -6934,7 +6934,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps, au nord-ouest et au sud-est du centre : trois goliaths et un corbeau. Disponibles à 0:30, ils réapparaissent 4:00 après.",
           "en": "Two camps, north-west and south-east of the centre: three Goliaths and a Raven. Available at 0:30, back 4:00 after."
         },
-        "image": ""
+        "image": "assets/maps/laboratoire-braxis/points/10.jpg"
       },
       {
         "id": "plab56",
@@ -6949,7 +6949,7 @@ const BATTLEGROUNDS = [
           "fr": "Au centre de la carte. Une fois pris, il part dans la voie où les structures adverses sont les moins entamées. Immunisé contre la corruption. Disponible à 5:00, il réapparaît 5:00 après. Le prendre tôt demande une composition faite pour ça.",
           "en": "At the centre of the map. Once taken, it heads for the lane where enemy structures are least damaged. Immune to Bribe. Available at 5:00, back 5:00 after. Taking it early asks for a composition built for it."
         },
-        "image": ""
+        "image": "assets/maps/laboratoire-braxis/points/11.jpg"
       },
       {
         "id": "pmutmu1e902d",
@@ -6964,7 +6964,7 @@ const BATTLEGROUNDS = [
           "fr": "Un générateur au-dessus de la voie du haut, un autre sous celle du bas. Ils sont placés de façon qu'un héros qui tient la balise voisine ne puisse pas ramasser le globe de régénération sans la quitter.",
           "en": "One spawner above the top lane, another below the bottom lane. They sit where a Hero holding the nearby Beacon cannot grab the Regeneration Globe without leaving it."
         },
-        "image": ""
+        "image": "assets/maps/laboratoire-braxis/points/12.jpg"
       },
       {
         "id": "pmutmu1e902e",
@@ -6979,7 +6979,7 @@ const BATTLEGROUNDS = [
           "fr": "Un générateur au-dessus de la voie du haut, un autre sous celle du bas. Ils sont placés de façon qu'un héros qui tient la balise voisine ne puisse pas ramasser le globe de régénération sans la quitter.",
           "en": "One spawner above the top lane, another below the bottom lane. They sit where a Hero holding the nearby Beacon cannot grab the Regeneration Globe without leaving it."
         },
-        "image": ""
+        "image": "assets/maps/laboratoire-braxis/points/13.jpg"
       },
       {
         "id": "plab59",
@@ -6994,7 +6994,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/laboratoire-braxis/points/14.jpg"
       },
       {
         "id": "plab60",
@@ -7009,7 +7009,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/laboratoire-braxis/points/15.jpg"
       },
       {
         "id": "pmutmu1e902f",
@@ -7024,7 +7024,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/laboratoire-braxis/points/16.jpg"
       },
       {
         "id": "plab61",
@@ -7039,7 +7039,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/laboratoire-braxis/points/17.jpg"
       },
       {
         "id": "plab62",
@@ -7054,7 +7054,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/laboratoire-braxis/points/18.jpg"
       },
       {
         "id": "plab63",
@@ -7069,7 +7069,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/laboratoire-braxis/points/19.jpg"
       },
       {
         "id": "plab64",
@@ -7084,7 +7084,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/laboratoire-braxis/points/20.jpg"
       },
       {
         "id": "pmutmu1e902g",
@@ -7099,7 +7099,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/laboratoire-braxis/points/21.jpg"
       },
       {
         "id": "plab65",
@@ -7114,7 +7114,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/laboratoire-braxis/points/22.jpg"
       },
       {
         "id": "plab66",
@@ -7129,7 +7129,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/laboratoire-braxis/points/23.jpg"
       }
     ],
     "guideVideos": []
@@ -7311,7 +7311,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux à quatre apparaissent à la fois sur les trois voies. Cinq secondes d'incantation pour en ramasser une, puis trois secondes pour la lancer et quatre de délai avant l'explosion.",
           "en": "Two to four appear at a time across the three lanes. A five-second channel to pick one up, then three seconds to launch and a four-second delay before it lands."
         },
-        "image": ""
+        "image": "assets/maps/menace-nucleaire/points/1.jpg"
       },
       {
         "id": "pmen57",
@@ -7326,7 +7326,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux à quatre apparaissent à la fois sur les trois voies. Cinq secondes d'incantation pour en ramasser une, puis trois secondes pour la lancer et quatre de délai avant l'explosion.",
           "en": "Two to four appear at a time across the three lanes. A five-second channel to pick one up, then three seconds to launch and a four-second delay before it lands."
         },
-        "image": ""
+        "image": "assets/maps/menace-nucleaire/points/2.jpg"
       },
       {
         "id": "pmutmu1e902i",
@@ -7341,7 +7341,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux à quatre apparaissent à la fois sur les trois voies. Cinq secondes d'incantation pour en ramasser une, puis trois secondes pour la lancer et quatre de délai avant l'explosion.",
           "en": "Two to four appear at a time across the three lanes. A five-second channel to pick one up, then three seconds to launch and a four-second delay before it lands."
         },
-        "image": ""
+        "image": "assets/maps/menace-nucleaire/points/3.jpg"
       },
       {
         "id": "pmutmu1e902k",
@@ -7356,7 +7356,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux à quatre apparaissent à la fois sur les trois voies. Cinq secondes d'incantation pour en ramasser une, puis trois secondes pour la lancer et quatre de délai avant l'explosion.",
           "en": "Two to four appear at a time across the three lanes. A five-second channel to pick one up, then three seconds to launch and a four-second delay before it lands."
         },
-        "image": ""
+        "image": "assets/maps/menace-nucleaire/points/4.jpg"
       },
       {
         "id": "pmutmu1e902j",
@@ -7371,7 +7371,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux à quatre apparaissent à la fois sur les trois voies. Cinq secondes d'incantation pour en ramasser une, puis trois secondes pour la lancer et quatre de délai avant l'explosion.",
           "en": "Two to four appear at a time across the three lanes. A five-second channel to pick one up, then three seconds to launch and a four-second delay before it lands."
         },
-        "image": ""
+        "image": "assets/maps/menace-nucleaire/points/5.jpg"
       },
       {
         "id": "pmutmu1e902l",
@@ -7386,7 +7386,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux à quatre apparaissent à la fois sur les trois voies. Cinq secondes d'incantation pour en ramasser une, puis trois secondes pour la lancer et quatre de délai avant l'explosion.",
           "en": "Two to four appear at a time across the three lanes. A five-second channel to pick one up, then three seconds to launch and a four-second delay before it lands."
         },
-        "image": ""
+        "image": "assets/maps/menace-nucleaire/points/6.jpg"
       },
       {
         "id": "pmutmu1e902n",
@@ -7401,7 +7401,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux à quatre apparaissent à la fois sur les trois voies. Cinq secondes d'incantation pour en ramasser une, puis trois secondes pour la lancer et quatre de délai avant l'explosion.",
           "en": "Two to four appear at a time across the three lanes. A five-second channel to pick one up, then three seconds to launch and a four-second delay before it lands."
         },
-        "image": ""
+        "image": "assets/maps/menace-nucleaire/points/7.jpg"
       },
       {
         "id": "pmutmu1e902m",
@@ -7416,7 +7416,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux à quatre apparaissent à la fois sur les trois voies. Cinq secondes d'incantation pour en ramasser une, puis trois secondes pour la lancer et quatre de délai avant l'explosion.",
           "en": "Two to four appear at a time across the three lanes. A five-second channel to pick one up, then three seconds to launch and a four-second delay before it lands."
         },
-        "image": ""
+        "image": "assets/maps/menace-nucleaire/points/8.jpg"
       },
       {
         "id": "pmutmu1e902o",
@@ -7431,7 +7431,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux à quatre apparaissent à la fois sur les trois voies. Cinq secondes d'incantation pour en ramasser une, puis trois secondes pour la lancer et quatre de délai avant l'explosion.",
           "en": "Two to four appear at a time across the three lanes. A five-second channel to pick one up, then three seconds to launch and a four-second delay before it lands."
         },
-        "image": ""
+        "image": "assets/maps/menace-nucleaire/points/9.jpg"
       },
       {
         "id": "pmen58",
@@ -7446,7 +7446,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux tours, qui donnent la vision sur les entrées du tunnel d'égout. Il faut rester dans la zone jusqu'à la capture, et elles redeviennent neutres après 45 secondes sans personne.",
           "en": "Two towers, giving vision on the Sewage Tunnel mouths. You have to stay in the area until capture, and they go neutral again after 45 seconds unoccupied."
         },
-        "image": ""
+        "image": "assets/maps/menace-nucleaire/points/10.jpg"
       },
       {
         "id": "pmutmu1e902p",
@@ -7461,7 +7461,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux tours, qui donnent la vision sur les entrées du tunnel d'égout. Il faut rester dans la zone jusqu'à la capture, et elles redeviennent neutres après 45 secondes sans personne.",
           "en": "Two towers, giving vision on the Sewage Tunnel mouths. You have to stay in the area until capture, and they go neutral again after 45 seconds unoccupied."
         },
-        "image": ""
+        "image": "assets/maps/menace-nucleaire/points/11.jpg"
       },
       {
         "id": "pmen59",
@@ -7476,7 +7476,7 @@ const BATTLEGROUNDS = [
           "fr": "Relie la voie du haut à celle du bas, deux secondes d'incantation pour le traverser. C'est lui qui rend les rotations possibles sur cette carte.",
           "en": "Links the top lane to the bottom one, a two-second channel to go through. It is what makes rotations possible on this map."
         },
-        "image": ""
+        "image": "assets/maps/menace-nucleaire/points/12.jpg"
       },
       {
         "id": "pmutmu1e902q",
@@ -7491,7 +7491,7 @@ const BATTLEGROUNDS = [
           "fr": "Relie la voie du haut à celle du bas, deux secondes d'incantation pour le traverser. C'est lui qui rend les rotations possibles sur cette carte.",
           "en": "Links the top lane to the bottom one, a two-second channel to go through. It is what makes rotations possible on this map."
         },
-        "image": ""
+        "image": "assets/maps/menace-nucleaire/points/13.jpg"
       },
       {
         "id": "pmen60",
@@ -7506,7 +7506,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps sur la voie du bas. Leurs hellions réduisent l'armure des structures de 4 points, cumulables jusqu'à 20. Disponibles à 0:30, ils réapparaissent 3:00 après.",
           "en": "Two camps on the bottom lane. Their Hellbats reduce Structure Armor by 4, stacking up to 20. Available at 0:30, back 3:00 after."
         },
-        "image": ""
+        "image": "assets/maps/menace-nucleaire/points/14.jpg"
       },
       {
         "id": "pmutmu1e902r",
@@ -7521,7 +7521,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps sur la voie du bas. Leurs hellions réduisent l'armure des structures de 4 points, cumulables jusqu'à 20. Disponibles à 0:30, ils réapparaissent 3:00 après.",
           "en": "Two camps on the bottom lane. Their Hellbats reduce Structure Armor by 4, stacking up to 20. Available at 0:30, back 3:00 after."
         },
-        "image": ""
+        "image": "assets/maps/menace-nucleaire/points/15.jpg"
       },
       {
         "id": "pmen61",
@@ -7536,7 +7536,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps sur la voie du haut : trois goliaths et un corbeau, dont le missile traqueur révèle sa cible. Disponibles à 0:30, ils réapparaissent 4:00 après.",
           "en": "Two camps on the top lane: three Goliaths and a Raven, whose seeker missile reveals its target. Available at 0:30, back 4:00 after."
         },
-        "image": ""
+        "image": "assets/maps/menace-nucleaire/points/16.jpg"
       },
       {
         "id": "pmutmu1e902s",
@@ -7551,7 +7551,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux camps sur la voie du haut : trois goliaths et un corbeau, dont le missile traqueur révèle sa cible. Disponibles à 0:30, ils réapparaissent 4:00 après.",
           "en": "Two camps on the top lane: three Goliaths and a Raven, whose seeker missile reveals its target. Available at 0:30, back 4:00 after."
         },
-        "image": ""
+        "image": "assets/maps/menace-nucleaire/points/17.jpg"
       },
       {
         "id": "pmutmu1e902t",
@@ -7566,7 +7566,7 @@ const BATTLEGROUNDS = [
           "fr": "Sur la voie du haut. Un boss gluant qui crache une flaque de vase à esquiver toutes les 14 secondes, puis fait éclore des larves quelques secondes après. Immunisé contre la corruption. Disponible à 5:00, il réapparaît 5:00 après avoir été pris.",
           "en": "On the top lane. A Slime Boss that spits a slime pool to dodge every 14 seconds, then hatches spawn pods a few seconds later. Immune to Bribe. Available at 5:00, back 5:00 after being taken."
         },
-        "image": ""
+        "image": "assets/maps/menace-nucleaire/points/18.jpg"
       },
       {
         "id": "pmutmu1e902u",
@@ -7581,7 +7581,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/menace-nucleaire/points/19.jpg"
       },
       {
         "id": "pmenmutuqods0",
@@ -7590,7 +7590,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/menace-nucleaire/points/20.jpg",
         "x": 26.5,
         "y": 44.5,
         "name": {
@@ -7605,7 +7605,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/menace-nucleaire/points/21.jpg",
         "x": 17.7,
         "y": 58.8,
         "name": {
@@ -7620,7 +7620,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/menace-nucleaire/points/22.jpg",
         "x": 39.8,
         "y": 22.8,
         "name": {
@@ -7635,7 +7635,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/menace-nucleaire/points/23.jpg",
         "x": 39.5,
         "y": 49.5,
         "name": {
@@ -7650,7 +7650,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/menace-nucleaire/points/24.jpg",
         "x": 37.3,
         "y": 77.3,
         "name": {
@@ -7671,7 +7671,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": ""
+        "image": "assets/maps/menace-nucleaire/points/25.jpg"
       },
       {
         "id": "pmenmutuqods5",
@@ -7680,7 +7680,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/menace-nucleaire/points/26.jpg",
         "x": 71.7,
         "y": 44.4,
         "name": {
@@ -7695,7 +7695,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/menace-nucleaire/points/27.jpg",
         "x": 80.1,
         "y": 58.6,
         "name": {
@@ -7710,7 +7710,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/menace-nucleaire/points/28.jpg",
         "x": 58.3,
         "y": 22.7,
         "name": {
@@ -7725,7 +7725,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/menace-nucleaire/points/29.jpg",
         "x": 59.6,
         "y": 49.8,
         "name": {
@@ -7740,7 +7740,7 @@ const BATTLEGROUNDS = [
           "fr": "Deux minutes de recharge après utilisation. Savoir si celle d'en face est disponible change la valeur d'un plongeon autant que les points de vie restants.",
           "en": "Two-minute cooldown after use. Knowing whether the enemy one is up changes the worth of a dive as much as their remaining health does."
         },
-        "image": "",
+        "image": "assets/maps/menace-nucleaire/points/30.jpg",
         "x": 61,
         "y": 77.2,
         "name": {
