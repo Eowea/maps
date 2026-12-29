@@ -110,8 +110,8 @@ const STREAMER_CONFIG = {
     "enabled": true,
     "autoDate": true,
     "date": {
-      "fr": "4 Octobre 2026",
-      "en": "October 4, 2026"
+      "fr": "29 Décembre 2026",
+      "en": "December 29, 2026"
     },
     "changelog": [
       {
@@ -235,7 +235,7 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Sapeurs : retour en 2:30\nSiège : retour en 3:00",
+            "fr": "Réapparition :\nsapeurs après 2:30\nsiège après 3:00",
             "en": "Sappers: back in 2:30\nSiege: back in 3:00"
           }
         },
@@ -854,7 +854,7 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Siège : retour en 1:30",
+            "fr": "Réapparition :\nsiège après 1:30",
             "en": "Siege: back in 1:30"
           }
         },
@@ -878,7 +878,7 @@ const BATTLEGROUNDS = [
             "en": "Boss"
           },
           "note": {
-            "fr": "Retour en 5:00",
+            "fr": "Réapparaît après 5:00",
             "en": "Back in 5:00"
           }
         }
@@ -1428,7 +1428,7 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Siège : retour en 3:00\nBruisers : retour en 4:00",
+            "fr": "Réapparition :\nsiège après 3:00\nbruisers après 4:00",
             "en": "Siege: back in 3:00\nBruisers: back in 4:00"
           }
         },
@@ -1936,7 +1936,7 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Fortification : retour en 2:30\nSamouraïs : retour en 2:30",
+            "fr": "Réapparition :\nfortification après 2:30\nsamouraïs après 2:30",
             "en": "Fortification: back in 2:30\nSamurai: back in 2:30"
           }
         },
@@ -2299,7 +2299,7 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Fortification : retour en 2:30\nSiège : retour en 3:00\nSoutien : retour en 3:00",
+            "fr": "Réapparition :\nfortification après 2:30\nsiège après 3:00\nsoutien après 3:00",
             "en": "Fortification: back in 2:30\nSiege: back in 3:00\nSupport: back in 3:00"
           }
         },
@@ -2737,7 +2737,7 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Sapeurs : retour en 2:30",
+            "fr": "Réapparition :\nsapeurs après 2:30",
             "en": "Sappers: back in 2:30"
           }
         },
@@ -2761,7 +2761,7 @@ const BATTLEGROUNDS = [
             "en": "Boss"
           },
           "note": {
-            "fr": "4 points à l'idole\nRetour en 5:00",
+            "fr": "4 points à l'idole\nRéapparaît après 5:00",
             "en": "4 damage to the Core\nBack in 5:00"
           }
         }
@@ -3236,7 +3236,7 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Siège : retour en 3:00\nBruisers : retour en 4:00",
+            "fr": "Réapparition :\nsiège après 3:00\nbruisers après 4:00",
             "en": "Siege: back in 3:00\nBruisers: back in 4:00"
           }
         },
@@ -3683,7 +3683,7 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Siège : retour en 3:00\nBruisers : retour en 4:00",
+            "fr": "Réapparition :\nsiège après 3:00\nbruisers après 4:00",
             "en": "Siege: back in 3:00\nBruisers: back in 4:00"
           }
         },
@@ -4063,7 +4063,7 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Siège : retour en 3:00\nBruisers : retour en 4:00",
+            "fr": "Réapparition :\nsiège après 3:00\nbruisers après 4:00",
             "en": "Siege: back in 3:00\nBruisers: back in 4:00"
           }
         },
@@ -4075,7 +4075,7 @@ const BATTLEGROUNDS = [
             "en": "Boss"
           },
           "note": {
-            "fr": "Retour en 5:00",
+            "fr": "Réapparaît après 5:00",
             "en": "Back in 5:00"
           }
         }
@@ -4471,7 +4471,7 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Siège : retour en 3:00\nBruisers : retour en 4:00",
+            "fr": "Réapparition :\nsiège après 3:00\nbruisers après 4:00",
             "en": "Siege: back in 3:00\nBruisers: back in 4:00"
           }
         },
@@ -4495,7 +4495,7 @@ const BATTLEGROUNDS = [
             "en": "Boss"
           },
           "note": {
-            "fr": "Retour en 5:00",
+            "fr": "Réapparaît après 5:00",
             "en": "Back in 5:00"
           }
         }
@@ -4940,7 +4940,7 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Doublons : retour en 2:30\nSiège : retour en 3:00\nBruisers : retour en 4:00",
+            "fr": "Réapparition :\ndoublons après 2:30\nsiège après 3:00\nbruisers après 4:00",
             "en": "Doubloons: back in 2:30\nSiege: back in 3:00\nBruisers: back in 4:00"
           }
         },
@@ -4964,7 +4964,7 @@ const BATTLEGROUNDS = [
             "en": "Boss"
           },
           "note": {
-            "fr": "Retour en 5:00",
+            "fr": "Réapparaît après 5:00",
             "en": "Back in 5:00"
           }
         }
@@ -5514,7 +5514,7 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Siège : retour en 3:00\nBruisers : retour en 4:00",
+            "fr": "Réapparition :\nsiège après 3:00\nbruisers après 4:00",
             "en": "Siege: back in 3:00\nBruisers: back in 4:00"
           }
         },
@@ -5963,7 +5963,7 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Siège : retour en 3:00\nBruisers : retour en 4:00",
+            "fr": "Réapparition :\nsiège après 3:00\nbruisers après 4:00",
             "en": "Siege: back in 3:00\nBruisers: back in 4:00"
           }
         },
@@ -5987,7 +5987,7 @@ const BATTLEGROUNDS = [
             "en": "Boss"
           },
           "note": {
-            "fr": "Retour en 5:00",
+            "fr": "Réapparaît après 5:00",
             "en": "Back in 5:00"
           }
         }
@@ -6513,7 +6513,7 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Siège : retour en 3:00\nBruisers : retour en 4:00",
+            "fr": "Réapparition :\nsiège après 3:00\nbruisers après 4:00",
             "en": "Siege: back in 3:00\nBruisers: back in 4:00"
           }
         },
@@ -6537,7 +6537,7 @@ const BATTLEGROUNDS = [
             "en": "Boss"
           },
           "note": {
-            "fr": "Retour en 5:00",
+            "fr": "Réapparaît après 5:00",
             "en": "Back in 5:00"
           }
         }
@@ -7004,7 +7004,7 @@ const BATTLEGROUNDS = [
             "en": "Camps"
           },
           "note": {
-            "fr": "Siège : retour en 3:00\nBruisers : retour en 4:00",
+            "fr": "Réapparition :\nsiège après 3:00\nbruisers après 4:00",
             "en": "Siege: back in 3:00\nBruisers: back in 4:00"
           }
         },
@@ -7028,7 +7028,7 @@ const BATTLEGROUNDS = [
             "en": "Boss"
           },
           "note": {
-            "fr": "Retour en 5:00",
+            "fr": "Réapparaît après 5:00",
             "en": "Back in 5:00"
           }
         }

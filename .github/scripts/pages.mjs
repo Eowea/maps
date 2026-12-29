@@ -36,7 +36,7 @@ const dans = (v, l) => (v && typeof v === 'object' ? v[l] || v.fr : v) || '';
 // maps.js prend la suite. Le reste n'apparaît que si la page tarde vraiment (site.css).
 function contenu(b, l) {
   const temps = [
-    ...(b.temps?.debut || []).filter(r => r.time).map(r => [r.time, [dans(r.name, l), dans(r.note, l).replace(/\n/g, ', ')].filter(Boolean).join(' - ')]),
+    ...(b.temps?.debut || []).filter(r => r.time).map(r => [r.time, [dans(r.name, l), dans(r.note, l).replace(/:\n/g, ': ').replace(/\n/g, ', ')].filter(Boolean).join(' - ')]),
     ...(b.temps?.objectif || []).filter(e => dans(e.value, l)).map(e => [dans(e.value, l), dans(e.text, l)])
   ].map(([t, texte]) => `<li><b>${esc(t)}</b> ${esc(texte)}</li>`).join('');
   const { teinte = 250, y = 22 } = bgHabillage(b), L = LANGUES[l];
