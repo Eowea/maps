@@ -240,22 +240,32 @@ body:has(.est-accueil) .retour { display: none; }
 .minimap { position: relative; width: fit-content; margin-inline: auto; }
 .minimap > img { width: auto; max-width: 100%; max-height: calc((100vh - var(--entete)) / var(--z) - 130px); min-height: 0; border-radius: 6px; }
 .minimap.is-zoomable { cursor: zoom-in; }
-/* Pastille pleine de la couleur du type, cernée de sombre, avec son symbole par-dessus. */
-.bg-hotspot, .point-badge { display: grid; place-items: center; width: 26px; height: 26px; border: 2px solid #080618eb; border-radius: 50%; line-height: 0; background: var(--pt); background-clip: padding-box; color: #0d0a28; box-shadow: 0 0 9px color-mix(in srgb, var(--pt) 50%, transparent); }
-.bg-hotspot svg, .point-badge svg { width: 72%; height: 72%; }
-.bg-hotspot { position: absolute; translate: -50% -50%; padding: 0; transition: scale .15s, opacity .15s, visibility .15s, border-color .15s; }
+/* L'hexagone du site, cerné de la couleur du type, avec le symbole du point (bgPastille). Les
+   objectifs et les boss sont plus grands, les fontaines, nombreuses, plus petites. */
+.bg-hotspot, .point-badge { --cote: 29px; display: block; width: calc(var(--cote) * var(--pts, 1)); line-height: 0; color: var(--pt); }
+.bg-hotspot:is([data-type=objectif], .est-boss) { --cote: 34px; }
+.bg-hotspot[data-type=fontaine] { --cote: 22px; }
+.pastille { display: block; width: 100%; height: auto; overflow: visible; }
+.pastille-bord { fill: var(--fond); stroke: var(--fond); stroke-width: 50; stroke-linejoin: round; }
+.pastille-fond { fill: #1b1450; stroke: currentColor; stroke-width: 20; stroke-linejoin: round; transition: stroke .15s; }
+.pastille-symbole { fill: currentColor; fill-rule: evenodd; }
+.bg-hotspot { position: absolute; translate: -50% -50%; padding: 0; transition: scale .15s, opacity .15s, visibility .15s; }
+/* Là où deux points se touchent, entrées de la mine, fosses de boue et portails passent derrière. */
+.bg-hotspot:is([data-type=camp], [data-type=objectif], [data-type=fontaine]) { z-index: 1; }
 .bg-hotspot.is-filtered-out { opacity: 0; visibility: hidden; pointer-events: none; }
-.bg-hotspot:is(:hover, :focus-visible) { outline: 0; scale: 1.35; z-index: 3; border-color: #fff; }
+.bg-hotspot:is(:hover, :focus-visible) { outline: 0; scale: 1.35; z-index: 3; }
+.bg-hotspot:is(:hover, :focus-visible) .pastille-fond { stroke: #fff; }
 /* Survoler un point de la liste fait battre son marqueur : grossir ne suffisait pas à le repérer. */
-.bg-hotspot.is-echo { scale: 1.4; z-index: 2; border-color: var(--or-clair); animation: echo .9s ease-in-out infinite; }
+.bg-hotspot.is-echo { scale: 1.4; z-index: 2; animation: echo .9s ease-in-out infinite; }
+.bg-hotspot.is-echo .pastille-fond { stroke: #fff; }
 @keyframes echo { 50% { scale: 1.85; } }
 
 .legende { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 12px; }
 .legende-type { display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px; border: 1px solid var(--trait); border-radius: 6px; background: #0d0a2ccc; font-size: 14px; font-weight: 700; color: #cfc9f3; }
-.legende-type::before { content: ''; width: 11px; height: 11px; border-radius: 50%; background: var(--pt); }
+.legende-type::before { content: ''; width: 12px; height: 13px; background: var(--pt); clip-path: var(--hexa); }
 .legende-type:hover { border-color: var(--or); color: var(--texte); }
 .legende-type.is-active { background: var(--or); border-color: var(--or); color: var(--sur-or); }
-.legende-type.is-active::before { box-shadow: 0 0 0 2px var(--sur-or); }
+.legende-type.is-active::before { background: var(--sur-or); }
 .legende-type.is-dim:not(:hover) { opacity: .6; }
 .aide-minimap { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 22px; margin-top: 10px; font-size: 14px; color: var(--doux); }
 .aide-minimap li { display: inline-flex; align-items: center; gap: 7px; }
@@ -316,7 +326,7 @@ body:has(.est-accueil) .retour { display: none; }
 .map-zoom-titre { margin-bottom: 12px; font-size: calc(24px * var(--z)); }
 .map-zoom-stage { cursor: default; }
 .map-zoom-stage > img { max-width: 96vw; max-height: calc(100vh - 210px); }
-.map-zoom-stage .bg-hotspot { width: calc(32px * var(--z)); height: calc(32px * var(--z)); }
+.map-zoom-stage .bg-hotspot { width: calc(var(--cote) * var(--pts, 1) * 1.25 * var(--z)); }
 .close-overlay { position: absolute; top: 18px; right: 24px; z-index: 2; width: 44px; height: 44px; text-align: center; font-size: 30px; line-height: 1; border-radius: 6px; border: 1px solid var(--cadre); background: var(--carte-haute); }
 .close-overlay:hover { color: var(--or-clair); border-color: var(--or); }
 .vue3d-overlay[data-etape=vue] { padding: 0; background: var(--fond); }

@@ -16,6 +16,7 @@ const bgEsc = (v) => String(v||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').re
    (art.webp, 1920 × 1080) et sa vignette (vignette.webp, 480 × 270), tirées du jeu. Une carte
    ajoutée depuis l'admin et absente d'ici s'affiche avec son portrait, sans logo.
    `large` : minimap deux fois plus large que haute, le résumé passe alors dessous.
+   `points` : échelle des marqueurs, quand ils se chevauchent sur une petite minimap.
    ========================================================================= */
 const BG_UNIVERS = { nexus: 'Nexus', warcraft: 'Warcraft', starcraft: 'StarCraft', diablo: 'Diablo', overwatch: 'Overwatch' };
 const BG_CARTES = {
@@ -26,7 +27,7 @@ const BG_CARTES = {
   'jardins-de-terreur': { univers: 'nexus', teinte: 200, y: 28 },
   'laboratoire-braxis': { univers: 'starcraft', teinte: 215, y: 0 },
   'menace-nucleaire': { univers: 'starcraft', teinte: 25, y: 42 },
-  'mine-hantee': { univers: 'nexus', teinte: 0, y: 22, large: true },
+  'mine-hantee': { univers: 'nexus', teinte: 0, y: 22, large: true, points: .78 },
   'passe-alterac': { univers: 'warcraft', teinte: 210, y: 0 },
   'sanctuaires-infernaux': { univers: 'diablo', teinte: 12, y: 0 },
   'temple-celeste': { univers: 'nexus', teinte: 35, y: 62 },
